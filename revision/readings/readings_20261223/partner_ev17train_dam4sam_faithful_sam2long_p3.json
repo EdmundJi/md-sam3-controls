@@ -1,0 +1,44 @@
+{
+ "DEVev17tr_PARTNER-dam4sam_faithful": {
+  "ba": 0.6129,
+  "fwr_vs_ungated": 0.0014,
+  "challenge_iou": 75.01,
+  "false_presence": 516,
+  "visible_errors": 660
+ },
+ "DEVev17tr_PARTNER-dam4sam_faithful_Gate3c8h": {
+  "ba": 0.6116,
+  "fwr_vs_ungated": 0.0171,
+  "challenge_iou": 73.8,
+  "false_presence": 507,
+  "visible_errors": 704
+ },
+ "DEVev17tr_PARTNER-sam2long_p3": {
+  "ba": 0.6389,
+  "fwr_vs_ungated": 0.0027,
+  "challenge_iou": 77.74,
+  "false_presence": 515,
+  "visible_errors": 557
+ },
+ "DEVev17tr_PARTNER-sam2long_p3_Gate3c8h": {
+  "ba": 0.6543,
+  "fwr_vs_ungated": 0.0031,
+  "challenge_iou": 77.84,
+  "false_presence": 492,
+  "visible_errors": 553
+ },
+ "DEVev17tr_P1_Igt": {
+  "ba": 0.6293,
+  "fwr_vs_ungated": 0.0017,
+  "challenge_iou": 76.53,
+  "false_presence": 511,
+  "visible_errors": 607
+ },
+ "DEVev17tr_P1_Igt_Gate3c8h": {
+  "ba": 0.641,
+  "fwr_vs_ungated": 0.0017,
+  "challenge_iou": 76.69,
+  "false_presence": 495,
+  "visible_errors": 600
+ }
+}

@@ -1,0 +1,2889 @@
+{
+ "cholecdev": {
+  "1": {
+   "0": {
+    "video12": [
+     "video24"
+    ],
+    "video17": [
+     "video20"
+    ],
+    "video18": [
+     "video20"
+    ],
+    "video20": [
+     "video17"
+    ],
+    "video24": [
+     "video17"
+    ]
+   },
+   "1": {
+    "video12": [
+     "video17"
+    ],
+    "video17": [
+     "video12"
+    ],
+    "video18": [
+     "video12"
+    ],
+    "video20": [
+     "video12"
+    ],
+    "video24": [
+     "video20"
+    ]
+   },
+   "2": {
+    "video12": [
+     "video20"
+    ],
+    "video17": [
+     "video24"
+    ],
+    "video18": [
+     "video20"
+    ],
+    "video20": [
+     "video18"
+    ],
+    "video24": [
+     "video20"
+    ]
+   }
+  },
+  "2": {
+   "0": {
+    "video12": [
+     "video20",
+     "video24"
+    ],
+    "video17": [
+     "video24",
+     "video18"
+    ],
+    "video18": [
+     "video24",
+     "video20"
+    ],
+    "video20": [
+     "video17",
+     "video24"
+    ],
+    "video24": [
+     "video12",
+     "video20"
+    ]
+   },
+   "1": {
+    "video12": [
+     "video17",
+     "video20"
+    ],
+    "video17": [
+     "video20",
+     "video12"
+    ],
+    "video18": [
+     "video17",
+     "video12"
+    ],
+    "video20": [
+     "video24",
+     "video17"
+    ],
+    "video24": [
+     "video20",
+     "video12"
+    ]
+   },
+   "2": {
+    "video12": [
+     "video20",
+     "video24"
+    ],
+    "video17": [
+     "video12",
+     "video20"
+    ],
+    "video18": [
+     "video17",
+     "video24"
+    ],
+    "video20": [
+     "video24",
+     "video18"
+    ],
+    "video24": [
+     "video18",
+     "video20"
+    ]
+   }
+  },
+  "3": {
+   "0": {
+    "video12": [
+     "video18",
+     "video24",
+     "video20"
+    ],
+    "video17": [
+     "video12",
+     "video18",
+     "video20"
+    ],
+    "video18": [
+     "video12",
+     "video17",
+     "video20"
+    ],
+    "video20": [
+     "video24",
+     "video17",
+     "video12"
+    ],
+    "video24": [
+     "video20",
+     "video18",
+     "video17"
+    ]
+   },
+   "1": {
+    "video12": [
+     "video20",
+     "video18",
+     "video24"
+    ],
+    "video17": [
+     "video18",
+     "video20",
+     "video12"
+    ],
+    "video18": [
+     "video17",
+     "video24",
+     "video12"
+    ],
+    "video20": [
+     "video17",
+     "video18",
+     "video12"
+    ],
+    "video24": [
+     "video12",
+     "video17",
+     "video20"
+    ]
+   },
+   "2": {
+    "video12": [
+     "video18",
+     "video24",
+     "video17"
+    ],
+    "video17": [
+     "video20",
+     "video18",
+     "video12"
+    ],
+    "video18": [
+     "video24",
+     "video20",
+     "video17"
+    ],
+    "video20": [
+     "video17",
+     "video12",
+     "video18"
+    ],
+    "video24": [
+     "video20",
+     "video18",
+     "video17"
+    ]
+   }
+  },
+  "4": {
+   "0": {
+    "video12": [
+     "video24",
+     "video18",
+     "video17",
+     "video20"
+    ],
+    "video17": [
+     "video20",
+     "video12",
+     "video24",
+     "video18"
+    ],
+    "video18": [
+     "video24",
+     "video20",
+     "video17",
+     "video12"
+    ],
+    "video20": [
+     "video17",
+     "video12",
+     "video24",
+     "video18"
+    ],
+    "video24": [
+     "video18",
+     "video12",
+     "video20",
+     "video17"
+    ]
+   }
+  }
+ },
+ "ev17train": {
+  "1": {
+   "0": {
+    "tr1": [
+     "tr7"
+    ],
+    "tr2": [
+     "tr6"
+    ],
+    "tr3": [
+     "tr5"
+    ],
+    "tr4": [
+     "tr2"
+    ],
+    "tr5": [
+     "tr3"
+    ],
+    "tr6": [
+     "tr1"
+    ],
+    "tr7": [
+     "tr1"
+    ],
+    "tr8": [
+     "tr1"
+    ]
+   },
+   "1": {
+    "tr1": [
+     "tr3"
+    ],
+    "tr2": [
+     "tr7"
+    ],
+    "tr3": [
+     "tr6"
+    ],
+    "tr4": [
+     "tr8"
+    ],
+    "tr5": [
+     "tr4"
+    ],
+    "tr6": [
+     "tr5"
+    ],
+    "tr7": [
+     "tr8"
+    ],
+    "tr8": [
+     "tr6"
+    ]
+   },
+   "2": {
+    "tr1": [
+     "tr6"
+    ],
+    "tr2": [
+     "tr5"
+    ],
+    "tr3": [
+     "tr5"
+    ],
+    "tr4": [
+     "tr8"
+    ],
+    "tr5": [
+     "tr2"
+    ],
+    "tr6": [
+     "tr7"
+    ],
+    "tr7": [
+     "tr5"
+    ],
+    "tr8": [
+     "tr1"
+    ]
+   }
+  },
+  "2": {
+   "0": {
+    "tr1": [
+     "tr4",
+     "tr8"
+    ],
+    "tr2": [
+     "tr1",
+     "tr7"
+    ],
+    "tr3": [
+     "tr2",
+     "tr7"
+    ],
+    "tr4": [
+     "tr7",
+     "tr1"
+    ],
+    "tr5": [
+     "tr3",
+     "tr1"
+    ],
+    "tr6": [
+     "tr8",
+     "tr3"
+    ],
+    "tr7": [
+     "tr8",
+     "tr1"
+    ],
+    "tr8": [
+     "tr5",
+     "tr4"
+    ]
+   },
+   "1": {
+    "tr1": [
+     "tr3",
+     "tr6"
+    ],
+    "tr2": [
+     "tr4",
+     "tr5"
+    ],
+    "tr3": [
+     "tr8",
+     "tr6"
+    ],
+    "tr4": [
+     "tr6",
+     "tr8"
+    ],
+    "tr5": [
+     "tr7",
+     "tr6"
+    ],
+    "tr6": [
+     "tr8",
+     "tr3"
+    ],
+    "tr7": [
+     "tr4",
+     "tr6"
+    ],
+    "tr8": [
+     "tr3",
+     "tr4"
+    ]
+   },
+   "2": {
+    "tr1": [
+     "tr4",
+     "tr5"
+    ],
+    "tr2": [
+     "tr7",
+     "tr1"
+    ],
+    "tr3": [
+     "tr5",
+     "tr4"
+    ],
+    "tr4": [
+     "tr2",
+     "tr5"
+    ],
+    "tr5": [
+     "tr6",
+     "tr8"
+    ],
+    "tr6": [
+     "tr7",
+     "tr3"
+    ],
+    "tr7": [
+     "tr8",
+     "tr2"
+    ],
+    "tr8": [
+     "tr2",
+     "tr5"
+    ]
+   }
+  },
+  "3": {
+   "0": {
+    "tr1": [
+     "tr7",
+     "tr2",
+     "tr4"
+    ],
+    "tr2": [
+     "tr5",
+     "tr3",
+     "tr8"
+    ],
+    "tr3": [
+     "tr1",
+     "tr6",
+     "tr7"
+    ],
+    "tr4": [
+     "tr1",
+     "tr7",
+     "tr5"
+    ],
+    "tr5": [
+     "tr7",
+     "tr2",
+     "tr4"
+    ],
+    "tr6": [
+     "tr7",
+     "tr3",
+     "tr2"
+    ],
+    "tr7": [
+     "tr8",
+     "tr6",
+     "tr4"
+    ],
+    "tr8": [
+     "tr4",
+     "tr6",
+     "tr2"
+    ]
+   },
+   "1": {
+    "tr1": [
+     "tr6",
+     "tr4",
+     "tr2"
+    ],
+    "tr2": [
+     "tr8",
+     "tr5",
+     "tr6"
+    ],
+    "tr3": [
+     "tr2",
+     "tr4",
+     "tr7"
+    ],
+    "tr4": [
+     "tr3",
+     "tr6",
+     "tr7"
+    ],
+    "tr5": [
+     "tr4",
+     "tr1",
+     "tr7"
+    ],
+    "tr6": [
+     "tr4",
+     "tr8",
+     "tr3"
+    ],
+    "tr7": [
+     "tr1",
+     "tr2",
+     "tr5"
+    ],
+    "tr8": [
+     "tr4",
+     "tr5",
+     "tr7"
+    ]
+   },
+   "2": {
+    "tr1": [
+     "tr2",
+     "tr7",
+     "tr8"
+    ],
+    "tr2": [
+     "tr7",
+     "tr6",
+     "tr8"
+    ],
+    "tr3": [
+     "tr1",
+     "tr7",
+     "tr8"
+    ],
+    "tr4": [
+     "tr6",
+     "tr2",
+     "tr3"
+    ],
+    "tr5": [
+     "tr7",
+     "tr2",
+     "tr3"
+    ],
+    "tr6": [
+     "tr3",
+     "tr2",
+     "tr8"
+    ],
+    "tr7": [
+     "tr6",
+     "tr8",
+     "tr1"
+    ],
+    "tr8": [
+     "tr7",
+     "tr4",
+     "tr3"
+    ]
+   }
+  },
+  "5": {
+   "0": {
+    "tr1": [
+     "tr3",
+     "tr2",
+     "tr4",
+     "tr6",
+     "tr7"
+    ],
+    "tr2": [
+     "tr8",
+     "tr3",
+     "tr7",
+     "tr1",
+     "tr4"
+    ],
+    "tr3": [
+     "tr7",
+     "tr6",
+     "tr5",
+     "tr4",
+     "tr1"
+    ],
+    "tr4": [
+     "tr8",
+     "tr6",
+     "tr2",
+     "tr5",
+     "tr1"
+    ],
+    "tr5": [
+     "tr2",
+     "tr4",
+     "tr8",
+     "tr7",
+     "tr1"
+    ],
+    "tr6": [
+     "tr5",
+     "tr7",
+     "tr4",
+     "tr3",
+     "tr2"
+    ],
+    "tr7": [
+     "tr2",
+     "tr4",
+     "tr6",
+     "tr3",
+     "tr5"
+    ],
+    "tr8": [
+     "tr1",
+     "tr5",
+     "tr3",
+     "tr6",
+     "tr2"
+    ]
+   },
+   "1": {
+    "tr1": [
+     "tr8",
+     "tr3",
+     "tr7",
+     "tr2",
+     "tr4"
+    ],
+    "tr2": [
+     "tr1",
+     "tr6",
+     "tr8",
+     "tr5",
+     "tr3"
+    ],
+    "tr3": [
+     "tr1",
+     "tr4",
+     "tr8",
+     "tr6",
+     "tr2"
+    ],
+    "tr4": [
+     "tr8",
+     "tr1",
+     "tr3",
+     "tr5",
+     "tr6"
+    ],
+    "tr5": [
+     "tr3",
+     "tr2",
+     "tr6",
+     "tr1",
+     "tr7"
+    ],
+    "tr6": [
+     "tr4",
+     "tr8",
+     "tr3",
+     "tr5",
+     "tr1"
+    ],
+    "tr7": [
+     "tr6",
+     "tr1",
+     "tr5",
+     "tr4",
+     "tr2"
+    ],
+    "tr8": [
+     "tr3",
+     "tr2",
+     "tr7",
+     "tr6",
+     "tr4"
+    ]
+   },
+   "2": {
+    "tr1": [
+     "tr5",
+     "tr7",
+     "tr6",
+     "tr8",
+     "tr3"
+    ],
+    "tr2": [
+     "tr4",
+     "tr1",
+     "tr5",
+     "tr6",
+     "tr8"
+    ],
+    "tr3": [
+     "tr7",
+     "tr4",
+     "tr5",
+     "tr2",
+     "tr6"
+    ],
+    "tr4": [
+     "tr7",
+     "tr5",
+     "tr3",
+     "tr1",
+     "tr6"
+    ],
+    "tr5": [
+     "tr8",
+     "tr6",
+     "tr3",
+     "tr7",
+     "tr4"
+    ],
+    "tr6": [
+     "tr3",
+     "tr4",
+     "tr7",
+     "tr1",
+     "tr5"
+    ],
+    "tr7": [
+     "tr3",
+     "tr8",
+     "tr1",
+     "tr4",
+     "tr6"
+    ],
+    "tr8": [
+     "tr6",
+     "tr1",
+     "tr5",
+     "tr2",
+     "tr4"
+    ]
+   }
+  },
+  "7": {
+   "0": {
+    "tr1": [
+     "tr3",
+     "tr4",
+     "tr8",
+     "tr5",
+     "tr7",
+     "tr6",
+     "tr2"
+    ],
+    "tr2": [
+     "tr7",
+     "tr4",
+     "tr1",
+     "tr3",
+     "tr8",
+     "tr5",
+     "tr6"
+    ],
+    "tr3": [
+     "tr8",
+     "tr2",
+     "tr6",
+     "tr7",
+     "tr5",
+     "tr4",
+     "tr1"
+    ],
+    "tr4": [
+     "tr1",
+     "tr3",
+     "tr5",
+     "tr2",
+     "tr8",
+     "tr6",
+     "tr7"
+    ],
+    "tr5": [
+     "tr1",
+     "tr7",
+     "tr2",
+     "tr4",
+     "tr8",
+     "tr3",
+     "tr6"
+    ],
+    "tr6": [
+     "tr3",
+     "tr5",
+     "tr8",
+     "tr2",
+     "tr1",
+     "tr7",
+     "tr4"
+    ],
+    "tr7": [
+     "tr2",
+     "tr5",
+     "tr6",
+     "tr4",
+     "tr8",
+     "tr3",
+     "tr1"
+    ],
+    "tr8": [
+     "tr6",
+     "tr1",
+     "tr3",
+     "tr7",
+     "tr4",
+     "tr2",
+     "tr5"
+    ]
+   }
+  }
+ },
+ "sardev": {
+  "1": {
+   "0": {
+    "video_04": [
+     "video_36"
+    ],
+    "video_08": [
+     "video_28"
+    ],
+    "video_12": [
+     "video_24"
+    ],
+    "video_16": [
+     "video_12"
+    ],
+    "video_20": [
+     "video_12"
+    ],
+    "video_24": [
+     "video_04"
+    ],
+    "video_28": [
+     "video_04"
+    ],
+    "video_32": [
+     "video_04"
+    ],
+    "video_36": [
+     "video_08"
+    ],
+    "video_40": [
+     "video_32"
+    ]
+   },
+   "1": {
+    "video_04": [
+     "video_28"
+    ],
+    "video_08": [
+     "video_40"
+    ],
+    "video_12": [
+     "video_24"
+    ],
+    "video_16": [
+     "video_28"
+    ],
+    "video_20": [
+     "video_40"
+    ],
+    "video_24": [
+     "video_32"
+    ],
+    "video_28": [
+     "video_24"
+    ],
+    "video_32": [
+     "video_20"
+    ],
+    "video_36": [
+     "video_24"
+    ],
+    "video_40": [
+     "video_36"
+    ]
+   },
+   "2": {
+    "video_04": [
+     "video_16"
+    ],
+    "video_08": [
+     "video_36"
+    ],
+    "video_12": [
+     "video_32"
+    ],
+    "video_16": [
+     "video_04"
+    ],
+    "video_20": [
+     "video_16"
+    ],
+    "video_24": [
+     "video_36"
+    ],
+    "video_28": [
+     "video_20"
+    ],
+    "video_32": [
+     "video_04"
+    ],
+    "video_36": [
+     "video_28"
+    ],
+    "video_40": [
+     "video_28"
+    ]
+   }
+  },
+  "2": {
+   "0": {
+    "video_04": [
+     "video_12",
+     "video_32"
+    ],
+    "video_08": [
+     "video_32",
+     "video_04"
+    ],
+    "video_12": [
+     "video_16",
+     "video_04"
+    ],
+    "video_16": [
+     "video_40",
+     "video_20"
+    ],
+    "video_20": [
+     "video_08",
+     "video_04"
+    ],
+    "video_24": [
+     "video_28",
+     "video_20"
+    ],
+    "video_28": [
+     "video_12",
+     "video_24"
+    ],
+    "video_32": [
+     "video_16",
+     "video_20"
+    ],
+    "video_36": [
+     "video_40",
+     "video_28"
+    ],
+    "video_40": [
+     "video_24",
+     "video_36"
+    ]
+   },
+   "1": {
+    "video_04": [
+     "video_32",
+     "video_40"
+    ],
+    "video_08": [
+     "video_36",
+     "video_20"
+    ],
+    "video_12": [
+     "video_24",
+     "video_32"
+    ],
+    "video_16": [
+     "video_20",
+     "video_24"
+    ],
+    "video_20": [
+     "video_16",
+     "video_24"
+    ],
+    "video_24": [
+     "video_36",
+     "video_04"
+    ],
+    "video_28": [
+     "video_20",
+     "video_16"
+    ],
+    "video_32": [
+     "video_12",
+     "video_20"
+    ],
+    "video_36": [
+     "video_24",
+     "video_40"
+    ],
+    "video_40": [
+     "video_28",
+     "video_12"
+    ]
+   },
+   "2": {
+    "video_04": [
+     "video_40",
+     "video_16"
+    ],
+    "video_08": [
+     "video_12",
+     "video_32"
+    ],
+    "video_12": [
+     "video_40",
+     "video_04"
+    ],
+    "video_16": [
+     "video_32",
+     "video_20"
+    ],
+    "video_20": [
+     "video_12",
+     "video_40"
+    ],
+    "video_24": [
+     "video_04",
+     "video_36"
+    ],
+    "video_28": [
+     "video_24",
+     "video_16"
+    ],
+    "video_32": [
+     "video_36",
+     "video_08"
+    ],
+    "video_36": [
+     "video_32",
+     "video_40"
+    ],
+    "video_40": [
+     "video_28",
+     "video_08"
+    ]
+   }
+  },
+  "3": {
+   "0": {
+    "video_04": [
+     "video_40",
+     "video_36",
+     "video_20"
+    ],
+    "video_08": [
+     "video_24",
+     "video_04",
+     "video_28"
+    ],
+    "video_12": [
+     "video_40",
+     "video_28",
+     "video_32"
+    ],
+    "video_16": [
+     "video_20",
+     "video_32",
+     "video_04"
+    ],
+    "video_20": [
+     "video_28",
+     "video_16",
+     "video_32"
+    ],
+    "video_24": [
+     "video_36",
+     "video_40",
+     "video_16"
+    ],
+    "video_28": [
+     "video_40",
+     "video_04",
+     "video_16"
+    ],
+    "video_32": [
+     "video_20",
+     "video_40",
+     "video_28"
+    ],
+    "video_36": [
+     "video_16",
+     "video_24",
+     "video_28"
+    ],
+    "video_40": [
+     "video_08",
+     "video_32",
+     "video_16"
+    ]
+   },
+   "1": {
+    "video_04": [
+     "video_12",
+     "video_28",
+     "video_32"
+    ],
+    "video_08": [
+     "video_40",
+     "video_12",
+     "video_32"
+    ],
+    "video_12": [
+     "video_32",
+     "video_36",
+     "video_40"
+    ],
+    "video_16": [
+     "video_40",
+     "video_36",
+     "video_04"
+    ],
+    "video_20": [
+     "video_16",
+     "video_36",
+     "video_28"
+    ],
+    "video_24": [
+     "video_32",
+     "video_40",
+     "video_12"
+    ],
+    "video_28": [
+     "video_12",
+     "video_16",
+     "video_08"
+    ],
+    "video_32": [
+     "video_08",
+     "video_24",
+     "video_40"
+    ],
+    "video_36": [
+     "video_24",
+     "video_12",
+     "video_20"
+    ],
+    "video_40": [
+     "video_28",
+     "video_24",
+     "video_04"
+    ]
+   },
+   "2": {
+    "video_04": [
+     "video_40",
+     "video_24",
+     "video_12"
+    ],
+    "video_08": [
+     "video_04",
+     "video_16",
+     "video_28"
+    ],
+    "video_12": [
+     "video_24",
+     "video_08",
+     "video_40"
+    ],
+    "video_16": [
+     "video_36",
+     "video_04",
+     "video_20"
+    ],
+    "video_20": [
+     "video_24",
+     "video_40",
+     "video_12"
+    ],
+    "video_24": [
+     "video_08",
+     "video_32",
+     "video_28"
+    ],
+    "video_28": [
+     "video_36",
+     "video_08",
+     "video_40"
+    ],
+    "video_32": [
+     "video_36",
+     "video_08",
+     "video_40"
+    ],
+    "video_36": [
+     "video_24",
+     "video_32",
+     "video_20"
+    ],
+    "video_40": [
+     "video_36",
+     "video_24",
+     "video_04"
+    ]
+   }
+  },
+  "5": {
+   "0": {
+    "video_04": [
+     "video_16",
+     "video_28",
+     "video_36",
+     "video_20",
+     "video_32"
+    ],
+    "video_08": [
+     "video_04",
+     "video_28",
+     "video_20",
+     "video_36",
+     "video_12"
+    ],
+    "video_12": [
+     "video_40",
+     "video_16",
+     "video_36",
+     "video_04",
+     "video_24"
+    ],
+    "video_16": [
+     "video_04",
+     "video_32",
+     "video_40",
+     "video_28",
+     "video_12"
+    ],
+    "video_20": [
+     "video_08",
+     "video_16",
+     "video_40",
+     "video_32",
+     "video_12"
+    ],
+    "video_24": [
+     "video_40",
+     "video_04",
+     "video_16",
+     "video_28",
+     "video_32"
+    ],
+    "video_28": [
+     "video_16",
+     "video_12",
+     "video_32",
+     "video_08",
+     "video_36"
+    ],
+    "video_32": [
+     "video_24",
+     "video_36",
+     "video_16",
+     "video_28",
+     "video_08"
+    ],
+    "video_36": [
+     "video_32",
+     "video_04",
+     "video_28",
+     "video_24",
+     "video_12"
+    ],
+    "video_40": [
+     "video_20",
+     "video_08",
+     "video_36",
+     "video_32",
+     "video_28"
+    ]
+   },
+   "1": {
+    "video_04": [
+     "video_28",
+     "video_12",
+     "video_32",
+     "video_40",
+     "video_20"
+    ],
+    "video_08": [
+     "video_20",
+     "video_12",
+     "video_24",
+     "video_28",
+     "video_40"
+    ],
+    "video_12": [
+     "video_36",
+     "video_20",
+     "video_28",
+     "video_08",
+     "video_32"
+    ],
+    "video_16": [
+     "video_36",
+     "video_28",
+     "video_20",
+     "video_04",
+     "video_32"
+    ],
+    "video_20": [
+     "video_40",
+     "video_32",
+     "video_16",
+     "video_24",
+     "video_28"
+    ],
+    "video_24": [
+     "video_16",
+     "video_28",
+     "video_36",
+     "video_08",
+     "video_40"
+    ],
+    "video_28": [
+     "video_16",
+     "video_20",
+     "video_04",
+     "video_24",
+     "video_36"
+    ],
+    "video_32": [
+     "video_28",
+     "video_04",
+     "video_36",
+     "video_08",
+     "video_24"
+    ],
+    "video_36": [
+     "video_16",
+     "video_24",
+     "video_08",
+     "video_20",
+     "video_40"
+    ],
+    "video_40": [
+     "video_04",
+     "video_08",
+     "video_32",
+     "video_36",
+     "video_20"
+    ]
+   },
+   "2": {
+    "video_04": [
+     "video_36",
+     "video_08",
+     "video_32",
+     "video_28",
+     "video_20"
+    ],
+    "video_08": [
+     "video_12",
+     "video_04",
+     "video_40",
+     "video_24",
+     "video_36"
+    ],
+    "video_12": [
+     "video_16",
+     "video_04",
+     "video_24",
+     "video_32",
+     "video_08"
+    ],
+    "video_16": [
+     "video_32",
+     "video_08",
+     "video_12",
+     "video_24",
+     "video_20"
+    ],
+    "video_20": [
+     "video_28",
+     "video_16",
+     "video_12",
+     "video_40",
+     "video_32"
+    ],
+    "video_24": [
+     "video_04",
+     "video_40",
+     "video_36",
+     "video_28",
+     "video_20"
+    ],
+    "video_28": [
+     "video_08",
+     "video_32",
+     "video_24",
+     "video_16",
+     "video_12"
+    ],
+    "video_32": [
+     "video_20",
+     "video_40",
+     "video_04",
+     "video_28",
+     "video_24"
+    ],
+    "video_36": [
+     "video_16",
+     "video_20",
+     "video_28",
+     "video_40",
+     "video_08"
+    ],
+    "video_40": [
+     "video_20",
+     "video_16",
+     "video_12",
+     "video_24",
+     "video_08"
+    ]
+   }
+  },
+  "9": {
+   "0": {
+    "video_04": [
+     "video_12",
+     "video_40",
+     "video_24",
+     "video_20",
+     "video_36",
+     "video_28",
+     "video_08",
+     "video_32",
+     "video_16"
+    ],
+    "video_08": [
+     "video_28",
+     "video_40",
+     "video_04",
+     "video_20",
+     "video_32",
+     "video_16",
+     "video_12",
+     "video_36",
+     "video_24"
+    ],
+    "video_12": [
+     "video_36",
+     "video_24",
+     "video_28",
+     "video_08",
+     "video_40",
+     "video_04",
+     "video_32",
+     "video_20",
+     "video_16"
+    ],
+    "video_16": [
+     "video_04",
+     "video_36",
+     "video_08",
+     "video_20",
+     "video_32",
+     "video_24",
+     "video_40",
+     "video_28",
+     "video_12"
+    ],
+    "video_20": [
+     "video_32",
+     "video_28",
+     "video_04",
+     "video_16",
+     "video_12",
+     "video_40",
+     "video_08",
+     "video_24",
+     "video_36"
+    ],
+    "video_24": [
+     "video_36",
+     "video_16",
+     "video_32",
+     "video_12",
+     "video_08",
+     "video_04",
+     "video_40",
+     "video_20",
+     "video_28"
+    ],
+    "video_28": [
+     "video_08",
+     "video_16",
+     "video_20",
+     "video_12",
+     "video_40",
+     "video_04",
+     "video_32",
+     "video_36",
+     "video_24"
+    ],
+    "video_32": [
+     "video_16",
+     "video_04",
+     "video_20",
+     "video_28",
+     "video_40",
+     "video_08",
+     "video_12",
+     "video_36",
+     "video_24"
+    ],
+    "video_36": [
+     "video_20",
+     "video_32",
+     "video_40",
+     "video_04",
+     "video_12",
+     "video_16",
+     "video_24",
+     "video_08",
+     "video_28"
+    ],
+    "video_40": [
+     "video_28",
+     "video_12",
+     "video_20",
+     "video_32",
+     "video_36",
+     "video_16",
+     "video_04",
+     "video_08",
+     "video_24"
+    ]
+   }
+  }
+ },
+ "grasptrain": {
+  "1": {
+   "0": {
+    "CASE001": [
+     "CASE015"
+    ],
+    "CASE002": [
+     "CASE014"
+    ],
+    "CASE003": [
+     "CASE007"
+    ],
+    "CASE004": [
+     "CASE002"
+    ],
+    "CASE007": [
+     "CASE003"
+    ],
+    "CASE014": [
+     "CASE001"
+    ],
+    "CASE015": [
+     "CASE001"
+    ],
+    "CASE021": [
+     "CASE001"
+    ]
+   },
+   "1": {
+    "CASE001": [
+     "CASE003"
+    ],
+    "CASE002": [
+     "CASE015"
+    ],
+    "CASE003": [
+     "CASE014"
+    ],
+    "CASE004": [
+     "CASE021"
+    ],
+    "CASE007": [
+     "CASE004"
+    ],
+    "CASE014": [
+     "CASE007"
+    ],
+    "CASE015": [
+     "CASE021"
+    ],
+    "CASE021": [
+     "CASE014"
+    ]
+   },
+   "2": {
+    "CASE001": [
+     "CASE014"
+    ],
+    "CASE002": [
+     "CASE007"
+    ],
+    "CASE003": [
+     "CASE007"
+    ],
+    "CASE004": [
+     "CASE021"
+    ],
+    "CASE007": [
+     "CASE002"
+    ],
+    "CASE014": [
+     "CASE015"
+    ],
+    "CASE015": [
+     "CASE007"
+    ],
+    "CASE021": [
+     "CASE001"
+    ]
+   }
+  },
+  "2": {
+   "0": {
+    "CASE001": [
+     "CASE004",
+     "CASE021"
+    ],
+    "CASE002": [
+     "CASE001",
+     "CASE015"
+    ],
+    "CASE003": [
+     "CASE002",
+     "CASE015"
+    ],
+    "CASE004": [
+     "CASE015",
+     "CASE001"
+    ],
+    "CASE007": [
+     "CASE003",
+     "CASE001"
+    ],
+    "CASE014": [
+     "CASE021",
+     "CASE003"
+    ],
+    "CASE015": [
+     "CASE021",
+     "CASE001"
+    ],
+    "CASE021": [
+     "CASE007",
+     "CASE004"
+    ]
+   },
+   "1": {
+    "CASE001": [
+     "CASE003",
+     "CASE014"
+    ],
+    "CASE002": [
+     "CASE004",
+     "CASE007"
+    ],
+    "CASE003": [
+     "CASE021",
+     "CASE014"
+    ],
+    "CASE004": [
+     "CASE014",
+     "CASE021"
+    ],
+    "CASE007": [
+     "CASE015",
+     "CASE014"
+    ],
+    "CASE014": [
+     "CASE021",
+     "CASE003"
+    ],
+    "CASE015": [
+     "CASE004",
+     "CASE014"
+    ],
+    "CASE021": [
+     "CASE003",
+     "CASE004"
+    ]
+   },
+   "2": {
+    "CASE001": [
+     "CASE004",
+     "CASE007"
+    ],
+    "CASE002": [
+     "CASE015",
+     "CASE001"
+    ],
+    "CASE003": [
+     "CASE007",
+     "CASE004"
+    ],
+    "CASE004": [
+     "CASE002",
+     "CASE007"
+    ],
+    "CASE007": [
+     "CASE014",
+     "CASE021"
+    ],
+    "CASE014": [
+     "CASE015",
+     "CASE003"
+    ],
+    "CASE015": [
+     "CASE021",
+     "CASE002"
+    ],
+    "CASE021": [
+     "CASE002",
+     "CASE007"
+    ]
+   }
+  },
+  "3": {
+   "0": {
+    "CASE001": [
+     "CASE015",
+     "CASE002",
+     "CASE004"
+    ],
+    "CASE002": [
+     "CASE007",
+     "CASE003",
+     "CASE021"
+    ],
+    "CASE003": [
+     "CASE001",
+     "CASE014",
+     "CASE015"
+    ],
+    "CASE004": [
+     "CASE001",
+     "CASE015",
+     "CASE007"
+    ],
+    "CASE007": [
+     "CASE015",
+     "CASE002",
+     "CASE004"
+    ],
+    "CASE014": [
+     "CASE015",
+     "CASE003",
+     "CASE002"
+    ],
+    "CASE015": [
+     "CASE021",
+     "CASE014",
+     "CASE004"
+    ],
+    "CASE021": [
+     "CASE004",
+     "CASE014",
+     "CASE002"
+    ]
+   },
+   "1": {
+    "CASE001": [
+     "CASE014",
+     "CASE004",
+     "CASE002"
+    ],
+    "CASE002": [
+     "CASE021",
+     "CASE007",
+     "CASE014"
+    ],
+    "CASE003": [
+     "CASE002",
+     "CASE004",
+     "CASE015"
+    ],
+    "CASE004": [
+     "CASE003",
+     "CASE014",
+     "CASE015"
+    ],
+    "CASE007": [
+     "CASE004",
+     "CASE001",
+     "CASE015"
+    ],
+    "CASE014": [
+     "CASE004",
+     "CASE021",
+     "CASE003"
+    ],
+    "CASE015": [
+     "CASE001",
+     "CASE002",
+     "CASE007"
+    ],
+    "CASE021": [
+     "CASE004",
+     "CASE007",
+     "CASE015"
+    ]
+   },
+   "2": {
+    "CASE001": [
+     "CASE002",
+     "CASE015",
+     "CASE021"
+    ],
+    "CASE002": [
+     "CASE015",
+     "CASE014",
+     "CASE021"
+    ],
+    "CASE003": [
+     "CASE001",
+     "CASE015",
+     "CASE021"
+    ],
+    "CASE004": [
+     "CASE014",
+     "CASE002",
+     "CASE003"
+    ],
+    "CASE007": [
+     "CASE015",
+     "CASE002",
+     "CASE003"
+    ],
+    "CASE014": [
+     "CASE003",
+     "CASE002",
+     "CASE021"
+    ],
+    "CASE015": [
+     "CASE014",
+     "CASE021",
+     "CASE001"
+    ],
+    "CASE021": [
+     "CASE015",
+     "CASE004",
+     "CASE003"
+    ]
+   }
+  },
+  "5": {
+   "0": {
+    "CASE001": [
+     "CASE003",
+     "CASE002",
+     "CASE004",
+     "CASE014",
+     "CASE015"
+    ],
+    "CASE002": [
+     "CASE021",
+     "CASE003",
+     "CASE015",
+     "CASE001",
+     "CASE004"
+    ],
+    "CASE003": [
+     "CASE015",
+     "CASE014",
+     "CASE007",
+     "CASE004",
+     "CASE001"
+    ],
+    "CASE004": [
+     "CASE021",
+     "CASE014",
+     "CASE002",
+     "CASE007",
+     "CASE001"
+    ],
+    "CASE007": [
+     "CASE002",
+     "CASE004",
+     "CASE021",
+     "CASE015",
+     "CASE001"
+    ],
+    "CASE014": [
+     "CASE007",
+     "CASE015",
+     "CASE004",
+     "CASE003",
+     "CASE002"
+    ],
+    "CASE015": [
+     "CASE002",
+     "CASE004",
+     "CASE014",
+     "CASE003",
+     "CASE007"
+    ],
+    "CASE021": [
+     "CASE001",
+     "CASE007",
+     "CASE003",
+     "CASE014",
+     "CASE002"
+    ]
+   },
+   "1": {
+    "CASE001": [
+     "CASE021",
+     "CASE003",
+     "CASE015",
+     "CASE002",
+     "CASE004"
+    ],
+    "CASE002": [
+     "CASE001",
+     "CASE014",
+     "CASE021",
+     "CASE007",
+     "CASE003"
+    ],
+    "CASE003": [
+     "CASE001",
+     "CASE004",
+     "CASE021",
+     "CASE014",
+     "CASE002"
+    ],
+    "CASE004": [
+     "CASE021",
+     "CASE001",
+     "CASE003",
+     "CASE007",
+     "CASE014"
+    ],
+    "CASE007": [
+     "CASE003",
+     "CASE002",
+     "CASE014",
+     "CASE001",
+     "CASE015"
+    ],
+    "CASE014": [
+     "CASE004",
+     "CASE021",
+     "CASE003",
+     "CASE007",
+     "CASE001"
+    ],
+    "CASE015": [
+     "CASE014",
+     "CASE001",
+     "CASE007",
+     "CASE004",
+     "CASE002"
+    ],
+    "CASE021": [
+     "CASE003",
+     "CASE002",
+     "CASE015",
+     "CASE014",
+     "CASE004"
+    ]
+   },
+   "2": {
+    "CASE001": [
+     "CASE007",
+     "CASE015",
+     "CASE014",
+     "CASE021",
+     "CASE003"
+    ],
+    "CASE002": [
+     "CASE004",
+     "CASE001",
+     "CASE007",
+     "CASE014",
+     "CASE021"
+    ],
+    "CASE003": [
+     "CASE015",
+     "CASE004",
+     "CASE007",
+     "CASE002",
+     "CASE014"
+    ],
+    "CASE004": [
+     "CASE015",
+     "CASE007",
+     "CASE003",
+     "CASE001",
+     "CASE014"
+    ],
+    "CASE007": [
+     "CASE021",
+     "CASE014",
+     "CASE003",
+     "CASE015",
+     "CASE004"
+    ],
+    "CASE014": [
+     "CASE003",
+     "CASE004",
+     "CASE015",
+     "CASE001",
+     "CASE007"
+    ],
+    "CASE015": [
+     "CASE003",
+     "CASE021",
+     "CASE001",
+     "CASE004",
+     "CASE014"
+    ],
+    "CASE021": [
+     "CASE014",
+     "CASE001",
+     "CASE007",
+     "CASE002",
+     "CASE004"
+    ]
+   }
+  },
+  "7": {
+   "0": {
+    "CASE001": [
+     "CASE003",
+     "CASE004",
+     "CASE021",
+     "CASE007",
+     "CASE015",
+     "CASE014",
+     "CASE002"
+    ],
+    "CASE002": [
+     "CASE015",
+     "CASE004",
+     "CASE001",
+     "CASE003",
+     "CASE021",
+     "CASE007",
+     "CASE014"
+    ],
+    "CASE003": [
+     "CASE021",
+     "CASE002",
+     "CASE014",
+     "CASE015",
+     "CASE007",
+     "CASE004",
+     "CASE001"
+    ],
+    "CASE004": [
+     "CASE001",
+     "CASE003",
+     "CASE007",
+     "CASE002",
+     "CASE021",
+     "CASE014",
+     "CASE015"
+    ],
+    "CASE007": [
+     "CASE001",
+     "CASE015",
+     "CASE002",
+     "CASE004",
+     "CASE021",
+     "CASE003",
+     "CASE014"
+    ],
+    "CASE014": [
+     "CASE003",
+     "CASE007",
+     "CASE021",
+     "CASE002",
+     "CASE001",
+     "CASE015",
+     "CASE004"
+    ],
+    "CASE015": [
+     "CASE002",
+     "CASE007",
+     "CASE014",
+     "CASE004",
+     "CASE021",
+     "CASE003",
+     "CASE001"
+    ],
+    "CASE021": [
+     "CASE014",
+     "CASE001",
+     "CASE003",
+     "CASE015",
+     "CASE004",
+     "CASE002",
+     "CASE007"
+    ]
+   }
+  }
+ },
+ "ct20train": {
+  "1": {
+   "0": {
+    "VID02": [
+     "VID37"
+    ],
+    "VID04": [
+     "VID23"
+    ],
+    "VID103": [
+     "VID17"
+    ],
+    "VID11": [
+     "VID103"
+    ],
+    "VID110": [
+     "VID11"
+    ],
+    "VID13": [
+     "VID02"
+    ],
+    "VID17": [
+     "VID02"
+    ],
+    "VID23": [
+     "VID02"
+    ],
+    "VID31": [
+     "VID04"
+    ],
+    "VID37": [
+     "VID31"
+    ],
+    "VID96": [
+     "VID17"
+    ]
+   },
+   "1": {
+    "VID02": [
+     "VID96"
+    ],
+    "VID04": [
+     "VID17"
+    ],
+    "VID103": [
+     "VID23"
+    ],
+    "VID11": [
+     "VID96"
+    ],
+    "VID110": [
+     "VID31"
+    ],
+    "VID13": [
+     "VID23"
+    ],
+    "VID17": [
+     "VID13"
+    ],
+    "VID23": [
+     "VID13"
+    ],
+    "VID31": [
+     "VID96"
+    ],
+    "VID37": [
+     "VID103"
+    ],
+    "VID96": [
+     "VID31"
+    ]
+   },
+   "2": {
+    "VID02": [
+     "VID23"
+    ],
+    "VID04": [
+     "VID02"
+    ],
+    "VID103": [
+     "VID110"
+    ],
+    "VID11": [
+     "VID37"
+    ],
+    "VID110": [
+     "VID17"
+    ],
+    "VID13": [
+     "VID02"
+    ],
+    "VID17": [
+     "VID31"
+    ],
+    "VID23": [
+     "VID31"
+    ],
+    "VID31": [
+     "VID37"
+    ],
+    "VID37": [
+     "VID04"
+    ],
+    "VID96": [
+     "VID02"
+    ]
+   }
+  },
+  "2": {
+   "0": {
+    "VID02": [
+     "VID31",
+     "VID04"
+    ],
+    "VID04": [
+     "VID11",
+     "VID02"
+    ],
+    "VID103": [
+     "VID13",
+     "VID110"
+    ],
+    "VID11": [
+     "VID04",
+     "VID02"
+    ],
+    "VID110": [
+     "VID23",
+     "VID17"
+    ],
+    "VID13": [
+     "VID103",
+     "VID23"
+    ],
+    "VID17": [
+     "VID11",
+     "VID110"
+    ],
+    "VID23": [
+     "VID96",
+     "VID31"
+    ],
+    "VID31": [
+     "VID17",
+     "VID96"
+    ],
+    "VID37": [
+     "VID23",
+     "VID17"
+    ],
+    "VID96": [
+     "VID31",
+     "VID11"
+    ]
+   },
+   "1": {
+    "VID02": [
+     "VID17",
+     "VID31"
+    ],
+    "VID04": [
+     "VID110",
+     "VID13"
+    ],
+    "VID103": [
+     "VID110",
+     "VID13"
+    ],
+    "VID11": [
+     "VID37",
+     "VID02"
+    ],
+    "VID110": [
+     "VID13",
+     "VID11"
+    ],
+    "VID13": [
+     "VID103",
+     "VID17"
+    ],
+    "VID17": [
+     "VID23",
+     "VID13"
+    ],
+    "VID23": [
+     "VID31",
+     "VID11"
+    ],
+    "VID31": [
+     "VID37",
+     "VID103"
+    ],
+    "VID37": [
+     "VID103",
+     "VID23"
+    ],
+    "VID96": [
+     "VID37",
+     "VID02"
+    ]
+   },
+   "2": {
+    "VID02": [
+     "VID31",
+     "VID13"
+    ],
+    "VID04": [
+     "VID11",
+     "VID96"
+    ],
+    "VID103": [
+     "VID02",
+     "VID31"
+    ],
+    "VID11": [
+     "VID23",
+     "VID110"
+    ],
+    "VID110": [
+     "VID37",
+     "VID04"
+    ],
+    "VID13": [
+     "VID37",
+     "VID31"
+    ],
+    "VID17": [
+     "VID31",
+     "VID103"
+    ],
+    "VID23": [
+     "VID13",
+     "VID110"
+    ],
+    "VID31": [
+     "VID96",
+     "VID04"
+    ],
+    "VID37": [
+     "VID13",
+     "VID96"
+    ],
+    "VID96": [
+     "VID103",
+     "VID37"
+    ]
+   }
+  },
+  "3": {
+   "0": {
+    "VID02": [
+     "VID103",
+     "VID31",
+     "VID96"
+    ],
+    "VID04": [
+     "VID11",
+     "VID103",
+     "VID17"
+    ],
+    "VID103": [
+     "VID13",
+     "VID23",
+     "VID37"
+    ],
+    "VID11": [
+     "VID04",
+     "VID13",
+     "VID31"
+    ],
+    "VID110": [
+     "VID31",
+     "VID17",
+     "VID11"
+    ],
+    "VID13": [
+     "VID31",
+     "VID02",
+     "VID110"
+    ],
+    "VID17": [
+     "VID96",
+     "VID11",
+     "VID110"
+    ],
+    "VID23": [
+     "VID110",
+     "VID02",
+     "VID17"
+    ],
+    "VID31": [
+     "VID17",
+     "VID13",
+     "VID96"
+    ],
+    "VID37": [
+     "VID02",
+     "VID04",
+     "VID23"
+    ],
+    "VID96": [
+     "VID31",
+     "VID37",
+     "VID13"
+    ]
+   },
+   "1": {
+    "VID02": [
+     "VID23",
+     "VID04",
+     "VID96"
+    ],
+    "VID04": [
+     "VID103",
+     "VID11",
+     "VID17"
+    ],
+    "VID103": [
+     "VID110",
+     "VID37",
+     "VID31"
+    ],
+    "VID11": [
+     "VID37",
+     "VID103",
+     "VID96"
+    ],
+    "VID110": [
+     "VID31",
+     "VID103",
+     "VID37"
+    ],
+    "VID13": [
+     "VID17",
+     "VID11",
+     "VID04"
+    ],
+    "VID17": [
+     "VID96",
+     "VID31",
+     "VID02"
+    ],
+    "VID23": [
+     "VID02",
+     "VID110",
+     "VID96"
+    ],
+    "VID31": [
+     "VID23",
+     "VID37",
+     "VID02"
+    ],
+    "VID37": [
+     "VID31",
+     "VID103",
+     "VID23"
+    ],
+    "VID96": [
+     "VID02",
+     "VID17",
+     "VID13"
+    ]
+   },
+   "2": {
+    "VID02": [
+     "VID110",
+     "VID103",
+     "VID37"
+    ],
+    "VID04": [
+     "VID23",
+     "VID11",
+     "VID13"
+    ],
+    "VID103": [
+     "VID31",
+     "VID11",
+     "VID04"
+    ],
+    "VID11": [
+     "VID02",
+     "VID31",
+     "VID103"
+    ],
+    "VID110": [
+     "VID13",
+     "VID23",
+     "VID31"
+    ],
+    "VID13": [
+     "VID103",
+     "VID110",
+     "VID37"
+    ],
+    "VID17": [
+     "VID11",
+     "VID37",
+     "VID31"
+    ],
+    "VID23": [
+     "VID11",
+     "VID13",
+     "VID31"
+    ],
+    "VID31": [
+     "VID04",
+     "VID13",
+     "VID02"
+    ],
+    "VID37": [
+     "VID110",
+     "VID23",
+     "VID04"
+    ],
+    "VID96": [
+     "VID23",
+     "VID02",
+     "VID13"
+    ]
+   }
+  },
+  "5": {
+   "0": {
+    "VID02": [
+     "VID103",
+     "VID31",
+     "VID04",
+     "VID23",
+     "VID11"
+    ],
+    "VID04": [
+     "VID103",
+     "VID13",
+     "VID96",
+     "VID31",
+     "VID11"
+    ],
+    "VID103": [
+     "VID96",
+     "VID02",
+     "VID110",
+     "VID23",
+     "VID31"
+    ],
+    "VID11": [
+     "VID31",
+     "VID110",
+     "VID23",
+     "VID04",
+     "VID37"
+    ],
+    "VID110": [
+     "VID17",
+     "VID37",
+     "VID11",
+     "VID23",
+     "VID04"
+    ],
+    "VID13": [
+     "VID103",
+     "VID02",
+     "VID17",
+     "VID23",
+     "VID11"
+    ],
+    "VID17": [
+     "VID110",
+     "VID04",
+     "VID96",
+     "VID37",
+     "VID13"
+    ],
+    "VID23": [
+     "VID17",
+     "VID103",
+     "VID31",
+     "VID13",
+     "VID11"
+    ],
+    "VID31": [
+     "VID110",
+     "VID04",
+     "VID13",
+     "VID17",
+     "VID11"
+    ],
+    "VID37": [
+     "VID23",
+     "VID110",
+     "VID17",
+     "VID04",
+     "VID13"
+    ],
+    "VID96": [
+     "VID31",
+     "VID13",
+     "VID11",
+     "VID02",
+     "VID23"
+    ]
+   },
+   "1": {
+    "VID02": [
+     "VID96",
+     "VID31",
+     "VID13",
+     "VID17",
+     "VID23"
+    ],
+    "VID04": [
+     "VID13",
+     "VID23",
+     "VID17",
+     "VID103",
+     "VID96"
+    ],
+    "VID103": [
+     "VID13",
+     "VID17",
+     "VID02",
+     "VID23",
+     "VID37"
+    ],
+    "VID11": [
+     "VID31",
+     "VID02",
+     "VID37",
+     "VID103",
+     "VID23"
+    ],
+    "VID110": [
+     "VID13",
+     "VID23",
+     "VID04",
+     "VID17",
+     "VID96"
+    ],
+    "VID13": [
+     "VID31",
+     "VID04",
+     "VID37",
+     "VID02",
+     "VID17"
+    ],
+    "VID17": [
+     "VID37",
+     "VID02",
+     "VID31",
+     "VID23",
+     "VID110"
+    ],
+    "VID23": [
+     "VID04",
+     "VID02",
+     "VID110",
+     "VID13",
+     "VID37"
+    ],
+    "VID31": [
+     "VID103",
+     "VID02",
+     "VID13",
+     "VID23",
+     "VID04"
+    ],
+    "VID37": [
+     "VID23",
+     "VID04",
+     "VID103",
+     "VID110",
+     "VID11"
+    ],
+    "VID96": [
+     "VID23",
+     "VID11",
+     "VID17",
+     "VID110",
+     "VID31"
+    ]
+   },
+   "2": {
+    "VID02": [
+     "VID04",
+     "VID37",
+     "VID13",
+     "VID23",
+     "VID17"
+    ],
+    "VID04": [
+     "VID103",
+     "VID31",
+     "VID23",
+     "VID13",
+     "VID11"
+    ],
+    "VID103": [
+     "VID17",
+     "VID96",
+     "VID02",
+     "VID31",
+     "VID23"
+    ],
+    "VID11": [
+     "VID13",
+     "VID31",
+     "VID37",
+     "VID96",
+     "VID103"
+    ],
+    "VID110": [
+     "VID17",
+     "VID13",
+     "VID103",
+     "VID23",
+     "VID04"
+    ],
+    "VID13": [
+     "VID37",
+     "VID04",
+     "VID31",
+     "VID17",
+     "VID103"
+    ],
+    "VID17": [
+     "VID31",
+     "VID37",
+     "VID96",
+     "VID02",
+     "VID110"
+    ],
+    "VID23": [
+     "VID17",
+     "VID11",
+     "VID13",
+     "VID31",
+     "VID110"
+    ],
+    "VID31": [
+     "VID17",
+     "VID37",
+     "VID103",
+     "VID04",
+     "VID23"
+    ],
+    "VID37": [
+     "VID103",
+     "VID23",
+     "VID11",
+     "VID02",
+     "VID17"
+    ],
+    "VID96": [
+     "VID110",
+     "VID103",
+     "VID13",
+     "VID11",
+     "VID02"
+    ]
+   }
+  },
+  "10": {
+   "0": {
+    "VID02": [
+     "VID96",
+     "VID103",
+     "VID23",
+     "VID11",
+     "VID110",
+     "VID37",
+     "VID31",
+     "VID04",
+     "VID13",
+     "VID17"
+    ],
+    "VID04": [
+     "VID02",
+     "VID37",
+     "VID23",
+     "VID96",
+     "VID31",
+     "VID13",
+     "VID17",
+     "VID110",
+     "VID11",
+     "VID103"
+    ],
+    "VID103": [
+     "VID96",
+     "VID02",
+     "VID17",
+     "VID31",
+     "VID110",
+     "VID23",
+     "VID11",
+     "VID13",
+     "VID04",
+     "VID37"
+    ],
+    "VID11": [
+     "VID31",
+     "VID23",
+     "VID96",
+     "VID02",
+     "VID04",
+     "VID37",
+     "VID13",
+     "VID103",
+     "VID17",
+     "VID110"
+    ],
+    "VID110": [
+     "VID13",
+     "VID31",
+     "VID37",
+     "VID02",
+     "VID103",
+     "VID11",
+     "VID96",
+     "VID04",
+     "VID23",
+     "VID17"
+    ],
+    "VID13": [
+     "VID02",
+     "VID37",
+     "VID17",
+     "VID23",
+     "VID11",
+     "VID96",
+     "VID31",
+     "VID110",
+     "VID04",
+     "VID103"
+    ],
+    "VID17": [
+     "VID96",
+     "VID23",
+     "VID02",
+     "VID110",
+     "VID37",
+     "VID31",
+     "VID103",
+     "VID13",
+     "VID04",
+     "VID11"
+    ],
+    "VID23": [
+     "VID37",
+     "VID110",
+     "VID17",
+     "VID31",
+     "VID103",
+     "VID11",
+     "VID04",
+     "VID96",
+     "VID13",
+     "VID02"
+    ],
+    "VID31": [
+     "VID96",
+     "VID103",
+     "VID37",
+     "VID17",
+     "VID04",
+     "VID110",
+     "VID02",
+     "VID13",
+     "VID11",
+     "VID23"
+    ],
+    "VID37": [
+     "VID23",
+     "VID110",
+     "VID17",
+     "VID11",
+     "VID02",
+     "VID13",
+     "VID103",
+     "VID31",
+     "VID04",
+     "VID96"
+    ],
+    "VID96": [
+     "VID04",
+     "VID110",
+     "VID02",
+     "VID11",
+     "VID17",
+     "VID31",
+     "VID103",
+     "VID13",
+     "VID37",
+     "VID23"
+    ]
+   }
+  }
+ }
+}

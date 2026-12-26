@@ -1,0 +1,44 @@
+{
+ "GRASPtr_PARTNER-dam4sam_faithful": {
+  "ba": 0.676,
+  "fwr_vs_ungated": 0.0,
+  "challenge_iou": 59.77,
+  "false_presence": 341,
+  "visible_errors": 402
+ },
+ "GRASPtr_PARTNER-dam4sam_faithful_Gate3c8h": {
+  "ba": 0.8286,
+  "fwr_vs_ungated": 0.0176,
+  "challenge_iou": 72.46,
+  "false_presence": 92,
+  "visible_errors": 249
+ },
+ "GRASPtr_PARTNER-sam2long_p3": {
+  "ba": 0.6991,
+  "fwr_vs_ungated": 0.0013,
+  "challenge_iou": 67.0,
+  "false_presence": 315,
+  "visible_errors": 305
+ },
+ "GRASPtr_PARTNER-sam2long_p3_Gate3c8h": {
+  "ba": 0.8381,
+  "fwr_vs_ungated": 0.0167,
+  "challenge_iou": 74.83,
+  "false_presence": 85,
+  "visible_errors": 208
+ },
+ "GRASPtr_P1_Igt": {
+  "ba": 0.7163,
+  "fwr_vs_ungated": 0.0013,
+  "challenge_iou": 64.0,
+  "false_presence": 287,
+  "visible_errors": 330
+ },
+ "GRASPtr_P1_Igt_Gate3c8h": {
+  "ba": 0.8317,
+  "fwr_vs_ungated": 0.0146,
+  "challenge_iou": 74.14,
+  "false_presence": 77,
+  "visible_errors": 215
+ }
+}

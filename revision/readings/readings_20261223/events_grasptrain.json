@@ -1,0 +1,53 @@
+{
+ "GRASPtr_P1cm": {
+  "hours": 18.011,
+  "false_events": 640,
+  "false_events_per_hour": 35.5,
+  "false_seconds": {
+   "median": 45.0,
+   "p90": 210.0
+  },
+  "returns": 573,
+  "unrecovered_share": 0.419,
+  "recovery_seconds": {
+   "median": 0.0,
+   "p90": 35.0
+  },
+  "corrections": 1083,
+  "corrections_per_hour": 60.1
+ },
+ "GRASPtr_P1cm_Gate3c8h": {
+  "hours": 18.011,
+  "false_events": 356,
+  "false_events_per_hour": 19.8,
+  "false_seconds": {
+   "median": 35.0,
+   "p90": 105.0
+  },
+  "returns": 573,
+  "unrecovered_share": 0.276,
+  "recovery_seconds": {
+   "median": 0.0,
+   "p90": 35.0
+  },
+  "corrections": 884,
+  "corrections_per_hour": 49.1
+ },
+ "GRASPtr_VM50Q_Gate3c8h": {
+  "hours": 18.011,
+  "false_events": 393,
+  "false_events_per_hour": 21.8,
+  "false_seconds": {
+   "median": 35.0,
+   "p90": 105.0
+  },
+  "returns": 573,
+  "unrecovered_share": 0.143,
+  "recovery_seconds": {
+   "median": 0.0,
+   "p90": 35.0
+  },
+  "corrections": 883,
+  "corrections_per_hour": 49.0
+ }
+}

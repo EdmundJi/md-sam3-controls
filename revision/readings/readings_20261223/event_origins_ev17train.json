@@ -1,0 +1,20 @@
+{
+ "false_drawing": {
+  "before": 48,
+  "removed": 3,
+  "kept_as_one": 40,
+  "split": 5,
+  "pieces_of_split": 12,
+  "new": 0,
+  "after": 52
+ },
+ "wrong_while_present": {
+  "before": 92,
+  "removed": 0,
+  "kept_as_one": 90,
+  "split": 2,
+  "pieces_of_split": 4,
+  "new": 0,
+  "after": 94
+ }
+}

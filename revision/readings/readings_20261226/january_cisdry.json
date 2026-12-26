@@ -1,0 +1,101 @@
+{
+ "gate": [
+  0.1,
+  null
+ ],
+ "wrong_cost": 8.0,
+ "frames": 328,
+ "checks": {
+  "gain_and_interval": true,
+  "direction": true,
+  "false_withdrawal": false,
+  "challenge_iou": true
+ },
+ "confirmed": false,
+ "videos": [
+  "VID23"
+ ],
+ "segments": 3,
+ "classes": [
+  1,
+  2,
+  3
+ ],
+ "runs": {
+  "CISdry_P1cm_Fused": {
+   "ba": 0.7106776717744165,
+   "fwr": 0.0,
+   "challenge_iou": 54.22988035402848
+  },
+  "CISdry_P1cm_Gate3c8h_Fused": {
+   "ba": 0.837803003539204,
+   "fwr": 0.14963503649635038,
+   "challenge_iou": 64.3921535893764
+  }
+ },
+ "against_reference": {
+  "CISdry_P1cm_Gate3c8h_Fused": {
+   "ba": {
+    "gain": 0.12712533176478746,
+    "ci95": [
+     0.12712533176478746,
+     0.12712533176478746
+    ],
+    "per_case": [
+     0.1271
+    ],
+    "positive": 1,
+    "sign_flip_p": 0.5
+   },
+   "challenge_iou": 10.16227323534791,
+   "challenge_ci95": [
+    10.16227323534791,
+    10.16227323534791
+   ]
+  }
+ },
+ "overlap_by_class_number": {
+  "videos": [
+   "VID23"
+  ],
+  "segments": 3,
+  "classes": [
+   1,
+   2,
+   3
+  ],
+  "runs": {
+   "CISdry_P1cm": {
+    "ba": 0.7005818839747954,
+    "fwr": 0.0,
+    "challenge_iou": 50.29973818631549
+   },
+   "CISdry_P1cm_Gate3c8h": {
+    "ba": 0.8433849829337404,
+    "fwr": 0.18861209964412812,
+    "challenge_iou": 64.4071748592798
+   }
+  },
+  "against_reference": {
+   "CISdry_P1cm_Gate3c8h": {
+    "ba": {
+     "gain": 0.14280309895894505,
+     "ci95": [
+      0.14280309895894505,
+      0.14280309895894505
+     ],
+     "per_case": [
+      0.1428
+     ],
+     "positive": 1,
+     "sign_flip_p": 0.5
+    },
+    "challenge_iou": 14.107436672964319,
+    "challenge_ci95": [
+     14.107436672964319,
+     14.107436672964319
+    ]
+   }
+  }
+ }
+}

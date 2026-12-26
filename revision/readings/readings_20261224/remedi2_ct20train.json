@@ -1,0 +1,44 @@
+{
+ "CT20tr_P1_Igt": {
+  "challenge_iou": 54.74,
+  "mciou_star": 46.28,
+  "biou": 61.13,
+  "iou": 47.35,
+  "mciou": 27.22,
+  "challenge_gain": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ],
+  "ba": 0.722,
+  "fwr": 0.0041
+ },
+ "CT20tr_REMEDI2-rm_om7": {
+  "challenge_iou": 55.85,
+  "mciou_star": 53.53,
+  "biou": 62.14,
+  "iou": 48.23,
+  "mciou": 28.02,
+  "challenge_gain": 1.11,
+  "ci95": [
+   -2.11,
+   4.52
+  ],
+  "ba": 0.7142,
+  "fwr": 0.0399
+ },
+ "CT20tr_REMEDI2-rm_om7_fused": {
+  "challenge_iou": 61.12,
+  "mciou_star": 52.03,
+  "biou": 62.14,
+  "iou": 50.1,
+  "mciou": 30.07,
+  "challenge_gain": 6.38,
+  "ci95": [
+   -0.83,
+   12.14
+  ],
+  "ba": 0.8019,
+  "fwr": 0.0823
+ }
+}

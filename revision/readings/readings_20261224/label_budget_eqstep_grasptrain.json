@@ -1,0 +1,51 @@
+{
+ "weights_checked": 48,
+ "dense_s_eqstep_k1_draw0": {
+  "ba": 0.7505,
+  "fwr": 0.0201,
+  "challenge_iou": 68.12,
+  "false_presence": 223,
+  "visible_errors": 236,
+  "agrees": true
+ },
+ "dense_s_eqstep_k1_draw1": {
+  "ba": 0.7901,
+  "fwr": 0.0174,
+  "challenge_iou": 67.89,
+  "false_presence": 185,
+  "visible_errors": 258,
+  "agrees": true
+ },
+ "dense_s_eqstep_k1_draw2": {
+  "ba": 0.7822,
+  "fwr": 0.0161,
+  "challenge_iou": 69.09,
+  "false_presence": 194,
+  "visible_errors": 243,
+  "agrees": true
+ },
+ "dense_s_eqstep_k3_draw0": {
+  "ba": 0.8461,
+  "fwr": 0.0094,
+  "challenge_iou": 73.76,
+  "false_presence": 158,
+  "visible_errors": 186,
+  "agrees": true
+ },
+ "dense_s_eqstep_k3_draw1": {
+  "ba": 0.8386,
+  "fwr": 0.0067,
+  "challenge_iou": 73.99,
+  "false_presence": 164,
+  "visible_errors": 175,
+  "agrees": true
+ },
+ "dense_s_eqstep_k3_draw2": {
+  "ba": 0.8226,
+  "fwr": 0.0148,
+  "challenge_iou": 74.06,
+  "false_presence": 171,
+  "visible_errors": 179,
+  "agrees": true
+ }
+}

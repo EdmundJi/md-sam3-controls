@@ -1,0 +1,70 @@
+{
+ "gate": [
+  0.1,
+  null
+ ],
+ "frames_reproduced": 2204,
+ "runs": {
+  "CT20te_P1cm": {
+   "ba": 0.6442,
+   "fwr": 0.0035,
+   "challenge_iou": 45.37
+  },
+  "CT20te_P1cm_Gate3c8h": {
+   "ba": 0.8057,
+   "fwr": 0.0218,
+   "challenge_iou": 58.65
+  },
+  "CT20te_P1cm_Fused": {
+   "ba": 0.738,
+   "fwr": 0.0212,
+   "challenge_iou": 55.74
+  },
+  "CT20te_P1cm_Gate3c8h_Fused": {
+   "ba": 0.8291,
+   "fwr": 0.023,
+   "challenge_iou": 59.73
+  }
+ },
+ "gains": {
+  "CT20te_P1cm_Gate3c8h_Fused - CT20te_P1cm_Fused": {
+   "ba": 0.0911,
+   "ba_ci95": [
+    0.0607,
+    0.1156
+   ],
+   "ba_positive": "5/5",
+   "challenge_iou": 4.0,
+   "challenge_ci95": [
+    1.48,
+    8.12
+   ]
+  },
+  "CT20te_P1cm_Fused - CT20te_P1cm": {
+   "ba": 0.0938,
+   "ba_ci95": [
+    0.0661,
+    0.1207
+   ],
+   "ba_positive": "5/5",
+   "challenge_iou": 10.36,
+   "challenge_ci95": [
+    6.9,
+    16.48
+   ]
+  },
+  "CT20te_P1cm_Gate3c8h - CT20te_P1cm": {
+   "ba": 0.1616,
+   "ba_ci95": [
+    0.1226,
+    0.184
+   ],
+   "ba_positive": "5/5",
+   "challenge_iou": 13.27,
+   "challenge_ci95": [
+    8.18,
+    22.13
+   ]
+  }
+ }
+}

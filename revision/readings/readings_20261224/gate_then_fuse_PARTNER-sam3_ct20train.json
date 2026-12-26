@@ -1,0 +1,37 @@
+{
+ "P1": {
+  "ba": 0.722,
+  "fwr": 0.0041,
+  "challenge_iou": 54.74
+ },
+ "ungated": {
+  "ba": 0.8038,
+  "fwr": 0.0383,
+  "challenge_iou": 62.95
+ },
+ "linear1_d0": {
+  "ba": 0.7931,
+  "fwr": 0.0432,
+  "challenge_iou": 63.25
+ },
+ "linear1_d1": {
+  "ba": 0.7975,
+  "fwr": 0.0375,
+  "challenge_iou": 63.68
+ },
+ "linear1_d2": {
+  "ba": 0.772,
+  "fwr": 0.0399,
+  "challenge_iou": 63.61
+ },
+ "linearall_d0": {
+  "ba": 0.8447,
+  "fwr": 0.0196,
+  "challenge_iou": 64.95
+ },
+ "headall": {
+  "ba": 0.9026,
+  "fwr": 0.0481,
+  "challenge_iou": 64.38
+ }
+}

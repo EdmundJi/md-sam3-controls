@@ -1,0 +1,50 @@
+{
+ "sam3": {
+  "1": {
+   "present": 1526.0,
+   "absent": 63.0,
+   "iou": 74.9812,
+   "sensitivity": 0.9993,
+   "specificity": 0.0
+  },
+  "2": {
+   "present": 872.0,
+   "absent": 79.0,
+   "iou": 84.2582,
+   "sensitivity": 0.9839,
+   "specificity": 0.9747
+  }
+ },
+ "one": {
+  "1": {
+   "present": 1526.0,
+   "absent": 63.0,
+   "iou": 74.3426,
+   "sensitivity": 0.9897,
+   "specificity": 0.0
+  },
+  "2": {
+   "present": 872.0,
+   "absent": 79.0,
+   "iou": 79.8179,
+   "sensitivity": 0.9174,
+   "specificity": 0.9789
+  }
+ },
+ "all": {
+  "1": {
+   "present": 1526.0,
+   "absent": 63.0,
+   "iou": 73.3075,
+   "sensitivity": 0.9718,
+   "specificity": 0.0635
+  },
+  "2": {
+   "present": 872.0,
+   "absent": 79.0,
+   "iou": 84.8917,
+   "sensitivity": 0.9782,
+   "specificity": 0.9747
+  }
+ }
+}

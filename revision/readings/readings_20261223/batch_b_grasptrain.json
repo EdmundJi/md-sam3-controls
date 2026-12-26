@@ -1,0 +1,51 @@
+{
+ "sam3_p1": {
+  "ba": 0.7129,
+  "fwr_vs_p1": 0.0013,
+  "challenge_iou": 63.59,
+  "false_presence": 307,
+  "visible_errors": 338
+ },
+ "dense_s_only": {
+  "ba": 0.8662,
+  "fwr_vs_p1": 0.0067,
+  "challenge_iou": 76.18,
+  "false_presence": 136,
+  "visible_errors": 153
+ },
+ "s_vm50_gate": {
+  "ba": 0.7597,
+  "fwr_vs_p1": 0.0174,
+  "challenge_iou": 73.59,
+  "false_presence": 253,
+  "visible_errors": 210
+ },
+ "s_output_fallback_only": {
+  "ba": 0.7532,
+  "fwr_vs_p1": 0.0148,
+  "challenge_iou": 73.99,
+  "false_presence": 261,
+  "visible_errors": 205
+ },
+ "bidir_twopath_p1": {
+  "ba": 0.7419,
+  "fwr_vs_p1": 0.0148,
+  "challenge_iou": 73.96,
+  "false_presence": 280,
+  "visible_errors": 207
+ },
+ "bidir_twopath_box": {
+  "ba": 0.7357,
+  "fwr_vs_p1": 0.0148,
+  "challenge_iou": 70.54,
+  "false_presence": 286,
+  "visible_errors": 244
+ },
+ "bidir_twopath_auto": {
+  "ba": 0.7231,
+  "fwr_vs_p1": 0.0322,
+  "challenge_iou": 61.66,
+  "false_presence": 298,
+  "visible_errors": 319
+ }
+}

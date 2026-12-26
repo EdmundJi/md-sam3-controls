@@ -1,0 +1,502 @@
+[
+ {
+  "dataset_id": 1,
+  "challenge_iou": 81.8,
+  "iou": 81.8,
+  "mciou": 75.76,
+  "per_class": {
+   "BF": 90.02,
+   "PF": 61.5,
+   "LND": 0.0,
+   "VS": 0.0,
+   "GR": 0.0,
+   "MCS": 0.0,
+   "UP": 0.0
+  },
+  "mciou_instantiable": 75.76,
+  "per_class_instantiable": {
+   "BF": 90.02,
+   "PF": 61.5,
+   "LND": 0.0,
+   "VS": 0.0,
+   "GR": 0.0,
+   "MCS": 0.0,
+   "UP": 0.0
+  },
+  "n_frames_per_class": {
+   "BF": 74,
+   "PF": 66,
+   "LND": 0,
+   "VS": 0,
+   "GR": 0,
+   "MCS": 0,
+   "UP": 0
+  },
+  "n_frames_per_class_instantiable": {
+   "BF": 74,
+   "PF": 66,
+   "LND": 0,
+   "VS": 0,
+   "GR": 0,
+   "MCS": 0,
+   "UP": 0
+  },
+  "num_frames": 74,
+  "biou": 81.8,
+  "biou_nonempty": 81.8,
+  "n_frames_nonempty": 74,
+  "ciou_cls_gt": 77.4,
+  "ciou_cls_union": 77.4,
+  "cum_miou": 73.15
+ },
+ {
+  "dataset_id": 2,
+  "challenge_iou": 90.81,
+  "iou": 90.81,
+  "mciou": 45.4,
+  "per_class": {
+   "BF": 0.0,
+   "PF": 90.81,
+   "LND": 0.0,
+   "VS": 0.0,
+   "GR": 0.0,
+   "MCS": 0.0,
+   "UP": 0.0
+  },
+  "mciou_instantiable": 90.81,
+  "per_class_instantiable": {
+   "BF": 0.0,
+   "PF": 90.81,
+   "LND": 0.0,
+   "VS": 0.0,
+   "GR": 0.0,
+   "MCS": 0.0,
+   "UP": 0.0
+  },
+  "n_frames_per_class": {
+   "BF": 0,
+   "PF": 74,
+   "LND": 0,
+   "VS": 2,
+   "GR": 0,
+   "MCS": 0,
+   "UP": 0
+  },
+  "n_frames_per_class_instantiable": {
+   "BF": 0,
+   "PF": 74,
+   "LND": 0,
+   "VS": 0,
+   "GR": 0,
+   "MCS": 0,
+   "UP": 0
+  },
+  "num_frames": 74,
+  "biou": 90.81,
+  "biou_nonempty": 90.81,
+  "n_frames_nonempty": 74,
+  "ciou_cls_gt": 89.55,
+  "ciou_cls_union": 89.55,
+  "cum_miou": 45.48
+ },
+ {
+  "dataset_id": 3,
+  "challenge_iou": 86.24,
+  "iou": 86.24,
+  "mciou": 43.12,
+  "per_class": {
+   "BF": 0.0,
+   "PF": 0.0,
+   "LND": 86.23,
+   "VS": 0.0,
+   "GR": 0.0,
+   "MCS": 0.0,
+   "UP": 0.0
+  },
+  "mciou_instantiable": 86.23,
+  "per_class_instantiable": {
+   "BF": 0.0,
+   "PF": 0.0,
+   "LND": 86.23,
+   "VS": 0.0,
+   "GR": 0.0,
+   "MCS": 0.0,
+   "UP": 0.0
+  },
+  "n_frames_per_class": {
+   "BF": 0,
+   "PF": 0,
+   "LND": 74,
+   "VS": 0,
+   "GR": 0,
+   "MCS": 3,
+   "UP": 0
+  },
+  "n_frames_per_class_instantiable": {
+   "BF": 0,
+   "PF": 0,
+   "LND": 74,
+   "VS": 0,
+   "GR": 0,
+   "MCS": 0,
+   "UP": 0
+  },
+  "num_frames": 74,
+  "biou": 86.24,
+  "biou_nonempty": 86.24,
+  "n_frames_nonempty": 74,
+  "ciou_cls_gt": 84.33,
+  "ciou_cls_union": 84.33,
+  "cum_miou": 42.46
+ },
+ {
+  "dataset_id": 4,
+  "challenge_iou": 94.96,
+  "iou": 94.96,
+  "mciou": 62.96,
+  "per_class": {
+   "BF": 0.0,
+   "PF": 93.15,
+   "LND": 95.74,
+   "VS": 0.0,
+   "GR": 0.0,
+   "MCS": 0.0,
+   "UP": 0.0
+  },
+  "mciou_instantiable": 94.44,
+  "per_class_instantiable": {
+   "BF": 0.0,
+   "PF": 93.15,
+   "LND": 95.74,
+   "VS": 0.0,
+   "GR": 0.0,
+   "MCS": 0.0,
+   "UP": 0.0
+  },
+  "n_frames_per_class": {
+   "BF": 0,
+   "PF": 74,
+   "LND": 74,
+   "VS": 0,
+   "GR": 0,
+   "MCS": 1,
+   "UP": 0
+  },
+  "n_frames_per_class_instantiable": {
+   "BF": 0,
+   "PF": 74,
+   "LND": 74,
+   "VS": 0,
+   "GR": 0,
+   "MCS": 0,
+   "UP": 0
+  },
+  "num_frames": 74,
+  "biou": 94.96,
+  "biou_nonempty": 94.96,
+  "n_frames_nonempty": 74,
+  "ciou_cls_gt": 94.02,
+  "ciou_cls_union": 94.02,
+  "cum_miou": 62.99
+ },
+ {
+  "dataset_id": 5,
+  "challenge_iou": 92.78,
+  "iou": 92.78,
+  "mciou": 60.15,
+  "per_class": {
+   "BF": 87.6,
+   "PF": 0.0,
+   "LND": 0.0,
+   "VS": 92.85,
+   "GR": 0.0,
+   "MCS": 0.0,
+   "UP": 0.0
+  },
+  "mciou_instantiable": 90.22,
+  "per_class_instantiable": {
+   "BF": 87.6,
+   "PF": 0.0,
+   "LND": 0.0,
+   "VS": 92.85,
+   "GR": 0.0,
+   "MCS": 0.0,
+   "UP": 0.0
+  },
+  "n_frames_per_class": {
+   "BF": 64,
+   "PF": 0,
+   "LND": 0,
+   "VS": 60,
+   "GR": 1,
+   "MCS": 0,
+   "UP": 0
+  },
+  "n_frames_per_class_instantiable": {
+   "BF": 64,
+   "PF": 0,
+   "LND": 0,
+   "VS": 60,
+   "GR": 0,
+   "MCS": 0,
+   "UP": 0
+  },
+  "num_frames": 74,
+  "biou": 92.78,
+  "biou_nonempty": 92.78,
+  "n_frames_nonempty": 74,
+  "ciou_cls_gt": 88.38,
+  "ciou_cls_union": 82.0,
+  "cum_miou": 55.02
+ },
+ {
+  "dataset_id": 6,
+  "challenge_iou": 92.93,
+  "iou": 92.93,
+  "mciou": 55.24,
+  "per_class": {
+   "BF": 0.0,
+   "PF": 73.8,
+   "LND": 91.93,
+   "VS": 0.0,
+   "GR": 0.0,
+   "MCS": 0.0,
+   "UP": 0.0
+  },
+  "mciou_instantiable": 82.87,
+  "per_class_instantiable": {
+   "BF": 0.0,
+   "PF": 73.8,
+   "LND": 91.93,
+   "VS": 0.0,
+   "GR": 0.0,
+   "MCS": 0.0,
+   "UP": 0.0
+  },
+  "n_frames_per_class": {
+   "BF": 0,
+   "PF": 66,
+   "LND": 74,
+   "VS": 0,
+   "GR": 7,
+   "MCS": 0,
+   "UP": 0
+  },
+  "n_frames_per_class_instantiable": {
+   "BF": 0,
+   "PF": 66,
+   "LND": 74,
+   "VS": 0,
+   "GR": 0,
+   "MCS": 0,
+   "UP": 0
+  },
+  "num_frames": 74,
+  "biou": 92.93,
+  "biou_nonempty": 92.93,
+  "n_frames_nonempty": 74,
+  "ciou_cls_gt": 81.43,
+  "ciou_cls_union": 76.95,
+  "cum_miou": 48.3
+ },
+ {
+  "dataset_id": 7,
+  "challenge_iou": 64.3,
+  "iou": 64.3,
+  "mciou": 31.95,
+  "per_class": {
+   "BF": 68.32,
+   "PF": 0.0,
+   "LND": 0.0,
+   "VS": 27.52,
+   "GR": 0.0,
+   "MCS": 0.0,
+   "UP": 0.0
+  },
+  "mciou_instantiable": 47.92,
+  "per_class_instantiable": {
+   "BF": 68.32,
+   "PF": 0.0,
+   "LND": 0.0,
+   "VS": 27.52,
+   "GR": 0.0,
+   "MCS": 0.0,
+   "UP": 0.0
+  },
+  "n_frames_per_class": {
+   "BF": 74,
+   "PF": 0,
+   "LND": 0,
+   "VS": 53,
+   "GR": 19,
+   "MCS": 0,
+   "UP": 0
+  },
+  "n_frames_per_class_instantiable": {
+   "BF": 74,
+   "PF": 0,
+   "LND": 0,
+   "VS": 53,
+   "GR": 0,
+   "MCS": 0,
+   "UP": 0
+  },
+  "num_frames": 74,
+  "biou": 64.3,
+  "biou_nonempty": 64.3,
+  "n_frames_nonempty": 74,
+  "ciou_cls_gt": 51.76,
+  "ciou_cls_union": 47.2,
+  "cum_miou": 32.06
+ },
+ {
+  "dataset_id": 8,
+  "challenge_iou": 95.51,
+  "iou": 95.51,
+  "mciou": 63.59,
+  "per_class": {
+   "BF": 95.8,
+   "PF": 0.0,
+   "LND": 0.0,
+   "VS": 0.0,
+   "GR": 0.0,
+   "MCS": 94.98,
+   "UP": 0.0
+  },
+  "mciou_instantiable": 95.39,
+  "per_class_instantiable": {
+   "BF": 95.8,
+   "PF": 0.0,
+   "LND": 0.0,
+   "VS": 0.0,
+   "GR": 0.0,
+   "MCS": 94.98,
+   "UP": 0.0
+  },
+  "n_frames_per_class": {
+   "BF": 74,
+   "PF": 0,
+   "LND": 0,
+   "VS": 0,
+   "GR": 0,
+   "MCS": 74,
+   "UP": 3
+  },
+  "n_frames_per_class_instantiable": {
+   "BF": 74,
+   "PF": 0,
+   "LND": 0,
+   "VS": 0,
+   "GR": 0,
+   "MCS": 74,
+   "UP": 0
+  },
+  "num_frames": 74,
+  "biou": 95.51,
+  "biou_nonempty": 95.51,
+  "n_frames_nonempty": 74,
+  "ciou_cls_gt": 94.1,
+  "ciou_cls_union": 94.1,
+  "cum_miou": 63.75
+ },
+ {
+  "dataset_id": 9,
+  "challenge_iou": 82.44,
+  "iou": 82.44,
+  "mciou": 59.6,
+  "per_class": {
+   "BF": 80.72,
+   "PF": 73.03,
+   "LND": 0.0,
+   "VS": 0.0,
+   "GR": 0.0,
+   "MCS": 84.65,
+   "UP": 0.0
+  },
+  "mciou_instantiable": 79.47,
+  "per_class_instantiable": {
+   "BF": 80.72,
+   "PF": 73.03,
+   "LND": 0.0,
+   "VS": 0.0,
+   "GR": 0.0,
+   "MCS": 84.65,
+   "UP": 0.0
+  },
+  "n_frames_per_class": {
+   "BF": 255,
+   "PF": 253,
+   "LND": 0,
+   "VS": 0,
+   "GR": 0,
+   "MCS": 297,
+   "UP": 2
+  },
+  "n_frames_per_class_instantiable": {
+   "BF": 255,
+   "PF": 253,
+   "LND": 0,
+   "VS": 0,
+   "GR": 0,
+   "MCS": 297,
+   "UP": 0
+  },
+  "num_frames": 299,
+  "biou": 82.44,
+  "biou_nonempty": 82.44,
+  "n_frames_nonempty": 299,
+  "ciou_cls_gt": 80.25,
+  "ciou_cls_union": 80.07,
+  "cum_miou": 56.03
+ },
+ {
+  "dataset_id": 10,
+  "challenge_iou": 94.29,
+  "iou": 94.29,
+  "mciou": 47.14,
+  "per_class": {
+   "BF": 0.0,
+   "PF": 0.0,
+   "LND": 94.28,
+   "VS": 0.0,
+   "GR": 0.0,
+   "MCS": 0.0,
+   "UP": 0.0
+  },
+  "mciou_instantiable": 94.28,
+  "per_class_instantiable": {
+   "BF": 0.0,
+   "PF": 0.0,
+   "LND": 94.28,
+   "VS": 0.0,
+   "GR": 0.0,
+   "MCS": 0.0,
+   "UP": 0.0
+  },
+  "n_frames_per_class": {
+   "BF": 0,
+   "PF": 0,
+   "LND": 299,
+   "VS": 0,
+   "GR": 0,
+   "MCS": 35,
+   "UP": 0
+  },
+  "n_frames_per_class_instantiable": {
+   "BF": 0,
+   "PF": 0,
+   "LND": 299,
+   "VS": 0,
+   "GR": 0,
+   "MCS": 0,
+   "UP": 0
+  },
+  "num_frames": 299,
+  "biou": 94.29,
+  "biou_nonempty": 94.29,
+  "n_frames_nonempty": 299,
+  "ciou_cls_gt": 88.74,
+  "ciou_cls_union": 88.74,
+  "cum_miou": 47.24
+ }
+]

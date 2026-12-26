@@ -1,0 +1,14 @@
+{
+ "challenge_iou": 83.98,
+ "biou": 83.98,
+ "num_frames": 4868,
+ "picks": [
+  12,
+  13
+ ],
+ "runs": [
+  "/workspace/results/ipcai/TESTcholecL_delall",
+  "/workspace/results/ipcai/TESTcholecL_Q50-shift_s14"
+ ],
+ "rule": "seq"
+}

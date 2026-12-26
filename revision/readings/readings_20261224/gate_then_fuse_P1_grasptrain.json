@@ -1,0 +1,52 @@
+{
+ "P1": {
+  "ba": 0.7163,
+  "fwr": 0.0013,
+  "challenge_iou": 64.0
+ },
+ "ungated": {
+  "ba": 0.7998,
+  "fwr": 0.0199,
+  "challenge_iou": 72.98
+ },
+ "linear1_d0": {
+  "ba": 0.8514,
+  "fwr": 0.0398,
+  "challenge_iou": 73.29
+ },
+ "linear1_d1": {
+  "ba": 0.8433,
+  "fwr": 0.0345,
+  "challenge_iou": 73.55
+ },
+ "linear1_d2": {
+  "ba": 0.8498,
+  "fwr": 0.0372,
+  "challenge_iou": 73.25
+ },
+ "linearall_d0": {
+  "ba": 0.8518,
+  "fwr": 0.0292,
+  "challenge_iou": 73.48
+ },
+ "headall": {
+  "ba": 0.8815,
+  "fwr": 0.0226,
+  "challenge_iou": 74.97
+ },
+ "mtgated_d0": {
+  "ba": 0.8727,
+  "fwr": 0.0252,
+  "challenge_iou": 74.86
+ },
+ "mtgated_d1": {
+  "ba": 0.8773,
+  "fwr": 0.0252,
+  "challenge_iou": 74.63
+ },
+ "mtgated_d2": {
+  "ba": 0.8762,
+  "fwr": 0.0279,
+  "challenge_iou": 74.6
+ }
+}

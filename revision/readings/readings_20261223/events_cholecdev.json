@@ -1,0 +1,53 @@
+{
+ "DEVcholecL_P1cm": {
+  "hours": 0.018,
+  "false_events": 5,
+  "false_events_per_hour": 285.2,
+  "false_seconds": {
+   "median": 0.08,
+   "p90": 1.9
+  },
+  "returns": 4,
+  "unrecovered_share": 0.5,
+  "recovery_seconds": {
+   "median": 0.02,
+   "p90": 0.04
+  },
+  "corrections": 21,
+  "corrections_per_hour": 1197.7
+ },
+ "DEVcholecL_P1_Gate3c8h": {
+  "hours": 0.018,
+  "false_events": 5,
+  "false_events_per_hour": 285.2,
+  "false_seconds": {
+   "median": 0.08,
+   "p90": 1.9
+  },
+  "returns": 4,
+  "unrecovered_share": 0.5,
+  "recovery_seconds": {
+   "median": 0.02,
+   "p90": 0.04
+  },
+  "corrections": 21,
+  "corrections_per_hour": 1197.7
+ },
+ "DEVcholecL_VM50Q_Gate3c8h": {
+  "hours": 0.018,
+  "false_events": 9,
+  "false_events_per_hour": 513.3,
+  "false_seconds": {
+   "median": 0.08,
+   "p90": 0.78
+  },
+  "returns": 4,
+  "unrecovered_share": 0.25,
+  "recovery_seconds": {
+   "median": 0.04,
+   "p90": 2.73
+  },
+  "corrections": 28,
+  "corrections_per_hour": 1597.0
+ }
+}

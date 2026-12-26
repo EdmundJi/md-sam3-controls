@@ -1,0 +1,238 @@
+{
+ "surgeries": 11,
+ "frames_reproduced": 3738,
+ "runs": {
+  "CT20tr_WHOLE-P1": {
+   "ba": 0.63728027464838,
+   "fwr": 0.003230272265805261,
+   "challenge_iou": 34.27010853067644,
+   "longest_false_presence_s": 561.0,
+   "by_minutes_since_prompt": {
+    "0": {
+     "present": 2782,
+     "absent": 3987,
+     "false_presence": 1985,
+     "visible_errors": 1278
+    },
+    "10": {
+     "present": 1528,
+     "absent": 2868,
+     "false_presence": 1232,
+     "visible_errors": 1179
+    },
+    "20": {
+     "present": 848,
+     "absent": 1427,
+     "false_presence": 534,
+     "visible_errors": 631
+    },
+    "30": {
+     "present": 443,
+     "absent": 793,
+     "false_presence": 190,
+     "visible_errors": 367
+    },
+    "40": {
+     "present": 268,
+     "absent": 446,
+     "false_presence": 108,
+     "visible_errors": 247
+    },
+    "50": {
+     "present": 35,
+     "absent": 50,
+     "false_presence": 8,
+     "visible_errors": 35
+    }
+   },
+   "ba_by_surgery": {
+    "VID02": 0.631591717727245,
+    "VID04": 0.6939434043663724,
+    "VID103": 0.790831528010289,
+    "VID11": 0.5785624909223969,
+    "VID110": 0.6087327818064325,
+    "VID13": 0.748178287249439,
+    "VID17": 0.6306297264399096,
+    "VID23": 0.7157284578571339,
+    "VID31": 0.6094863351147598,
+    "VID37": 0.6287389418861423,
+    "VID96": 0.6261919662804678
+   }
+  },
+  "CT20tr_WHOLE-P1_Gate3c8h": {
+   "ba": 0.8107443405870747,
+   "fwr": 0.018920166128287955,
+   "challenge_iou": 57.39720834699368,
+   "longest_false_presence_s": 84.0,
+   "by_minutes_since_prompt": {
+    "0": {
+     "present": 2782,
+     "absent": 3987,
+     "false_presence": 331,
+     "visible_errors": 1010
+    },
+    "10": {
+     "present": 1528,
+     "absent": 2868,
+     "false_presence": 207,
+     "visible_errors": 614
+    },
+    "20": {
+     "present": 848,
+     "absent": 1427,
+     "false_presence": 99,
+     "visible_errors": 369
+    },
+    "30": {
+     "present": 443,
+     "absent": 793,
+     "false_presence": 54,
+     "visible_errors": 209
+    },
+    "40": {
+     "present": 268,
+     "absent": 446,
+     "false_presence": 32,
+     "visible_errors": 114
+    },
+    "50": {
+     "present": 35,
+     "absent": 50,
+     "false_presence": 0,
+     "visible_errors": 26
+    }
+   },
+   "ba_by_surgery": {
+    "VID02": 0.8234556240513429,
+    "VID04": 0.8050409605474269,
+    "VID103": 0.8807730207261305,
+    "VID11": 0.8301017737278665,
+    "VID110": 0.748412062282651,
+    "VID13": 0.8712661571950054,
+    "VID17": 0.8365970410564852,
+    "VID23": 0.8210738381372482,
+    "VID31": 0.7732586017075599,
+    "VID37": 0.7937351195981303,
+    "VID96": 0.7278823884490464
+   }
+  },
+  "CT20tr_WHOLE-P1_Fused": {
+   "ba": 0.7527672181599075,
+   "fwr": 0.0373788647900323,
+   "challenge_iou": 52.40582362285614,
+   "longest_false_presence_s": 185.0,
+   "by_minutes_since_prompt": {
+    "0": {
+     "present": 2782,
+     "absent": 3987,
+     "false_presence": 1427,
+     "visible_errors": 1079
+    },
+    "10": {
+     "present": 1528,
+     "absent": 2868,
+     "false_presence": 851,
+     "visible_errors": 754
+    },
+    "20": {
+     "present": 848,
+     "absent": 1427,
+     "false_presence": 388,
+     "visible_errors": 419
+    },
+    "30": {
+     "present": 443,
+     "absent": 793,
+     "false_presence": 180,
+     "visible_errors": 256
+    },
+    "40": {
+     "present": 268,
+     "absent": 446,
+     "false_presence": 87,
+     "visible_errors": 163
+    },
+    "50": {
+     "present": 35,
+     "absent": 50,
+     "false_presence": 9,
+     "visible_errors": 33
+    }
+   },
+   "ba_by_surgery": {
+    "VID02": 0.7711276982488374,
+    "VID04": 0.7473573196440902,
+    "VID103": 0.8751929388087542,
+    "VID11": 0.7192675516211293,
+    "VID110": 0.6990979061490782,
+    "VID13": 0.7826308322639993,
+    "VID17": 0.7193369173083594,
+    "VID23": 0.7776908720706648,
+    "VID31": 0.7848922665884971,
+    "VID37": 0.680285905288833,
+    "VID96": 0.6254591365612278
+   }
+  },
+  "CT20tr_WHOLE-P1_Gate3c8h_Fused": {
+   "ba": 0.8207423114297276,
+   "fwr": 0.022150438394093218,
+   "challenge_iou": 59.2383139025342,
+   "longest_false_presence_s": 84.0,
+   "by_minutes_since_prompt": {
+    "0": {
+     "present": 2782,
+     "absent": 3987,
+     "false_presence": 281,
+     "visible_errors": 974
+    },
+    "10": {
+     "present": 1528,
+     "absent": 2868,
+     "false_presence": 178,
+     "visible_errors": 580
+    },
+    "20": {
+     "present": 848,
+     "absent": 1427,
+     "false_presence": 109,
+     "visible_errors": 342
+    },
+    "30": {
+     "present": 443,
+     "absent": 793,
+     "false_presence": 41,
+     "visible_errors": 192
+    },
+    "40": {
+     "present": 268,
+     "absent": 446,
+     "false_presence": 29,
+     "visible_errors": 113
+    },
+    "50": {
+     "present": 35,
+     "absent": 50,
+     "false_presence": 0,
+     "visible_errors": 25
+    }
+   },
+   "ba_by_surgery": {
+    "VID02": 0.830978763208552,
+    "VID04": 0.8167253820273342,
+    "VID103": 0.9101432374737982,
+    "VID11": 0.8447137814348643,
+    "VID110": 0.7710126386395304,
+    "VID13": 0.9213879587149242,
+    "VID17": 0.8622351819187815,
+    "VID23": 0.7912544620379469,
+    "VID31": 0.8031966909689607,
+    "VID37": 0.813421570600587,
+    "VID96": 0.7285645714346002
+   }
+  }
+ },
+ "ba_gain_ci95": [
+  0.0378,
+  0.1089
+ ]
+}

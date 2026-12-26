@@ -1,0 +1,50 @@
+{
+ "sasvi_code_all_draw0": {
+  "ba": 0.8523,
+  "fwr": 0.0379,
+  "challenge_iou": 65.89,
+  "agrees": true
+ },
+ "sasvi_code_k1_draw0": {
+  "ba": 0.7719,
+  "fwr": 0.0685,
+  "challenge_iou": 60.74,
+  "agrees": true
+ },
+ "sasvi_code_k1_draw1": {
+  "ba": 0.7256,
+  "fwr": 0.0669,
+  "challenge_iou": 61.23,
+  "agrees": true
+ },
+ "sasvi_code_k1_draw2": {
+  "ba": 0.7445,
+  "fwr": 0.062,
+  "challenge_iou": 63.22,
+  "agrees": true
+ },
+ "sasvi_paper_all_draw0": {
+  "ba": 0.8522,
+  "fwr": 0.0483,
+  "challenge_iou": 66.19,
+  "agrees": true
+ },
+ "sasvi_paper_k1_draw0": {
+  "ba": 0.7775,
+  "fwr": 0.0854,
+  "challenge_iou": 58.86,
+  "agrees": true
+ },
+ "sasvi_paper_k1_draw1": {
+  "ba": 0.7288,
+  "fwr": 0.0669,
+  "challenge_iou": 60.89,
+  "agrees": true
+ },
+ "sasvi_paper_k1_draw2": {
+  "ba": 0.7518,
+  "fwr": 0.0733,
+  "challenge_iou": 62.65,
+  "agrees": true
+ }
+}

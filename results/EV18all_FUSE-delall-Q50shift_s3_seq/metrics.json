@@ -1,0 +1,14 @@
+{
+ "challenge_iou": 74.15,
+ "biou": 74.15,
+ "num_frames": 2965,
+ "picks": [
+  8,
+  10
+ ],
+ "runs": [
+  "/workspace/results/ipcai/EV18all_C2_delall_sp",
+  "/workspace/results/ipcai/EV18all_Q50-shift_s3"
+ ],
+ "rule": "seq"
+}

@@ -1,0 +1,52 @@
+# Baseline Configuration
+# Standard SAM3 baseline for surgical instrument segmentation
+
+experiment:
+  name: "baseline"
+  description: "Standard SAM3 baseline"
+
+model:
+  name: "SAM3"
+  pretrained: true
+  checkpoint: null
+  freeze_encoder: true
+  freeze_decoder: false
+
+dataset:
+  name: "EndoVis2017"
+  root: "data/raw"
+  split:
+    train: 0.8
+    val: 0.1
+    test: 0.1
+  augmentation:
+    enabled: true
+    random_flip: true
+    random_rotate: 5
+    color_jitter: 0.1
+
+training:
+  epochs: 50
+  batch_size: 4
+  learning_rate: 0.0001
+  optimizer: "adam"
+  weight_decay: 0.0001
+  scheduler: "cosine"
+  warmup_epochs: 5
+  early_stopping: 10
+  gradient_clip: 1.0
+  device: "cuda"
+  mixed_precision: false
+
+evaluation:
+  metrics:
+    - "iou"
+    - "dice"
+    - "dice_per_class"
+  output_dir: "outputs/baseline"
+  save_predictions: true
+  visualize: true
+
+seed: 42
+num_workers: 4
+pin_memory: true

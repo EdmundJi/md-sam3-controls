@@ -1,0 +1,249 @@
+{
+ "surgeries": 11,
+ "prompts_whole": 74,
+ "prompts_segmented": 144,
+ "shared_object_frames": 11425,
+ "peak_gib": 11.995646953582764,
+ "runs": {
+  "P1": {
+   "ba_all": 0.63728027464838,
+   "ba_shared": 0.6349216601526846,
+   "ba_segmented_shared": 0.6745658520345875,
+   "fwr_vs_P1": 0.003230272265805261,
+   "fwr_vs_ungated": 0.003230272265805261,
+   "challenge_iou": 34.27010853067644,
+   "longest_false_presence_s": 561.0,
+   "by_minutes_since_prompt": {
+    "0": {
+     "present": 2782,
+     "absent": 3987,
+     "false_presence": 1985,
+     "visible_errors": 1278
+    },
+    "10": {
+     "present": 1528,
+     "absent": 2868,
+     "false_presence": 1232,
+     "visible_errors": 1179
+    },
+    "20": {
+     "present": 848,
+     "absent": 1427,
+     "false_presence": 534,
+     "visible_errors": 631
+    },
+    "30": {
+     "present": 443,
+     "absent": 793,
+     "false_presence": 190,
+     "visible_errors": 367
+    },
+    "40": {
+     "present": 268,
+     "absent": 446,
+     "false_presence": 108,
+     "visible_errors": 247
+    },
+    "50": {
+     "present": 35,
+     "absent": 50,
+     "false_presence": 8,
+     "visible_errors": 35
+    }
+   },
+   "ba_by_surgery": {
+    "VID02": 0.631591717727245,
+    "VID04": 0.6939434043663724,
+    "VID103": 0.790831528010289,
+    "VID11": 0.5785624909223969,
+    "VID110": 0.6087327818064325,
+    "VID13": 0.748178287249439,
+    "VID17": 0.6306297264399096,
+    "VID23": 0.7157284578571339,
+    "VID31": 0.6094863351147598,
+    "VID37": 0.6287389418861423,
+    "VID96": 0.6261919662804678
+   }
+  },
+  "P1_Gate3c8h": {
+   "ba_all": 0.8107443405870747,
+   "ba_shared": 0.8117585151550832,
+   "ba_segmented_shared": 0.8241302563105818,
+   "fwr_vs_P1": 0.018920166128287955,
+   "fwr_vs_ungated": 0.018920166128287955,
+   "challenge_iou": 57.39720834699368,
+   "longest_false_presence_s": 84.0,
+   "by_minutes_since_prompt": {
+    "0": {
+     "present": 2782,
+     "absent": 3987,
+     "false_presence": 331,
+     "visible_errors": 1010
+    },
+    "10": {
+     "present": 1528,
+     "absent": 2868,
+     "false_presence": 207,
+     "visible_errors": 614
+    },
+    "20": {
+     "present": 848,
+     "absent": 1427,
+     "false_presence": 99,
+     "visible_errors": 369
+    },
+    "30": {
+     "present": 443,
+     "absent": 793,
+     "false_presence": 54,
+     "visible_errors": 209
+    },
+    "40": {
+     "present": 268,
+     "absent": 446,
+     "false_presence": 32,
+     "visible_errors": 114
+    },
+    "50": {
+     "present": 35,
+     "absent": 50,
+     "false_presence": 0,
+     "visible_errors": 26
+    }
+   },
+   "ba_by_surgery": {
+    "VID02": 0.8234556240513429,
+    "VID04": 0.8050409605474269,
+    "VID103": 0.8807730207261305,
+    "VID11": 0.8301017737278665,
+    "VID110": 0.748412062282651,
+    "VID13": 0.8712661571950054,
+    "VID17": 0.8365970410564852,
+    "VID23": 0.8210738381372482,
+    "VID31": 0.7732586017075599,
+    "VID37": 0.7937351195981303,
+    "VID96": 0.7278823884490464
+   }
+  },
+  "VM50Q": {
+   "ba_all": 0.6846024217319128,
+   "ba_shared": 0.6921851654616742,
+   "ba_segmented_shared": 0.6899065734576554,
+   "fwr_vs_P1": 0.06506691278264883,
+   "fwr_vs_ungated": 0.0018910741301059002,
+   "challenge_iou": 41.39435791017173,
+   "longest_false_presence_s": 551.0,
+   "by_minutes_since_prompt": {
+    "0": {
+     "present": 2782,
+     "absent": 3987,
+     "false_presence": 1954,
+     "visible_errors": 1079
+    },
+    "10": {
+     "present": 1528,
+     "absent": 2868,
+     "false_presence": 1350,
+     "visible_errors": 1010
+    },
+    "20": {
+     "present": 848,
+     "absent": 1427,
+     "false_presence": 568,
+     "visible_errors": 563
+    },
+    "30": {
+     "present": 443,
+     "absent": 793,
+     "false_presence": 236,
+     "visible_errors": 332
+    },
+    "40": {
+     "present": 268,
+     "absent": 446,
+     "false_presence": 103,
+     "visible_errors": 241
+    },
+    "50": {
+     "present": 35,
+     "absent": 50,
+     "false_presence": 2,
+     "visible_errors": 35
+    }
+   },
+   "ba_by_surgery": {
+    "VID02": 0.656844250723763,
+    "VID04": 0.6802660496100539,
+    "VID103": 0.7063065621108069,
+    "VID11": 0.6716493199766852,
+    "VID110": 0.6950232326015396,
+    "VID13": 0.7459411090017403,
+    "VID17": 0.6508450155860315,
+    "VID23": 0.6833004381687587,
+    "VID31": 0.6367915886824759,
+    "VID37": 0.6851320109477295,
+    "VID96": 0.6707383653057016
+   }
+  },
+  "VM50Q_Gate3c8h": {
+   "ba_all": 0.8240681058802334,
+   "ba_shared": 0.8273170922437375,
+   "ba_segmented_shared": 0.8386214133398945,
+   "fwr_vs_P1": 0.0535302261190586,
+   "fwr_vs_ungated": 0.01588502269288956,
+   "challenge_iou": 62.50356886166286,
+   "longest_false_presence_s": 90.0,
+   "by_minutes_since_prompt": {
+    "0": {
+     "present": 2782,
+     "absent": 3987,
+     "false_presence": 383,
+     "visible_errors": 834
+    },
+    "10": {
+     "present": 1528,
+     "absent": 2868,
+     "false_presence": 250,
+     "visible_errors": 479
+    },
+    "20": {
+     "present": 848,
+     "absent": 1427,
+     "false_presence": 184,
+     "visible_errors": 316
+    },
+    "30": {
+     "present": 443,
+     "absent": 793,
+     "false_presence": 68,
+     "visible_errors": 207
+    },
+    "40": {
+     "present": 268,
+     "absent": 446,
+     "false_presence": 40,
+     "visible_errors": 100
+    },
+    "50": {
+     "present": 35,
+     "absent": 50,
+     "false_presence": 2,
+     "visible_errors": 28
+    }
+   },
+   "ba_by_surgery": {
+    "VID02": 0.820410019111321,
+    "VID04": 0.8142868518226889,
+    "VID103": 0.8298320252754218,
+    "VID11": 0.8140092833075796,
+    "VID110": 0.8104757656733484,
+    "VID13": 0.8559358648713576,
+    "VID17": 0.8297240142045883,
+    "VID23": 0.7808730250990994,
+    "VID31": 0.7739001961588723,
+    "VID37": 0.8179520570685498,
+    "VID96": 0.7905734684409375
+   }
+  }
+ }
+}

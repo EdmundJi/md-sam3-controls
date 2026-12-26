@@ -1,0 +1,59 @@
+{
+ "SARdev_P1_Igt": {
+  "ba": 0.651,
+  "fwr": 0.0,
+  "hours": 0.723,
+  "false_events": 245,
+  "false_events_per_hour": 338.8,
+  "false_seconds": {
+   "median": 4.0,
+   "p90": 31.0
+  },
+  "returns": 99,
+  "unrecovered_share": 0.495,
+  "recovery_seconds": {
+   "median": 0.0,
+   "p90": 4.0
+  },
+  "corrections": 472,
+  "corrections_per_hour": 652.8
+ },
+ "SARdev_P1_Igt_Gate3c8h": {
+  "ba": 0.8147,
+  "fwr": 0.0308,
+  "hours": 0.723,
+  "false_events": 259,
+  "false_events_per_hour": 358.2,
+  "false_seconds": {
+   "median": 1.0,
+   "p90": 4.0
+  },
+  "returns": 99,
+  "unrecovered_share": 0.475,
+  "recovery_seconds": {
+   "median": 0.0,
+   "p90": 3.0
+  },
+  "corrections": 442,
+  "corrections_per_hour": 611.3
+ },
+ "SARdev_P1_Igt_SmoothGate": {
+  "ba": 0.7566,
+  "fwr": 0.0273,
+  "hours": 0.723,
+  "false_events": 128,
+  "false_events_per_hour": 177.0,
+  "false_seconds": {
+   "median": 3.0,
+   "p90": 11.0
+  },
+  "returns": 99,
+  "unrecovered_share": 0.525,
+  "recovery_seconds": {
+   "median": 0.0,
+   "p90": 4.0
+  },
+  "corrections": 286,
+  "corrections_per_hour": 395.5
+ }
+}

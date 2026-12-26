@@ -1,0 +1,44 @@
+{
+ "SARdev_P1_Igt": {
+  "challenge_iou": 55.28,
+  "mciou_star": 49.23,
+  "biou": 80.88,
+  "iou": 33.55,
+  "mciou": 23.63,
+  "challenge_gain": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ],
+  "ba": 0.651,
+  "fwr": 0.0
+ },
+ "SARdev_REMEDI2-rm_om7": {
+  "challenge_iou": 56.23,
+  "mciou_star": 46.1,
+  "biou": 81.35,
+  "iou": 33.8,
+  "mciou": 25.37,
+  "challenge_gain": 0.95,
+  "ci95": [
+   -5.38,
+   7.65
+  ],
+  "ba": 0.6851,
+  "fwr": 0.0122
+ },
+ "SARdev_REMEDI2-rm_om7_fused": {
+  "challenge_iou": 70.41,
+  "mciou_star": 57.34,
+  "biou": 81.35,
+  "iou": 40.81,
+  "mciou": 30.11,
+  "challenge_gain": 15.13,
+  "ci95": [
+   7.04,
+   23.2
+  ],
+  "ba": 0.7278,
+  "fwr": 0.018
+ }
+}

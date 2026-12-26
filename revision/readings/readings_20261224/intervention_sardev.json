@@ -1,0 +1,240 @@
+{
+ "SARdev_P1_Igt": {
+  "ungated": {
+   "p0": 0.2402,
+   "p1": 0.9342,
+   "s": 0.5875,
+   "presence": 0.4474,
+   "framewise_j": 0.3783,
+   "volumetric_j": 0.2794,
+   "errors": 4080
+  },
+  "gated": {
+   "p0": 0.8531,
+   "p1": 0.9258,
+   "s": 0.7939,
+   "presence": 0.4474,
+   "framewise_j": 0.8003,
+   "volumetric_j": 0.4639,
+   "errors": 1048
+  },
+  "gate": {
+   "object_frames": 6690,
+   "drawn": 5605,
+   "withdrawn": 2439,
+   "absent": 2293,
+   "wrong_mask": 93,
+   "right_mask": 53,
+   "errors_fixed": 3118,
+   "errors_made": 86,
+   "videos_better": 10,
+   "videos_worse": 0,
+   "videos": 10
+  },
+  "nothing_framewise_j": 0.5526
+ },
+ "SARdev_VM50Q_Igt": {
+  "ungated": {
+   "p0": 0.3906,
+   "p1": 0.9769,
+   "s": 0.701,
+   "presence": 0.4474,
+   "framewise_j": 0.5222,
+   "volumetric_j": 0.3202,
+   "errors": 2957
+  },
+  "gated": {
+   "p0": 0.8353,
+   "p1": 0.9546,
+   "s": 0.8302,
+   "presence": 0.4474,
+   "framewise_j": 0.8161,
+   "volumetric_j": 0.4836,
+   "errors": 855
+  },
+  "gate": {
+   "object_frames": 6690,
+   "drawn": 5177,
+   "withdrawn": 1744,
+   "absent": 1652,
+   "wrong_mask": 46,
+   "right_mask": 46,
+   "errors_fixed": 2169,
+   "errors_made": 67,
+   "videos_better": 10,
+   "videos_worse": 0,
+   "videos": 10
+  },
+  "nothing_framewise_j": 0.5526
+ },
+ "SARdev_PARTNER-dam4sam_faithful": {
+  "ungated": {
+   "p0": 0.1826,
+   "p1": 0.9539,
+   "s": 0.585,
+   "presence": 0.4474,
+   "framewise_j": 0.3506,
+   "volumetric_j": 0.2928,
+   "errors": 4225
+  },
+  "gated": {
+   "p0": 0.8831,
+   "p1": 0.9308,
+   "s": 0.8304,
+   "presence": 0.4474,
+   "framewise_j": 0.8338,
+   "volumetric_j": 0.4928,
+   "errors": 745
+  },
+  "gate": {
+   "object_frames": 6690,
+   "drawn": 5877,
+   "withdrawn": 2764,
+   "absent": 2602,
+   "wrong_mask": 121,
+   "right_mask": 41,
+   "errors_fixed": 3542,
+   "errors_made": 62,
+   "videos_better": 10,
+   "videos_worse": 0,
+   "videos": 10
+  },
+  "nothing_framewise_j": 0.5526
+ },
+ "SARdev_PARTNER-sam2long_p3": {
+  "ungated": {
+   "p0": 0.2472,
+   "p1": 0.9616,
+   "s": 0.6231,
+   "presence": 0.4474,
+   "framewise_j": 0.4047,
+   "volumetric_j": 0.2878,
+   "errors": 3832
+  },
+  "gated": {
+   "p0": 0.8923,
+   "p1": 0.9365,
+   "s": 0.8279,
+   "presence": 0.4474,
+   "framewise_j": 0.84,
+   "volumetric_j": 0.4834,
+   "errors": 733
+  },
+  "gate": {
+   "object_frames": 6690,
+   "drawn": 5661,
+   "withdrawn": 2543,
+   "absent": 2402,
+   "wrong_mask": 96,
+   "right_mask": 45,
+   "errors_fixed": 3166,
+   "errors_made": 67,
+   "videos_better": 10,
+   "videos_worse": 0,
+   "videos": 10
+  },
+  "nothing_framewise_j": 0.5526
+ },
+ "SARdev_PARTNER-pods_abs0": {
+  "ungated": {
+   "p0": 0.449,
+   "p1": 0.9639,
+   "s": 0.7139,
+   "presence": 0.4474,
+   "framewise_j": 0.556,
+   "volumetric_j": 0.356,
+   "errors": 2740
+  },
+  "gated": {
+   "p0": 0.9194,
+   "p1": 0.9238,
+   "s": 0.7964,
+   "presence": 0.4474,
+   "framewise_j": 0.8372,
+   "volumetric_j": 0.4933,
+   "errors": 826
+  },
+  "gate": {
+   "object_frames": 6690,
+   "drawn": 4922,
+   "withdrawn": 1886,
+   "absent": 1747,
+   "wrong_mask": 90,
+   "right_mask": 49,
+   "errors_fixed": 1990,
+   "errors_made": 76,
+   "videos_better": 10,
+   "videos_worse": 0,
+   "videos": 10
+  },
+  "nothing_framewise_j": 0.5526
+ },
+ "SARdev_PARTNER-safe_pods_noq": {
+  "ungated": {
+   "p0": 0.6154,
+   "p1": 0.9736,
+   "s": 0.7525,
+   "presence": 0.4474,
+   "framewise_j": 0.6678,
+   "volumetric_j": 0.3852,
+   "errors": 1972
+  },
+  "gated": {
+   "p0": 0.9459,
+   "p1": 0.9459,
+   "s": 0.8501,
+   "presence": 0.4474,
+   "framewise_j": 0.8825,
+   "volumetric_j": 0.5519,
+   "errors": 418
+  },
+  "gate": {
+   "object_frames": 6690,
+   "drawn": 4336,
+   "withdrawn": 1315,
+   "absent": 1223,
+   "wrong_mask": 36,
+   "right_mask": 56,
+   "errors_fixed": 1620,
+   "errors_made": 66,
+   "videos_better": 10,
+   "videos_worse": 0,
+   "videos": 10
+  },
+  "nothing_framewise_j": 0.5526
+ },
+ "SARdev_PARTNER-safe_pods_pm": {
+  "ungated": {
+   "p0": 0.5729,
+   "p1": 0.9689,
+   "s": 0.7334,
+   "presence": 0.4474,
+   "framewise_j": 0.6345,
+   "volumetric_j": 0.3735,
+   "errors": 2221
+  },
+  "gated": {
+   "p0": 0.9502,
+   "p1": 0.9389,
+   "s": 0.8424,
+   "presence": 0.4474,
+   "framewise_j": 0.879,
+   "volumetric_j": 0.5353,
+   "errors": 458
+  },
+  "gate": {
+   "object_frames": 6690,
+   "drawn": 4479,
+   "withdrawn": 1508,
+   "absent": 1397,
+   "wrong_mask": 58,
+   "right_mask": 53,
+   "errors_fixed": 1840,
+   "errors_made": 77,
+   "videos_better": 10,
+   "videos_worse": 0,
+   "videos": 10
+  },
+  "nothing_framewise_j": 0.5526
+ }
+}

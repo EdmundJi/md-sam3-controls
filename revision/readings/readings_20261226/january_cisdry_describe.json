@@ -1,0 +1,633 @@
+{
+ "single_surgeries": [
+  "VID27",
+  "VID52",
+  "VID35"
+ ],
+ "object_limit": 0.5,
+ "videos": [
+  "VID23"
+ ],
+ "segments": 3,
+ "classes": [
+  1,
+  2,
+  3
+ ],
+ "runs": {
+  "CISdry_P1cm_Fused": {
+   "ba": 0.7106776717744165,
+   "fwr": 0.0,
+   "challenge_iou": 54.22988035402848
+  },
+  "CISdry_P1cm_Gate3c8h_Fused": {
+   "ba": 0.837803003539204,
+   "fwr": 0.14963503649635038,
+   "challenge_iou": 64.3921535893764
+  },
+  "CISdry_P1cm_ObjGate_Fused": {
+   "ba": 0.7210278996410917,
+   "fwr": 0.0036496350364963502,
+   "challenge_iou": 54.078963097877434
+  },
+  "CISdry_P1cm_Fixed_Fused": {
+   "ba": 0.837803003539204,
+   "fwr": 0.14963503649635038,
+   "challenge_iou": 64.3921535893764
+  },
+  "CISdry_P1cm_One0_Fused": {
+   "ba": 0.8163617836767568,
+   "fwr": 0.18248175182481752,
+   "challenge_iou": 62.84023158575162
+  },
+  "CISdry_P1cm_One1_Fused": {
+   "ba": 0.8495598573090684,
+   "fwr": 0.1386861313868613,
+   "challenge_iou": 64.30254458832782
+  },
+  "CISdry_P1cm_One2_Fused": {
+   "ba": 0.8249114367655365,
+   "fwr": 0.19343065693430658,
+   "challenge_iou": 62.185646081145194
+  },
+  "CISdry_REMEDI_Ungated_Fused": {
+   "ba": 0.7556336699243414,
+   "fwr": 0.11678832116788321,
+   "challenge_iou": 61.042157275010666
+  },
+  "CISdry_REMEDI_Fixed_Fused": {
+   "ba": 0.8181830873760875,
+   "fwr": 0.20072992700729927,
+   "challenge_iou": 62.311918260394705
+  }
+ },
+ "against_reference": {
+  "CISdry_P1cm_Gate3c8h_Fused": {
+   "ba": {
+    "gain": 0.12712533176478746,
+    "ci95": [
+     0.12712533176478746,
+     0.12712533176478746
+    ],
+    "per_case": [
+     0.1271
+    ],
+    "positive": 1,
+    "sign_flip_p": 0.5
+   },
+   "challenge_iou": 10.16227323534791,
+   "challenge_ci95": [
+    10.16227323534791,
+    10.16227323534791
+   ]
+  },
+  "CISdry_P1cm_ObjGate_Fused": {
+   "ba": {
+    "gain": 0.010350227866675166,
+    "ci95": [
+     0.010350227866675166,
+     0.010350227866675166
+    ],
+    "per_case": [
+     0.0104
+    ],
+    "positive": 1,
+    "sign_flip_p": 0.5
+   },
+   "challenge_iou": -0.150917256151061,
+   "challenge_ci95": [
+    -0.150917256151061,
+    -0.150917256151061
+   ]
+  },
+  "CISdry_P1cm_Fixed_Fused": {
+   "ba": {
+    "gain": 0.12712533176478746,
+    "ci95": [
+     0.12712533176478746,
+     0.12712533176478746
+    ],
+    "per_case": [
+     0.1271
+    ],
+    "positive": 1,
+    "sign_flip_p": 0.5
+   },
+   "challenge_iou": 10.16227323534791,
+   "challenge_ci95": [
+    10.16227323534791,
+    10.16227323534791
+   ]
+  },
+  "CISdry_P1cm_One0_Fused": {
+   "ba": {
+    "gain": 0.10568411190234028,
+    "ci95": [
+     0.10568411190234028,
+     0.10568411190234028
+    ],
+    "per_case": [
+     0.1057
+    ],
+    "positive": 1,
+    "sign_flip_p": 0.5
+   },
+   "challenge_iou": 8.61035123172313,
+   "challenge_ci95": [
+    8.61035123172313,
+    8.61035123172313
+   ]
+  },
+  "CISdry_P1cm_One1_Fused": {
+   "ba": {
+    "gain": 0.13888218553465181,
+    "ci95": [
+     0.13888218553465181,
+     0.13888218553465181
+    ],
+    "per_case": [
+     0.1389
+    ],
+    "positive": 1,
+    "sign_flip_p": 0.5
+   },
+   "challenge_iou": 10.072664234299324,
+   "challenge_ci95": [
+    10.072664234299324,
+    10.072664234299324
+   ]
+  },
+  "CISdry_P1cm_One2_Fused": {
+   "ba": {
+    "gain": 0.11423376499111992,
+    "ci95": [
+     0.11423376499111992,
+     0.11423376499111992
+    ],
+    "per_case": [
+     0.1142
+    ],
+    "positive": 1,
+    "sign_flip_p": 0.5
+   },
+   "challenge_iou": 7.955765727116699,
+   "challenge_ci95": [
+    7.955765727116699,
+    7.955765727116699
+   ]
+  },
+  "CISdry_REMEDI_Ungated_Fused": {
+   "ba": {
+    "gain": 0.0449559981499249,
+    "ci95": [
+     0.0449559981499249,
+     0.0449559981499249
+    ],
+    "per_case": [
+     0.045
+    ],
+    "positive": 1,
+    "sign_flip_p": 0.5
+   },
+   "challenge_iou": 6.812276920982185,
+   "challenge_ci95": [
+    6.812276920982185,
+    6.812276920982185
+   ]
+  },
+  "CISdry_REMEDI_Fixed_Fused": {
+   "ba": {
+    "gain": 0.10750541560167093,
+    "ci95": [
+     0.10750541560167093,
+     0.10750541560167093
+    ],
+    "per_case": [
+     0.1075
+    ],
+    "positive": 1,
+    "sign_flip_p": 0.5
+   },
+   "challenge_iou": 8.082037906366224,
+   "challenge_ci95": [
+    8.082037906366224,
+    8.082037906366224
+   ]
+  }
+ },
+ "per_instrument": {
+  "CISdry_P1cm_Fused": {
+   "1": {
+    "present": 192,
+    "absent": 133,
+    "iou": 36.58274560330324,
+    "sensitivity": 0.8333333333333334,
+    "specificity": 0.7969924812030075
+   },
+   "2": {
+    "present": 43,
+    "absent": 52,
+    "iou": 38.651376769157345,
+    "sensitivity": 1.0,
+    "specificity": 0.3269230769230769
+   },
+   "3": {
+    "present": 173,
+    "absent": 63,
+    "iou": 45.7818150973871,
+    "sensitivity": 0.6242774566473989,
+    "specificity": 0.6825396825396826
+   },
+   "4": {
+    "present": 18,
+    "absent": 133,
+    "iou": 14.483659838682764,
+    "sensitivity": 0.8888888888888888,
+    "specificity": 0.6691729323308271
+   },
+   "5": {
+    "present": 10,
+    "absent": 103,
+    "iou": 9.929483842585773,
+    "sensitivity": 1.0,
+    "specificity": 0.5145631067961165
+   },
+   "6": {
+    "present": 10,
+    "absent": 70,
+    "iou": 27.102861759796014,
+    "sensitivity": 1.0,
+    "specificity": 0.8857142857142857
+   }
+  },
+  "CISdry_P1cm_Gate3c8h_Fused": {
+   "1": {
+    "present": 192,
+    "absent": 133,
+    "iou": 33.42208313657929,
+    "sensitivity": 0.640625,
+    "specificity": 0.8872180451127819
+   },
+   "2": {
+    "present": 43,
+    "absent": 52,
+    "iou": 49.62508591612732,
+    "sensitivity": 0.8837209302325582,
+    "specificity": 0.7307692307692307
+   },
+   "3": {
+    "present": 173,
+    "absent": 63,
+    "iou": 82.26141799860625,
+    "sensitivity": 0.9479768786127167,
+    "specificity": 0.9365079365079365
+   },
+   "4": {
+    "present": 18,
+    "absent": 133,
+    "iou": 43.918194349554184,
+    "sensitivity": 0.8888888888888888,
+    "specificity": 0.9473684210526315
+   },
+   "5": {
+    "present": 10,
+    "absent": 103,
+    "iou": 54.320117491792764,
+    "sensitivity": 1.0,
+    "specificity": 0.941747572815534
+   },
+   "6": {
+    "present": 10,
+    "absent": 70,
+    "iou": 66.94450156981307,
+    "sensitivity": 0.9,
+    "specificity": 0.9714285714285714
+   }
+  },
+  "CISdry_P1cm_ObjGate_Fused": {
+   "1": {
+    "present": 192,
+    "absent": 133,
+    "iou": 36.37100804736016,
+    "sensitivity": 0.8177083333333334,
+    "specificity": 0.8045112781954887
+   },
+   "2": {
+    "present": 43,
+    "absent": 52,
+    "iou": 39.60573175111185,
+    "sensitivity": 1.0,
+    "specificity": 0.36538461538461536
+   },
+   "3": {
+    "present": 173,
+    "absent": 63,
+    "iou": 46.232867462878595,
+    "sensitivity": 0.6242774566473989,
+    "specificity": 0.7142857142857143
+   },
+   "4": {
+    "present": 18,
+    "absent": 133,
+    "iou": 14.96114313006791,
+    "sensitivity": 0.8888888888888888,
+    "specificity": 0.6842105263157895
+   },
+   "5": {
+    "present": 10,
+    "absent": 103,
+    "iou": 10.037413014787793,
+    "sensitivity": 1.0,
+    "specificity": 0.5145631067961165
+   },
+   "6": {
+    "present": 10,
+    "absent": 70,
+    "iou": 29.813147935775614,
+    "sensitivity": 1.0,
+    "specificity": 0.9142857142857143
+   }
+  },
+  "CISdry_P1cm_Fixed_Fused": {
+   "1": {
+    "present": 192,
+    "absent": 133,
+    "iou": 33.42208313657929,
+    "sensitivity": 0.640625,
+    "specificity": 0.8872180451127819
+   },
+   "2": {
+    "present": 43,
+    "absent": 52,
+    "iou": 49.62508591612732,
+    "sensitivity": 0.8837209302325582,
+    "specificity": 0.7307692307692307
+   },
+   "3": {
+    "present": 173,
+    "absent": 63,
+    "iou": 82.26141799860625,
+    "sensitivity": 0.9479768786127167,
+    "specificity": 0.9365079365079365
+   },
+   "4": {
+    "present": 18,
+    "absent": 133,
+    "iou": 43.918194349554184,
+    "sensitivity": 0.8888888888888888,
+    "specificity": 0.9473684210526315
+   },
+   "5": {
+    "present": 10,
+    "absent": 103,
+    "iou": 54.320117491792764,
+    "sensitivity": 1.0,
+    "specificity": 0.941747572815534
+   },
+   "6": {
+    "present": 10,
+    "absent": 70,
+    "iou": 66.94450156981307,
+    "sensitivity": 0.9,
+    "specificity": 0.9714285714285714
+   }
+  },
+  "CISdry_P1cm_One0_Fused": {
+   "1": {
+    "present": 192,
+    "absent": 133,
+    "iou": 37.90245330766865,
+    "sensitivity": 0.6979166666666666,
+    "specificity": 0.849624060150376
+   },
+   "2": {
+    "present": 43,
+    "absent": 52,
+    "iou": 41.356933319228276,
+    "sensitivity": 0.6046511627906976,
+    "specificity": 0.8846153846153846
+   },
+   "3": {
+    "present": 173,
+    "absent": 63,
+    "iou": 79.7782759334887,
+    "sensitivity": 0.9248554913294798,
+    "specificity": 0.9365079365079365
+   },
+   "4": {
+    "present": 18,
+    "absent": 133,
+    "iou": 50.975876161974156,
+    "sensitivity": 0.7777777777777778,
+    "specificity": 0.9699248120300752
+   },
+   "5": {
+    "present": 10,
+    "absent": 103,
+    "iou": 43.63320787445372,
+    "sensitivity": 0.8,
+    "specificity": 0.9320388349514563
+   },
+   "6": {
+    "present": 10,
+    "absent": 70,
+    "iou": 46.30762895935997,
+    "sensitivity": 0.5,
+    "specificity": 1.0
+   }
+  },
+  "CISdry_P1cm_One1_Fused": {
+   "1": {
+    "present": 192,
+    "absent": 133,
+    "iou": 37.855449090952646,
+    "sensitivity": 0.7291666666666666,
+    "specificity": 0.8345864661654135
+   },
+   "2": {
+    "present": 43,
+    "absent": 52,
+    "iou": 49.550083344333196,
+    "sensitivity": 0.7674418604651163,
+    "specificity": 0.8846153846153846
+   },
+   "3": {
+    "present": 173,
+    "absent": 63,
+    "iou": 78.98014083544417,
+    "sensitivity": 0.9132947976878613,
+    "specificity": 0.9682539682539683
+   },
+   "4": {
+    "present": 18,
+    "absent": 133,
+    "iou": 51.00829229465413,
+    "sensitivity": 0.8333333333333334,
+    "specificity": 0.9699248120300752
+   },
+   "5": {
+    "present": 10,
+    "absent": 103,
+    "iou": 51.834353840778746,
+    "sensitivity": 0.9,
+    "specificity": 0.941747572815534
+   },
+   "6": {
+    "present": 10,
+    "absent": 70,
+    "iou": 71.89318538385768,
+    "sensitivity": 0.8,
+    "specificity": 1.0
+   }
+  },
+  "CISdry_P1cm_One2_Fused": {
+   "1": {
+    "present": 192,
+    "absent": 133,
+    "iou": 32.82026432552674,
+    "sensitivity": 0.640625,
+    "specificity": 0.849624060150376
+   },
+   "2": {
+    "present": 43,
+    "absent": 52,
+    "iou": 48.656027582048935,
+    "sensitivity": 0.7209302325581395,
+    "specificity": 0.9230769230769231
+   },
+   "3": {
+    "present": 173,
+    "absent": 63,
+    "iou": 79.07205399167213,
+    "sensitivity": 0.9421965317919075,
+    "specificity": 0.873015873015873
+   },
+   "4": {
+    "present": 18,
+    "absent": 133,
+    "iou": 37.79579687193909,
+    "sensitivity": 0.8333333333333334,
+    "specificity": 0.924812030075188
+   },
+   "5": {
+    "present": 10,
+    "absent": 103,
+    "iou": 33.8178982364937,
+    "sensitivity": 0.7,
+    "specificity": 0.941747572815534
+   },
+   "6": {
+    "present": 10,
+    "absent": 70,
+    "iou": 55.52877465518026,
+    "sensitivity": 0.8,
+    "specificity": 0.9714285714285714
+   }
+  },
+  "CISdry_REMEDI_Ungated_Fused": {
+   "1": {
+    "present": 192,
+    "absent": 133,
+    "iou": 34.54606267127841,
+    "sensitivity": 0.765625,
+    "specificity": 0.7368421052631579
+   },
+   "2": {
+    "present": 43,
+    "absent": 52,
+    "iou": 39.28932185160706,
+    "sensitivity": 1.0,
+    "specificity": 0.40384615384615385
+   },
+   "3": {
+    "present": 173,
+    "absent": 63,
+    "iou": 64.27444744230587,
+    "sensitivity": 0.8497109826589595,
+    "specificity": 0.7777777777777778
+   },
+   "4": {
+    "present": 18,
+    "absent": 133,
+    "iou": 13.179294780912032,
+    "sensitivity": 0.8888888888888888,
+    "specificity": 0.6691729323308271
+   },
+   "5": {
+    "present": 10,
+    "absent": 103,
+    "iou": 8.711457531176475,
+    "sensitivity": 0.8,
+    "specificity": 0.7281553398058253
+   },
+   "6": {
+    "present": 10,
+    "absent": 70,
+    "iou": 35.38075075734207,
+    "sensitivity": 1.0,
+    "specificity": 0.8571428571428571
+   }
+  },
+  "CISdry_REMEDI_Fixed_Fused": {
+   "1": {
+    "present": 192,
+    "absent": 133,
+    "iou": 27.732869384365422,
+    "sensitivity": 0.515625,
+    "specificity": 0.8646616541353384
+   },
+   "2": {
+    "present": 43,
+    "absent": 52,
+    "iou": 51.613253948797535,
+    "sensitivity": 0.8837209302325582,
+    "specificity": 0.7692307692307693
+   },
+   "3": {
+    "present": 173,
+    "absent": 63,
+    "iou": 83.83762738000627,
+    "sensitivity": 0.9710982658959537,
+    "specificity": 0.9047619047619048
+   },
+   "4": {
+    "present": 18,
+    "absent": 133,
+    "iou": 54.82654813771575,
+    "sensitivity": 0.8888888888888888,
+    "specificity": 0.9624060150375939
+   },
+   "5": {
+    "present": 10,
+    "absent": 103,
+    "iou": 51.96058809077736,
+    "sensitivity": 0.9,
+    "specificity": 0.9514563106796117
+   },
+   "6": {
+    "present": 10,
+    "absent": 70,
+    "iou": 61.22417380677627,
+    "sensitivity": 0.9,
+    "specificity": 0.9571428571428572
+   }
+  }
+ },
+ "random_withdrawal": {
+  "withdrawn": 207,
+  "ungated": [
+   0.7106776717744165,
+   0.0
+  ],
+  "gated": [
+   0.837803003539204,
+   0.14963503649635038
+  ],
+  "random_ba_mean": 0.6441771563526337,
+  "random_ba_range": [
+   0.6149734833661803,
+   0.6902161638081771
+  ],
+  "random_fwr_mean": 0.30802919708029197
+ }
+}

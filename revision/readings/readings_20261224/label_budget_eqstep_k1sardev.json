@@ -1,0 +1,27 @@
+{
+ "weights_checked": 30,
+ "dense_s_eqstep_k1_draw0": {
+  "ba": 0.7435,
+  "fwr": 0.0216,
+  "challenge_iou": 79.46,
+  "false_presence": 412,
+  "visible_errors": 396,
+  "agrees": true
+ },
+ "dense_s_eqstep_k1_draw1": {
+  "ba": 0.8055,
+  "fwr": 0.0398,
+  "challenge_iou": 79.96,
+  "false_presence": 376,
+  "visible_errors": 387,
+  "agrees": true
+ },
+ "dense_s_eqstep_k1_draw2": {
+  "ba": 0.7085,
+  "fwr": 0.0591,
+  "challenge_iou": 79.37,
+  "false_presence": 480,
+  "visible_errors": 432,
+  "agrees": true
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "CT20tr_PARTNER-sam3": {
+  "ba": 0.7286,
+  "fwr_vs_ungated": 0.0048,
+  "challenge_iou": 55.45,
+  "false_presence": 643,
+  "visible_errors": 864
+ },
+ "CT20tr_PARTNER-sam3_Gate3c8h": {
+  "ba": 0.8386,
+  "fwr_vs_ungated": 0.0129,
+  "challenge_iou": 64.15,
+  "false_presence": 147,
+  "visible_errors": 655
+ },
+ "CT20tr_PARTNER-pods_abs0": {
+  "ba": 0.7292,
+  "fwr_vs_ungated": 0.0025,
+  "challenge_iou": 53.52,
+  "false_presence": 607,
+  "visible_errors": 919
+ },
+ "CT20tr_PARTNER-pods_abs0_Gate3c8h": {
+  "ba": 0.8399,
+  "fwr_vs_ungated": 0.0118,
+  "challenge_iou": 61.88,
+  "false_presence": 137,
+  "visible_errors": 714
+ },
+ "CT20tr_PARTNER-dam4sam": {
+  "ba": 0.6741,
+  "fwr_vs_ungated": 0.0034,
+  "challenge_iou": 51.78,
+  "false_presence": 709,
+  "visible_errors": 939
+ },
+ "CT20tr_PARTNER-dam4sam_Gate3c8h": {
+  "ba": 0.8337,
+  "fwr_vs_ungated": 0.0146,
+  "challenge_iou": 62.96,
+  "false_presence": 166,
+  "visible_errors": 689
+ },
+ "CT20tr_PARTNER-sam2long": {
+  "ba": 0.6894,
+  "fwr_vs_ungated": 0.0026,
+  "challenge_iou": 51.46,
+  "false_presence": 688,
+  "visible_errors": 944
+ },
+ "CT20tr_PARTNER-sam2long_Gate3c8h": {
+  "ba": 0.8259,
+  "fwr_vs_ungated": 0.0164,
+  "challenge_iou": 61.03,
+  "false_presence": 150,
+  "visible_errors": 712
+ },
+ "CT20tr_PARTNER-safe_pods_noq": {
+  "ba": 0.7242,
+  "fwr_vs_ungated": 0.0032,
+  "challenge_iou": 55.82,
+  "false_presence": 649,
+  "visible_errors": 857
+ },
+ "CT20tr_PARTNER-safe_pods_noq_Gate3c8h": {
+  "ba": 0.8518,
+  "fwr_vs_ungated": 0.0176,
+  "challenge_iou": 64.57,
+  "false_presence": 132,
+  "visible_errors": 648
+ },
+ "CT20tr_PARTNER-safe_pods_pm": {
+  "ba": 0.7468,
+  "fwr_vs_ungated": 0.0032,
+  "challenge_iou": 55.87,
+  "false_presence": 613,
+  "visible_errors": 857
+ },
+ "CT20tr_PARTNER-safe_pods_pm_Gate3c8h": {
+  "ba": 0.8459,
+  "fwr_vs_ungated": 0.0152,
+  "challenge_iou": 62.97,
+  "false_presence": 138,
+  "visible_errors": 681
+ },
+ "CT20tr_P1_Igt": {
+  "ba": 0.722,
+  "fwr_vs_ungated": 0.0041,
+  "challenge_iou": 54.74,
+  "false_presence": 654,
+  "visible_errors": 878
+ },
+ "CT20tr_P1_Igt_Gate3c8h": {
+  "ba": 0.8369,
+  "fwr_vs_ungated": 0.0147,
+  "challenge_iou": 63.92,
+  "false_presence": 151,
+  "visible_errors": 659
+ }
+}

@@ -1,0 +1,694 @@
+{
+ "single_surgeries": [
+  "CASE5058",
+  "CASE5017",
+  "CASE5032"
+ ],
+ "object_limit": 3.0,
+ "videos": [
+  "CASE5057"
+ ],
+ "segments": 1,
+ "classes": [
+  3
+ ],
+ "runs": {
+  "CATdry_P1cm_Fused": {
+   "ba": 0.9006410256410255,
+   "fwr": 0.0,
+   "challenge_iou": 41.993194517492775
+  },
+  "CATdry_P1cm_Gate3c8h_Fused": {
+   "ba": 0.9791666666666667,
+   "fwr": 0.0,
+   "challenge_iou": 69.59061241012586
+  },
+  "CATdry_P1cm_ObjGate_Fused": {
+   "ba": 0.9198717948717949,
+   "fwr": 0.0,
+   "challenge_iou": 41.9486154677011
+  },
+  "CATdry_P1cm_Fixed_Fused": {
+   "ba": 0.9407051282051282,
+   "fwr": 0.0,
+   "challenge_iou": 69.2036163252017
+  },
+  "CATdry_P1cm_One0_Fused": {
+   "ba": 0.9583333333333333,
+   "fwr": 0.027777777777777776,
+   "challenge_iou": 60.77939948849036
+  },
+  "CATdry_P1cm_One1_Fused": {
+   "ba": 0.9391025641025641,
+   "fwr": 0.0,
+   "challenge_iou": 55.26514742133977
+  },
+  "CATdry_P1cm_One2_Fused": {
+   "ba": 0.9022435897435898,
+   "fwr": 0.05555555555555555,
+   "challenge_iou": 53.98141416212967
+  },
+  "CATdry_REMEDI_Ungated_Fused": {
+   "ba": 0.8637820512820513,
+   "fwr": 0.2222222222222222,
+   "challenge_iou": 38.49684429183567
+  },
+  "CATdry_REMEDI_Fixed_Fused": {
+   "ba": 0.9022435897435898,
+   "fwr": 0.05555555555555555,
+   "challenge_iou": 62.168518930345726
+  }
+ },
+ "against_reference": {
+  "CATdry_P1cm_Gate3c8h_Fused": {
+   "ba": {
+    "gain": 0.07852564102564119,
+    "ci95": [
+     0.07852564102564119,
+     0.07852564102564119
+    ],
+    "per_case": [
+     0.0785
+    ],
+    "positive": 1,
+    "sign_flip_p": 0.5
+   },
+   "challenge_iou": 27.597417892633075,
+   "challenge_ci95": [
+    27.597417892633075,
+    27.597417892633075
+   ]
+  },
+  "CATdry_P1cm_ObjGate_Fused": {
+   "ba": {
+    "gain": 0.019230769230769384,
+    "ci95": [
+     0.019230769230769384,
+     0.019230769230769384
+    ],
+    "per_case": [
+     0.0192
+    ],
+    "positive": 1,
+    "sign_flip_p": 0.5
+   },
+   "challenge_iou": -0.044579049791678926,
+   "challenge_ci95": [
+    -0.044579049791678926,
+    -0.044579049791678926
+   ]
+  },
+  "CATdry_P1cm_Fixed_Fused": {
+   "ba": {
+    "gain": 0.040064102564102644,
+    "ci95": [
+     0.040064102564102644,
+     0.040064102564102644
+    ],
+    "per_case": [
+     0.0401
+    ],
+    "positive": 1,
+    "sign_flip_p": 0.5
+   },
+   "challenge_iou": 27.21042180770891,
+   "challenge_ci95": [
+    27.21042180770891,
+    27.21042180770891
+   ]
+  },
+  "CATdry_P1cm_One0_Fused": {
+   "ba": {
+    "gain": 0.05769230769230771,
+    "ci95": [
+     0.05769230769230771,
+     0.05769230769230771
+    ],
+    "per_case": [
+     0.0577
+    ],
+    "positive": 1,
+    "sign_flip_p": 0.5
+   },
+   "challenge_iou": 18.78620497099758,
+   "challenge_ci95": [
+    18.78620497099758,
+    18.78620497099758
+   ]
+  },
+  "CATdry_P1cm_One1_Fused": {
+   "ba": {
+    "gain": 0.03846153846153855,
+    "ci95": [
+     0.03846153846153855,
+     0.03846153846153855
+    ],
+    "per_case": [
+     0.0385
+    ],
+    "positive": 1,
+    "sign_flip_p": 0.5
+   },
+   "challenge_iou": 13.271952903846987,
+   "challenge_ci95": [
+    13.271952903846987,
+    13.271952903846987
+   ]
+  },
+  "CATdry_P1cm_One2_Fused": {
+   "ba": {
+    "gain": 0.001602564102564208,
+    "ci95": [
+     0.001602564102564208,
+     0.001602564102564208
+    ],
+    "per_case": [
+     0.0016
+    ],
+    "positive": 1,
+    "sign_flip_p": 0.5
+   },
+   "challenge_iou": 11.988219644636885,
+   "challenge_ci95": [
+    11.988219644636885,
+    11.988219644636885
+   ]
+  },
+  "CATdry_REMEDI_Ungated_Fused": {
+   "ba": {
+    "gain": -0.03685897435897423,
+    "ci95": [
+     -0.03685897435897423,
+     -0.03685897435897423
+    ],
+    "per_case": [
+     -0.0369
+    ],
+    "positive": 0,
+    "sign_flip_p": 1.0
+   },
+   "challenge_iou": -3.4963502256571104,
+   "challenge_ci95": [
+    -3.4963502256571104,
+    -3.4963502256571104
+   ]
+  },
+  "CATdry_REMEDI_Fixed_Fused": {
+   "ba": {
+    "gain": 0.001602564102564208,
+    "ci95": [
+     0.001602564102564208,
+     0.001602564102564208
+    ],
+    "per_case": [
+     0.0016
+    ],
+    "positive": 1,
+    "sign_flip_p": 0.5
+   },
+   "challenge_iou": 20.17532441285296,
+   "challenge_ci95": [
+    20.17532441285296,
+    20.17532441285296
+   ]
+  }
+ },
+ "per_instrument": {
+  "CATdry_P1cm_Fused": {
+   "1": {
+    "present": 1,
+    "absent": 68,
+    "iou": 0.0,
+    "sensitivity": 1.0,
+    "specificity": 0.7647058823529411
+   },
+   "2": {
+    "present": 14,
+    "absent": 52,
+    "iou": 12.885253144197106,
+    "sensitivity": 0.7142857142857143,
+    "specificity": 0.38461538461538464
+   },
+   "3": {
+    "present": 24,
+    "absent": 26,
+    "iou": 55.17117553802875,
+    "sensitivity": 0.9166666666666666,
+    "specificity": 0.8846153846153846
+   },
+   "5": {
+    "present": 18,
+    "absent": 32,
+    "iou": 11.272038424694426,
+    "sensitivity": 0.5,
+    "specificity": 0.875
+   },
+   "6": {
+    "present": 10,
+    "absent": 19,
+    "iou": 0.8027179285695789,
+    "sensitivity": 0.4,
+    "specificity": 1.0
+   },
+   "7": {
+    "present": 2,
+    "absent": 14,
+    "iou": 13.80472684396357,
+    "sensitivity": 1.0,
+    "specificity": 0.6428571428571429
+   },
+   "8": {
+    "present": 7,
+    "absent": 58,
+    "iou": 0.10671408775942824,
+    "sensitivity": 0.0,
+    "specificity": 0.9482758620689655
+   }
+  },
+  "CATdry_P1cm_Gate3c8h_Fused": {
+   "1": {
+    "present": 1,
+    "absent": 68,
+    "iou": 0.0,
+    "sensitivity": 0.0,
+    "specificity": 1.0
+   },
+   "2": {
+    "present": 14,
+    "absent": 52,
+    "iou": 54.91367397414314,
+    "sensitivity": 0.7857142857142857,
+    "specificity": 0.9807692307692307
+   },
+   "3": {
+    "present": 24,
+    "absent": 26,
+    "iou": 73.93238233025176,
+    "sensitivity": 0.9583333333333334,
+    "specificity": 1.0
+   },
+   "5": {
+    "present": 18,
+    "absent": 32,
+    "iou": 50.490960543636135,
+    "sensitivity": 1.0,
+    "specificity": 0.9375
+   },
+   "6": {
+    "present": 10,
+    "absent": 19,
+    "iou": 75.59417091640057,
+    "sensitivity": 1.0,
+    "specificity": 1.0
+   },
+   "7": {
+    "present": 2,
+    "absent": 14,
+    "iou": 59.82048299050879,
+    "sensitivity": 1.0,
+    "specificity": 0.9285714285714286
+   },
+   "8": {
+    "present": 7,
+    "absent": 58,
+    "iou": 61.70058486632725,
+    "sensitivity": 1.0,
+    "specificity": 0.9827586206896551
+   }
+  },
+  "CATdry_P1cm_ObjGate_Fused": {
+   "1": {
+    "present": 1,
+    "absent": 68,
+    "iou": 0.0,
+    "sensitivity": 0.0,
+    "specificity": 0.9852941176470589
+   },
+   "2": {
+    "present": 14,
+    "absent": 52,
+    "iou": 13.542286082285724,
+    "sensitivity": 0.7142857142857143,
+    "specificity": 0.40384615384615385
+   },
+   "3": {
+    "present": 24,
+    "absent": 26,
+    "iou": 65.38559185802669,
+    "sensitivity": 0.9166666666666666,
+    "specificity": 0.9230769230769231
+   },
+   "5": {
+    "present": 18,
+    "absent": 32,
+    "iou": 13.006198182339723,
+    "sensitivity": 0.5,
+    "specificity": 0.90625
+   },
+   "6": {
+    "present": 10,
+    "absent": 19,
+    "iou": 0.8600549234674061,
+    "sensitivity": 0.4,
+    "specificity": 1.0
+   },
+   "7": {
+    "present": 2,
+    "absent": 14,
+    "iou": 19.940160996836266,
+    "sensitivity": 1.0,
+    "specificity": 0.8571428571428571
+   },
+   "8": {
+    "present": 7,
+    "absent": 58,
+    "iou": 0.11125511277046776,
+    "sensitivity": 0.0,
+    "specificity": 0.9655172413793104
+   }
+  },
+  "CATdry_P1cm_Fixed_Fused": {
+   "1": {
+    "present": 1,
+    "absent": 68,
+    "iou": 0.0,
+    "sensitivity": 0.0,
+    "specificity": 1.0
+   },
+   "2": {
+    "present": 14,
+    "absent": 52,
+    "iou": 52.35881902926769,
+    "sensitivity": 0.8571428571428571,
+    "specificity": 0.9423076923076923
+   },
+   "3": {
+    "present": 24,
+    "absent": 26,
+    "iou": 68.43100932156622,
+    "sensitivity": 0.9583333333333334,
+    "specificity": 0.9230769230769231
+   },
+   "5": {
+    "present": 18,
+    "absent": 32,
+    "iou": 42.07580045303011,
+    "sensitivity": 1.0,
+    "specificity": 0.84375
+   },
+   "6": {
+    "present": 10,
+    "absent": 19,
+    "iou": 75.59417091640057,
+    "sensitivity": 1.0,
+    "specificity": 1.0
+   },
+   "7": {
+    "present": 2,
+    "absent": 14,
+    "iou": 59.82048299050879,
+    "sensitivity": 1.0,
+    "specificity": 0.9285714285714286
+   },
+   "8": {
+    "present": 7,
+    "absent": 58,
+    "iou": 42.43643911572209,
+    "sensitivity": 0.8571428571428571,
+    "specificity": 0.9827586206896551
+   }
+  },
+  "CATdry_P1cm_One0_Fused": {
+   "1": {
+    "present": 1,
+    "absent": 68,
+    "iou": 0.0,
+    "sensitivity": 0.0,
+    "specificity": 0.9852941176470589
+   },
+   "2": {
+    "present": 14,
+    "absent": 52,
+    "iou": 31.97229142989248,
+    "sensitivity": 0.7857142857142857,
+    "specificity": 0.7884615384615384
+   },
+   "3": {
+    "present": 24,
+    "absent": 26,
+    "iou": 73.55879084028003,
+    "sensitivity": 0.9166666666666666,
+    "specificity": 1.0
+   },
+   "5": {
+    "present": 18,
+    "absent": 32,
+    "iou": 27.313264203779724,
+    "sensitivity": 0.8333333333333334,
+    "specificity": 0.84375
+   },
+   "6": {
+    "present": 10,
+    "absent": 19,
+    "iou": 59.47395006214224,
+    "sensitivity": 0.8,
+    "specificity": 1.0
+   },
+   "7": {
+    "present": 2,
+    "absent": 14,
+    "iou": 59.82048299050879,
+    "sensitivity": 1.0,
+    "specificity": 0.9285714285714286
+   },
+   "8": {
+    "present": 7,
+    "absent": 58,
+    "iou": 34.13749845906679,
+    "sensitivity": 0.7142857142857143,
+    "specificity": 0.9827586206896551
+   }
+  },
+  "CATdry_P1cm_One1_Fused": {
+   "1": {
+    "present": 1,
+    "absent": 68,
+    "iou": 0.0,
+    "sensitivity": 0.0,
+    "specificity": 0.9852941176470589
+   },
+   "2": {
+    "present": 14,
+    "absent": 52,
+    "iou": 25.416015774306317,
+    "sensitivity": 0.8571428571428571,
+    "specificity": 0.6538461538461539
+   },
+   "3": {
+    "present": 24,
+    "absent": 26,
+    "iou": 67.9262802592587,
+    "sensitivity": 0.9166666666666666,
+    "specificity": 0.9615384615384616
+   },
+   "5": {
+    "present": 18,
+    "absent": 32,
+    "iou": 20.003485413034458,
+    "sensitivity": 0.6111111111111112,
+    "specificity": 0.96875
+   },
+   "6": {
+    "present": 10,
+    "absent": 19,
+    "iou": 56.01212392778948,
+    "sensitivity": 0.9,
+    "specificity": 0.9473684210526315
+   },
+   "7": {
+    "present": 2,
+    "absent": 14,
+    "iou": 59.82048299050879,
+    "sensitivity": 1.0,
+    "specificity": 0.9285714285714286
+   },
+   "8": {
+    "present": 7,
+    "absent": 58,
+    "iou": 11.043090404965232,
+    "sensitivity": 0.2857142857142857,
+    "specificity": 1.0
+   }
+  },
+  "CATdry_P1cm_One2_Fused": {
+   "1": {
+    "present": 1,
+    "absent": 68,
+    "iou": 0.0,
+    "sensitivity": 0.0,
+    "specificity": 1.0
+   },
+   "2": {
+    "present": 14,
+    "absent": 52,
+    "iou": 23.42014718810636,
+    "sensitivity": 0.7142857142857143,
+    "specificity": 0.6730769230769231
+   },
+   "3": {
+    "present": 24,
+    "absent": 26,
+    "iou": 61.5879083894096,
+    "sensitivity": 0.9583333333333334,
+    "specificity": 0.8461538461538461
+   },
+   "5": {
+    "present": 18,
+    "absent": 32,
+    "iou": 8.168346204938253,
+    "sensitivity": 0.16666666666666666,
+    "specificity": 0.9375
+   },
+   "6": {
+    "present": 10,
+    "absent": 19,
+    "iou": 59.47395006214224,
+    "sensitivity": 0.8,
+    "specificity": 1.0
+   },
+   "7": {
+    "present": 2,
+    "absent": 14,
+    "iou": 59.82048299050879,
+    "sensitivity": 1.0,
+    "specificity": 0.9285714285714286
+   },
+   "8": {
+    "present": 7,
+    "absent": 58,
+    "iou": 16.93958317333369,
+    "sensitivity": 0.5714285714285714,
+    "specificity": 0.9482758620689655
+   }
+  },
+  "CATdry_REMEDI_Ungated_Fused": {
+   "1": {
+    "present": 1,
+    "absent": 68,
+    "iou": 1.7133652088686395,
+    "sensitivity": 1.0,
+    "specificity": 0.8529411764705882
+   },
+   "2": {
+    "present": 14,
+    "absent": 52,
+    "iou": 4.164641794686289,
+    "sensitivity": 0.42857142857142855,
+    "specificity": 0.34615384615384615
+   },
+   "3": {
+    "present": 24,
+    "absent": 26,
+    "iou": 50.34085519730134,
+    "sensitivity": 0.9583333333333334,
+    "specificity": 0.7692307692307693
+   },
+   "5": {
+    "present": 18,
+    "absent": 32,
+    "iou": 3.5477936081726487,
+    "sensitivity": 0.1111111111111111,
+    "specificity": 0.84375
+   },
+   "6": {
+    "present": 10,
+    "absent": 19,
+    "iou": 6.092806851908178,
+    "sensitivity": 0.2,
+    "specificity": 0.9473684210526315
+   },
+   "7": {
+    "present": 2,
+    "absent": 14,
+    "iou": 13.654814255205233,
+    "sensitivity": 1.0,
+    "specificity": 0.42857142857142855
+   },
+   "8": {
+    "present": 7,
+    "absent": 58,
+    "iou": 4.107020773122751,
+    "sensitivity": 0.5714285714285714,
+    "specificity": 0.603448275862069
+   }
+  },
+  "CATdry_REMEDI_Fixed_Fused": {
+   "1": {
+    "present": 1,
+    "absent": 68,
+    "iou": 95.9484516966438,
+    "sensitivity": 1.0,
+    "specificity": 1.0
+   },
+   "2": {
+    "present": 14,
+    "absent": 52,
+    "iou": 40.91742054830213,
+    "sensitivity": 0.7142857142857143,
+    "specificity": 0.9423076923076923
+   },
+   "3": {
+    "present": 24,
+    "absent": 26,
+    "iou": 64.72395668224458,
+    "sensitivity": 0.9583333333333334,
+    "specificity": 0.8461538461538461
+   },
+   "5": {
+    "present": 18,
+    "absent": 32,
+    "iou": 36.21279916025,
+    "sensitivity": 0.8888888888888888,
+    "specificity": 0.8125
+   },
+   "6": {
+    "present": 10,
+    "absent": 19,
+    "iou": 40.97756759688167,
+    "sensitivity": 0.6,
+    "specificity": 1.0
+   },
+   "7": {
+    "present": 2,
+    "absent": 14,
+    "iou": 59.170861772556016,
+    "sensitivity": 1.0,
+    "specificity": 0.9285714285714286
+   },
+   "8": {
+    "present": 7,
+    "absent": 58,
+    "iou": 41.95331527578981,
+    "sensitivity": 0.8571428571428571,
+    "specificity": 0.9310344827586207
+   }
+  }
+ },
+ "random_withdrawal": {
+  "withdrawn": 61,
+  "ungated": [
+   0.9006410256410255,
+   0.0
+  ],
+  "gated": [
+   0.9791666666666667,
+   0.0
+  ],
+  "random_ba_mean": 0.8501602564102564,
+  "random_ba_range": [
+   0.8381410256410255,
+   0.8782051282051282
+  ],
+  "random_fwr_mean": 0.3055555555555555
+ }
+}

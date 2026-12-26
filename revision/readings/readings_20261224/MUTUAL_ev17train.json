@@ -1,0 +1,56 @@
+{
+ "mt_gated_draw0": {
+  "ba": 0.6828,
+  "fwr": 0.1343,
+  "challenge_iou": 35.57,
+  "agrees": true
+ },
+ "mt_gated_draw1": {
+  "ba": 0.6597,
+  "fwr": 0.1447,
+  "challenge_iou": 36.34,
+  "agrees": true
+ },
+ "mt_gated_draw2": {
+  "ba": 0.6978,
+  "fwr": 0.1249,
+  "challenge_iou": 36.31,
+  "agrees": true
+ },
+ "mt_promptgt_draw0": {
+  "ba": 0.6245,
+  "fwr": 0.2045,
+  "challenge_iou": 17.25,
+  "agrees": true
+ },
+ "mt_promptgt_draw1": {
+  "ba": 0.6794,
+  "fwr": 0.1997,
+  "challenge_iou": 27.98,
+  "agrees": true
+ },
+ "mt_promptgt_draw2": {
+  "ba": 0.686,
+  "fwr": 0.2226,
+  "challenge_iou": 20.97,
+  "agrees": true
+ },
+ "mt_raw_draw0": {
+  "ba": 0.7023,
+  "fwr": 0.0821,
+  "challenge_iou": 34.91,
+  "agrees": true
+ },
+ "mt_raw_draw1": {
+  "ba": 0.6812,
+  "fwr": 0.1047,
+  "challenge_iou": 36.7,
+  "agrees": true
+ },
+ "mt_raw_draw2": {
+  "ba": 0.714,
+  "fwr": 0.0692,
+  "challenge_iou": 35.06,
+  "agrees": true
+ }
+}

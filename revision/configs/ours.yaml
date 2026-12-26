@@ -1,0 +1,61 @@
+# Memory-Decoupled SAM3 Configuration
+# Enhanced SAM3 with memory decoupling for surgical instrument segmentation
+
+experiment:
+  name: "ours"
+  description: "Memory-Decoupled SAM3"
+
+model:
+  name: "MemoryDecoupledSAM3"
+  pretrained_backbone: true
+  checkpoint: null
+  freeze_encoder: false
+  freeze_decoder: false
+  memory_decoupling:
+    enabled: true
+    bottleneck_dim: 256
+    num_memory_slots: 8
+    fusion_method: "cross_attention"
+
+dataset:
+  name: "EndoVis2017"
+  root: "data/raw"
+  split:
+    train: 0.8
+    val: 0.1
+    test: 0.1
+  augmentation:
+    enabled: true
+    random_flip: true
+    random_rotate: 10
+    color_jitter: 0.2
+    random_crop: 0.8
+
+training:
+  epochs: 100
+  batch_size: 8
+  learning_rate: 0.0005
+  optimizer: "adamw"
+  weight_decay: 0.0001
+  scheduler: "cosine_with_restarts"
+  warmup_epochs: 10
+  early_stopping: 15
+  gradient_clip: 1.0
+  device: "cuda"
+  mixed_precision: true
+  accumulation_steps: 2
+
+evaluation:
+  metrics:
+    - "iou"
+    - "dice"
+    - "dice_per_class"
+    - "hd95"
+  output_dir: "outputs/ours"
+  save_predictions: true
+  visualize: true
+  save_attention_maps: true
+
+seed: 42
+num_workers: 8
+pin_memory: true

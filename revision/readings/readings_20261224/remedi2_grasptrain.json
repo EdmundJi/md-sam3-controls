@@ -1,0 +1,44 @@
+{
+ "GRASPtr_P1_Igt": {
+  "challenge_iou": 64.0,
+  "mciou_star": 63.92,
+  "biou": 85.5,
+  "iou": 53.0,
+  "mciou": 42.15,
+  "challenge_gain": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ],
+  "ba": 0.7163,
+  "fwr": 0.0013
+ },
+ "GRASPtr_REMEDI2-rm_om7": {
+  "challenge_iou": 69.27,
+  "mciou_star": 65.52,
+  "biou": 88.3,
+  "iou": 56.96,
+  "mciou": 45.97,
+  "challenge_gain": 5.27,
+  "ci95": [
+   1.59,
+   8.92
+  ],
+  "ba": 0.7357,
+  "fwr": 0.0266
+ },
+ "GRASPtr_REMEDI2-rm_om7_fused": {
+  "challenge_iou": 73.51,
+  "mciou_star": 70.65,
+  "biou": 88.3,
+  "iou": 59.99,
+  "mciou": 47.56,
+  "challenge_gain": 9.51,
+  "ci95": [
+   5.58,
+   13.2
+  ],
+  "ba": 0.7769,
+  "fwr": 0.0372
+ }
+}

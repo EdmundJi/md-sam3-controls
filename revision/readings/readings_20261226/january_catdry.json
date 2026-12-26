@@ -1,0 +1,97 @@
+{
+ "gate": [
+  0.2,
+  0.5
+ ],
+ "wrong_cost": 8.0,
+ "frames": 70,
+ "checks": {
+  "gain_and_interval": true,
+  "direction": true,
+  "false_withdrawal": true,
+  "challenge_iou": true
+ },
+ "confirmed": true,
+ "videos": [
+  "CASE5057"
+ ],
+ "segments": 1,
+ "classes": [
+  3
+ ],
+ "runs": {
+  "CATdry_P1cm_Fused": {
+   "ba": 0.9006410256410255,
+   "fwr": 0.0,
+   "challenge_iou": 41.993194517492775
+  },
+  "CATdry_P1cm_Gate3c8h_Fused": {
+   "ba": 0.9791666666666667,
+   "fwr": 0.0,
+   "challenge_iou": 69.59061241012586
+  }
+ },
+ "against_reference": {
+  "CATdry_P1cm_Gate3c8h_Fused": {
+   "ba": {
+    "gain": 0.07852564102564119,
+    "ci95": [
+     0.07852564102564119,
+     0.07852564102564119
+    ],
+    "per_case": [
+     0.0785
+    ],
+    "positive": 1,
+    "sign_flip_p": 0.5
+   },
+   "challenge_iou": 27.597417892633075,
+   "challenge_ci95": [
+    27.597417892633075,
+    27.597417892633075
+   ]
+  }
+ },
+ "overlap_by_class_number": {
+  "videos": [
+   "CASE5057"
+  ],
+  "segments": 1,
+  "classes": [
+   3
+  ],
+  "runs": {
+   "CATdry_P1cm": {
+    "ba": 0.7756410256410255,
+    "fwr": 0.0,
+    "challenge_iou": 29.752361503970864
+   },
+   "CATdry_P1cm_Gate3c8h": {
+    "ba": 0.9599358974358975,
+    "fwr": 0.0,
+    "challenge_iou": 67.83672401217495
+   }
+  },
+  "against_reference": {
+   "CATdry_P1cm_Gate3c8h": {
+    "ba": {
+     "gain": 0.18429487179487192,
+     "ci95": [
+      0.18429487179487192,
+      0.18429487179487192
+     ],
+     "per_case": [
+      0.1843
+     ],
+     "positive": 1,
+     "sign_flip_p": 0.5
+    },
+    "challenge_iou": 38.084362508204094,
+    "challenge_ci95": [
+     38.084362508204094,
+     38.084362508204094
+    ]
+   }
+  }
+ }
+}

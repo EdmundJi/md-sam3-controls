@@ -1,0 +1,145 @@
+{
+ "gpu": "NVIDIA GeForce RTX 5090",
+ "torch": "2.8.0+cu128",
+ "cholecdev": {
+  "P1": {
+   "frames": 1484,
+   "mean_classes": 1.61,
+   "ms_mean": 53.0,
+   "ms_median": 56.49,
+   "ms_p95": 56.92,
+   "fps": 18.87,
+   "backbone_ms": 37.77,
+   "head_and_rule_ms": 0.0,
+   "peak_mb": 9041.4,
+   "masks_compared_and_different": [
+    2558,
+    0
+   ]
+  },
+  "P1_gate": {
+   "frames": 1484,
+   "mean_classes": 1.61,
+   "ms_mean": 55.4,
+   "ms_median": 59.16,
+   "ms_p95": 59.7,
+   "fps": 18.05,
+   "backbone_ms": 37.76,
+   "head_and_rule_ms": 2.37,
+   "peak_mb": 9041.4,
+   "masks_compared_and_different": [
+    2558,
+    0
+   ]
+  },
+  "VM50Q_gate": {
+   "frames": 1484,
+   "mean_classes": 1.61,
+   "ms_mean": 55.32,
+   "ms_median": 59.43,
+   "ms_p95": 60.06,
+   "fps": 18.08,
+   "backbone_ms": 37.77,
+   "head_and_rule_ms": 2.6,
+   "peak_mb": 9041.1,
+   "masks_compared_and_different": [
+    2558,
+    0
+   ]
+  }
+ },
+ "grasptrain": {
+  "P1": {
+   "frames": 1739,
+   "mean_classes": 4.17,
+   "ms_mean": 79.14,
+   "ms_median": 76.3,
+   "ms_p95": 95.52,
+   "fps": 12.64,
+   "backbone_ms": 37.71,
+   "head_and_rule_ms": 0.0,
+   "peak_mb": 14287.9,
+   "masks_compared_and_different": [
+    7416,
+    0
+   ]
+  },
+  "P1_gate": {
+   "frames": 1739,
+   "mean_classes": 4.17,
+   "ms_mean": 87.83,
+   "ms_median": 85.98,
+   "ms_p95": 107.44,
+   "fps": 11.39,
+   "backbone_ms": 37.59,
+   "head_and_rule_ms": 9.28,
+   "peak_mb": 14287.9,
+   "masks_compared_and_different": [
+    7416,
+    0
+   ]
+  },
+  "VM50Q_gate": {
+   "frames": 1739,
+   "mean_classes": 4.17,
+   "ms_mean": 87.15,
+   "ms_median": 86.62,
+   "ms_p95": 104.64,
+   "fps": 11.47,
+   "backbone_ms": 37.58,
+   "head_and_rule_ms": 9.54,
+   "peak_mb": 14287.2,
+   "masks_compared_and_different": [
+    256,
+    0
+   ]
+  }
+ },
+ "ct20train": {
+  "P1": {
+   "frames": 587,
+   "mean_classes": 1.96,
+   "ms_mean": 56.5,
+   "ms_median": 56.68,
+   "ms_p95": 56.98,
+   "fps": 17.7,
+   "backbone_ms": 37.72,
+   "head_and_rule_ms": 0.0,
+   "peak_mb": 12795.8,
+   "masks_compared_and_different": [
+    1165,
+    0
+   ]
+  },
+  "P1_gate": {
+   "frames": 587,
+   "mean_classes": 1.96,
+   "ms_mean": 59.03,
+   "ms_median": 59.52,
+   "ms_p95": 60.25,
+   "fps": 16.94,
+   "backbone_ms": 37.83,
+   "head_and_rule_ms": 2.66,
+   "peak_mb": 12795.8,
+   "masks_compared_and_different": [
+    1165,
+    0
+   ]
+  },
+  "VM50Q_gate": {
+   "frames": 587,
+   "mean_classes": 1.96,
+   "ms_mean": 58.89,
+   "ms_median": 59.62,
+   "ms_p95": 60.16,
+   "fps": 16.98,
+   "backbone_ms": 37.82,
+   "head_and_rule_ms": 2.82,
+   "peak_mb": 12795.5,
+   "masks_compared_and_different": [
+    233,
+    0
+   ]
+  }
+ }
+}

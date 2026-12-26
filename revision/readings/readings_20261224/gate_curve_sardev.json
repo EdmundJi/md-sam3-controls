@@ -1,0 +1,50 @@
+{
+ "segments": 10,
+ "classes": [
+  1,
+  2,
+  3
+ ],
+ "runs": {
+  "SARdev_GateCurve_P1": {
+   "ba": 0.651,
+   "fwr": 0.0,
+   "challenge_iou": 55.28
+  },
+  "SARdev_GateCurve_k1d0": {
+   "ba": 0.772,
+   "fwr": 0.0116,
+   "challenge_iou": 75.6
+  },
+  "SARdev_GateCurve_k1d1": {
+   "ba": 0.7521,
+   "fwr": 0.0168,
+   "challenge_iou": 73.47
+  },
+  "SARdev_GateCurve_k1d2": {
+   "ba": 0.7495,
+   "fwr": 0.0366,
+   "challenge_iou": 75.23
+  },
+  "SARdev_GateCurve_k3d0": {
+   "ba": 0.8043,
+   "fwr": 0.0116,
+   "challenge_iou": 75.43
+  },
+  "SARdev_GateCurve_k3d1": {
+   "ba": 0.7999,
+   "fwr": 0.0035,
+   "challenge_iou": 74.78
+  },
+  "SARdev_GateCurve_k3d2": {
+   "ba": 0.8018,
+   "fwr": 0.0087,
+   "challenge_iou": 75.43
+  },
+  "SARdev_GateCurve_k9d0": {
+   "ba": 0.7954,
+   "fwr": 0.0012,
+   "challenge_iou": 74.82
+  }
+ }
+}

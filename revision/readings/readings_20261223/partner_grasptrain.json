@@ -1,0 +1,100 @@
+{
+ "GRASPtr_PARTNER-sam3": {
+  "ba": 0.7129,
+  "fwr_vs_ungated": 0.0013,
+  "challenge_iou": 63.59,
+  "false_presence": 307,
+  "visible_errors": 338
+ },
+ "GRASPtr_PARTNER-sam3_Gate3c8h": {
+  "ba": 0.8375,
+  "fwr_vs_ungated": 0.0134,
+  "challenge_iou": 74.32,
+  "false_presence": 79,
+  "visible_errors": 214
+ },
+ "GRASPtr_PARTNER-pods_abs0": {
+  "ba": 0.7516,
+  "fwr_vs_ungated": 0.0,
+  "challenge_iou": 71.75,
+  "false_presence": 219,
+  "visible_errors": 237
+ },
+ "GRASPtr_PARTNER-pods_abs0_Gate3c8h": {
+  "ba": 0.8533,
+  "fwr_vs_ungated": 0.0071,
+  "challenge_iou": 76.84,
+  "false_presence": 68,
+  "visible_errors": 168
+ },
+ "GRASPtr_PARTNER-dam4sam": {
+  "ba": 0.6927,
+  "fwr_vs_ungated": 0.0013,
+  "challenge_iou": 63.49,
+  "false_presence": 327,
+  "visible_errors": 335
+ },
+ "GRASPtr_PARTNER-dam4sam_Gate3c8h": {
+  "ba": 0.8426,
+  "fwr_vs_ungated": 0.0107,
+  "challenge_iou": 74.54,
+  "false_presence": 84,
+  "visible_errors": 202
+ },
+ "GRASPtr_PARTNER-sam2long": {
+  "ba": 0.6926,
+  "fwr_vs_ungated": 0.0014,
+  "challenge_iou": 62.13,
+  "false_presence": 305,
+  "visible_errors": 363
+ },
+ "GRASPtr_PARTNER-sam2long_Gate3c8h": {
+  "ba": 0.823,
+  "fwr_vs_ungated": 0.0139,
+  "challenge_iou": 73.56,
+  "false_presence": 91,
+  "visible_errors": 223
+ },
+ "GRASPtr_PARTNER-safe_pods_noq": {
+  "ba": 0.7583,
+  "fwr_vs_ungated": 0.0012,
+  "challenge_iou": 72.0,
+  "false_presence": 223,
+  "visible_errors": 224
+ },
+ "GRASPtr_PARTNER-safe_pods_noq_Gate3c8h": {
+  "ba": 0.8426,
+  "fwr_vs_ungated": 0.014,
+  "challenge_iou": 76.17,
+  "false_presence": 74,
+  "visible_errors": 175
+ },
+ "GRASPtr_PARTNER-safe_pods_pm": {
+  "ba": 0.7732,
+  "fwr_vs_ungated": 0.0,
+  "challenge_iou": 72.1,
+  "false_presence": 211,
+  "visible_errors": 233
+ },
+ "GRASPtr_PARTNER-safe_pods_pm_Gate3c8h": {
+  "ba": 0.8502,
+  "fwr_vs_ungated": 0.0106,
+  "challenge_iou": 77.24,
+  "false_presence": 72,
+  "visible_errors": 170
+ },
+ "GRASPtr_P1_Igt": {
+  "ba": 0.7163,
+  "fwr_vs_ungated": 0.0013,
+  "challenge_iou": 64.0,
+  "false_presence": 287,
+  "visible_errors": 330
+ },
+ "GRASPtr_P1_Igt_Gate3c8h": {
+  "ba": 0.8317,
+  "fwr_vs_ungated": 0.0146,
+  "challenge_iou": 74.14,
+  "false_presence": 77,
+  "visible_errors": 215
+ }
+}

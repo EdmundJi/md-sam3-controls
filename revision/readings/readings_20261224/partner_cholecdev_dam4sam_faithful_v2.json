@@ -1,0 +1,30 @@
+{
+ "DEVcholecL_PARTNER-dam4sam_faithful_v2": {
+  "ba": 0.6644,
+  "fwr_vs_ungated": 0.0,
+  "challenge_iou": 81.18,
+  "false_presence": 90,
+  "visible_errors": 231
+ },
+ "DEVcholecL_PARTNER-dam4sam_faithful_v2_Gate3c8h": {
+  "ba": 0.6644,
+  "fwr_vs_ungated": 0.0,
+  "challenge_iou": 81.18,
+  "false_presence": 90,
+  "visible_errors": 231
+ },
+ "DEVcholecL_P1_Igt": {
+  "ba": 0.6573,
+  "fwr_vs_ungated": 0.0,
+  "challenge_iou": 80.91,
+  "false_presence": 92,
+  "visible_errors": 229
+ },
+ "DEVcholecL_P1_Igt_Gate3c8h": {
+  "ba": 0.6573,
+  "fwr_vs_ungated": 0.0,
+  "challenge_iou": 80.91,
+  "false_presence": 92,
+  "visible_errors": 229
+ }
+}

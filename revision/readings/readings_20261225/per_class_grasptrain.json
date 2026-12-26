@@ -1,0 +1,155 @@
+{
+ "sam3": {
+  "1": {
+   "present": 314.0,
+   "absent": 60.0,
+   "iou": 64.1964,
+   "sensitivity": 0.9522,
+   "specificity": 0.4167
+  },
+  "2": {
+   "present": 140.0,
+   "absent": 195.0,
+   "iou": 22.0368,
+   "sensitivity": 0.7,
+   "specificity": 0.8103
+  },
+  "3": {
+   "present": 106.0,
+   "absent": 8.0,
+   "iou": 62.5537,
+   "sensitivity": 0.9623,
+   "specificity": 0.125
+  },
+  "4": {
+   "present": 321.0,
+   "absent": 44.0,
+   "iou": 81.0961,
+   "sensitivity": 0.9688,
+   "specificity": 0.8409
+  },
+  "5": {
+   "present": 169.0,
+   "absent": 182.0,
+   "iou": 39.8712,
+   "sensitivity": 0.8107,
+   "specificity": 0.7857
+  },
+  "6": {
+   "present": 6.0,
+   "absent": 57.0,
+   "iou": 6.0638,
+   "sensitivity": 0.8333,
+   "specificity": 0.7895
+  },
+  "7": {
+   "present": 27.0,
+   "absent": 79.0,
+   "iou": 24.9878,
+   "sensitivity": 0.8519,
+   "specificity": 0.8608
+  }
+ },
+ "one": {
+  "1": {
+   "present": 314.0,
+   "absent": 60.0,
+   "iou": 66.7773,
+   "sensitivity": 0.9013,
+   "specificity": 0.6722
+  },
+  "2": {
+   "present": 140.0,
+   "absent": 195.0,
+   "iou": 28.9009,
+   "sensitivity": 0.6,
+   "specificity": 0.9009
+  },
+  "3": {
+   "present": 106.0,
+   "absent": 8.0,
+   "iou": 66.7454,
+   "sensitivity": 0.9182,
+   "specificity": 0.7917
+  },
+  "4": {
+   "present": 321.0,
+   "absent": 44.0,
+   "iou": 87.5342,
+   "sensitivity": 0.973,
+   "specificity": 0.9015
+  },
+  "5": {
+   "present": 169.0,
+   "absent": 182.0,
+   "iou": 57.6738,
+   "sensitivity": 0.7396,
+   "specificity": 0.9505
+  },
+  "6": {
+   "present": 6.0,
+   "absent": 57.0,
+   "iou": 64.0647,
+   "sensitivity": 1.0,
+   "specificity": 1.0
+  },
+  "7": {
+   "present": 27.0,
+   "absent": 79.0,
+   "iou": 48.9679,
+   "sensitivity": 0.8765,
+   "specificity": 0.9662
+  }
+ },
+ "all": {
+  "1": {
+   "present": 314.0,
+   "absent": 60.0,
+   "iou": 66.7016,
+   "sensitivity": 0.9172,
+   "specificity": 0.6167
+  },
+  "2": {
+   "present": 140.0,
+   "absent": 195.0,
+   "iou": 31.0804,
+   "sensitivity": 0.6071,
+   "specificity": 0.9282
+  },
+  "3": {
+   "present": 106.0,
+   "absent": 8.0,
+   "iou": 65.6002,
+   "sensitivity": 0.934,
+   "specificity": 0.625
+  },
+  "4": {
+   "present": 321.0,
+   "absent": 44.0,
+   "iou": 86.968,
+   "sensitivity": 0.9688,
+   "specificity": 0.9091
+  },
+  "5": {
+   "present": 169.0,
+   "absent": 182.0,
+   "iou": 59.7684,
+   "sensitivity": 0.7456,
+   "specificity": 0.9615
+  },
+  "6": {
+   "present": 6.0,
+   "absent": 57.0,
+   "iou": 67.268,
+   "sensitivity": 1.0,
+   "specificity": 1.0
+  },
+  "7": {
+   "present": 27.0,
+   "absent": 79.0,
+   "iou": 49.0883,
+   "sensitivity": 0.8889,
+   "specificity": 0.9747
+  }
+ }
+}

@@ -1,0 +1,434 @@
+{
+ "EV17/rank/random/biou": {
+  "rule": 91.59,
+  "control_mean": 89.57,
+  "gain": 2.02,
+  "range": [
+   0.34,
+   4.73
+  ],
+  "draws_beaten": 20,
+  "ci95": [
+   0.07,
+   4.88
+  ],
+  "sequences_won_lost": [
+   9,
+   1
+  ]
+ },
+ "EV17/rank/random/challenge_iou": {
+  "rule": 86.65,
+  "control_mean": 86.21,
+  "gain": 0.44,
+  "range": [
+   -0.84,
+   2.55
+  ],
+  "draws_beaten": 14,
+  "ci95": [
+   -0.98,
+   2.8
+  ],
+  "sequences_won_lost": [
+   7,
+   3
+  ]
+ },
+ "EV17/rank/shift/biou": {
+  "rule": 91.59,
+  "control_mean": 89.41,
+  "gain": 2.18,
+  "range": [
+   0.26,
+   4.35
+  ],
+  "draws_beaten": 20,
+  "ci95": [
+   0.04,
+   5.96
+  ],
+  "sequences_won_lost": [
+   10,
+   0
+  ]
+ },
+ "EV17/rank/shift/challenge_iou": {
+  "rule": 86.65,
+  "control_mean": 85.49,
+  "gain": 1.16,
+  "range": [
+   -0.31,
+   3.65
+  ],
+  "draws_beaten": 17,
+  "ci95": [
+   -0.49,
+   4.48
+  ],
+  "sequences_won_lost": [
+   10,
+   0
+  ]
+ },
+ "EV17/two_path/random/biou": {
+  "rule": 91.55,
+  "control_mean": 90.06,
+  "gain": 1.49,
+  "range": [
+   -0.09,
+   3.97
+  ],
+  "draws_beaten": 19,
+  "ci95": [
+   -0.22,
+   4.3
+  ],
+  "sequences_won_lost": [
+   8,
+   0
+  ]
+ },
+ "EV17/two_path/shift/biou": {
+  "rule": 91.55,
+  "control_mean": 90.56,
+  "gain": 0.99,
+  "range": [
+   -0.0,
+   2.73
+  ],
+  "draws_beaten": 19,
+  "ci95": [
+   -0.57,
+   3.97
+  ],
+  "sequences_won_lost": [
+   7,
+   1
+  ]
+ },
+ "EV18all/rank/random/biou": {
+  "rule": 76.62,
+  "control_mean": 73.32,
+  "gain": 3.3,
+  "range": [
+   1.2,
+   5.63
+  ],
+  "draws_beaten": 20,
+  "ci95": [
+   -2.81,
+   10.31
+  ],
+  "sequences_won_lost": [
+   12,
+   6
+  ]
+ },
+ "EV18all/rank/random/challenge_iou": {
+  "rule": 54.68,
+  "control_mean": 53.62,
+  "gain": 1.06,
+  "range": [
+   -0.97,
+   2.76
+  ],
+  "draws_beaten": 18,
+  "ci95": [
+   -1.74,
+   4.46
+  ],
+  "sequences_won_lost": [
+   9,
+   9
+  ]
+ },
+ "EV18all/rank/shift/biou": {
+  "rule": 76.62,
+  "control_mean": 73.48,
+  "gain": 3.14,
+  "range": [
+   1.62,
+   6.27
+  ],
+  "draws_beaten": 20,
+  "ci95": [
+   -2.93,
+   10.22
+  ],
+  "sequences_won_lost": [
+   12,
+   6
+  ]
+ },
+ "EV18all/rank/shift/challenge_iou": {
+  "rule": 54.68,
+  "control_mean": 53.81,
+  "gain": 0.86,
+  "range": [
+   -1.56,
+   2.66
+  ],
+  "draws_beaten": 15,
+  "ci95": [
+   -2.14,
+   4.49
+  ],
+  "sequences_won_lost": [
+   9,
+   9
+  ]
+ },
+ "EV18all/two_path/random/biou": {
+  "rule": 76.96,
+  "control_mean": 75.14,
+  "gain": 1.82,
+  "range": [
+   -0.2,
+   3.99
+  ],
+  "draws_beaten": 19,
+  "ci95": [
+   -3.37,
+   7.59
+  ],
+  "sequences_won_lost": [
+   12,
+   5
+  ]
+ },
+ "EV18all/two_path/shift/biou": {
+  "rule": 76.96,
+  "control_mean": 75.12,
+  "gain": 1.84,
+  "range": [
+   -0.09,
+   4.36
+  ],
+  "draws_beaten": 19,
+  "ci95": [
+   -3.63,
+   7.98
+  ],
+  "sequences_won_lost": [
+   11,
+   6
+  ]
+ },
+ "TESTcholecL/rank/random/biou": {
+  "rule": 83.58,
+  "control_mean": 83.01,
+  "gain": 0.57,
+  "range": [
+   0.28,
+   1.07
+  ],
+  "draws_beaten": 20,
+  "ci95": [
+   0.07,
+   1.44
+  ],
+  "sequences_won_lost": [
+   14,
+   11
+  ]
+ },
+ "TESTcholecL/rank/random/challenge_iou": {
+  "rule": 81.12,
+  "control_mean": 80.64,
+  "gain": 0.48,
+  "range": [
+   0.18,
+   0.96
+  ],
+  "draws_beaten": 20,
+  "ci95": [
+   -0.02,
+   1.34
+  ],
+  "sequences_won_lost": [
+   13,
+   12
+  ]
+ },
+ "TESTcholecL/rank/shift/biou": {
+  "rule": 83.58,
+  "control_mean": 83.34,
+  "gain": 0.24,
+  "range": [
+   -0.19,
+   0.7
+  ],
+  "draws_beaten": 16,
+  "ci95": [
+   -0.56,
+   0.79
+  ],
+  "sequences_won_lost": [
+   14,
+   11
+  ]
+ },
+ "TESTcholecL/rank/shift/challenge_iou": {
+  "rule": 81.12,
+  "control_mean": 80.95,
+  "gain": 0.17,
+  "range": [
+   -0.44,
+   0.56
+  ],
+  "draws_beaten": 13,
+  "ci95": [
+   -0.81,
+   0.71
+  ],
+  "sequences_won_lost": [
+   13,
+   12
+  ]
+ },
+ "TESTcholecL/two_path/random/biou": {
+  "rule": 84.47,
+  "control_mean": 84.03,
+  "gain": 0.44,
+  "range": [
+   0.16,
+   0.75
+  ],
+  "draws_beaten": 20,
+  "ci95": [
+   0.03,
+   1.17
+  ],
+  "sequences_won_lost": [
+   12,
+   6
+  ]
+ },
+ "TESTcholecL/two_path/shift/biou": {
+  "rule": 84.47,
+  "control_mean": 84.15,
+  "gain": 0.32,
+  "range": [
+   0.05,
+   0.68
+  ],
+  "draws_beaten": 20,
+  "ci95": [
+   -0.02,
+   0.87
+  ],
+  "sequences_won_lost": [
+   14,
+   5
+  ]
+ },
+ "SAR/rank/random/biou": {
+  "rule": 80.16,
+  "control_mean": 79.18,
+  "gain": 0.98,
+  "range": [
+   0.48,
+   1.83
+  ],
+  "draws_beaten": 20,
+  "ci95": [
+   0.11,
+   2.16
+  ],
+  "sequences_won_lost": [
+   31,
+   23
+  ]
+ },
+ "SAR/rank/random/challenge_iou": {
+  "rule": 73.4,
+  "control_mean": 72.38,
+  "gain": 1.02,
+  "range": [
+   0.11,
+   2.05
+  ],
+  "draws_beaten": 20,
+  "ci95": [
+   -0.15,
+   2.65
+  ],
+  "sequences_won_lost": [
+   27,
+   27
+  ]
+ },
+ "SAR/rank/shift/biou": {
+  "rule": 80.16,
+  "control_mean": 79.05,
+  "gain": 1.11,
+  "range": [
+   0.68,
+   1.9
+  ],
+  "draws_beaten": 20,
+  "ci95": [
+   0.09,
+   2.47
+  ],
+  "sequences_won_lost": [
+   32,
+   22
+  ]
+ },
+ "SAR/rank/shift/challenge_iou": {
+  "rule": 73.4,
+  "control_mean": 72.32,
+  "gain": 1.08,
+  "range": [
+   0.33,
+   2.18
+  ],
+  "draws_beaten": 20,
+  "ci95": [
+   -0.07,
+   2.83
+  ],
+  "sequences_won_lost": [
+   28,
+   26
+  ]
+ },
+ "SAR/two_path/random/biou": {
+  "rule": 80.18,
+  "control_mean": 79.5,
+  "gain": 0.68,
+  "range": [
+   -0.41,
+   1.37
+  ],
+  "draws_beaten": 19,
+  "ci95": [
+   -0.39,
+   1.76
+  ],
+  "sequences_won_lost": [
+   28,
+   25
+  ]
+ },
+ "SAR/two_path/shift/biou": {
+  "rule": 80.18,
+  "control_mean": 79.7,
+  "gain": 0.48,
+  "range": [
+   -0.17,
+   1.19
+  ],
+  "draws_beaten": 18,
+  "ci95": [
+   -0.74,
+   1.71
+  ],
+  "sequences_won_lost": [
+   28,
+   25
+  ]
+ }
+}

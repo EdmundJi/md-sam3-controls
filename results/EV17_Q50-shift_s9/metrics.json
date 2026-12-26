@@ -1,0 +1,49 @@
+{
+  "challenge_iou": 90.88,
+  "iou": 90.88,
+  "mciou": 60.57,
+  "per_class": {
+    "BF": 87.02,
+    "PF": 81.28,
+    "LND": 94.17,
+    "VS": 85.2,
+    "GR": 0.0,
+    "MCS": 76.34,
+    "UP": 0.0
+  },
+  "mciou_instantiable": 86.71,
+  "per_class_instantiable": {
+    "BF": 87.02,
+    "PF": 81.28,
+    "LND": 94.17,
+    "VS": 86.71,
+    "GR": 0.0,
+    "MCS": 84.36,
+    "UP": 0.0
+  },
+  "n_frames_per_class": {
+    "BF": 541,
+    "PF": 533,
+    "LND": 521,
+    "VS": 115,
+    "GR": 27,
+    "MCS": 410,
+    "UP": 5
+  },
+  "n_frames_per_class_instantiable": {
+    "BF": 541,
+    "PF": 533,
+    "LND": 521,
+    "VS": 113,
+    "GR": 0,
+    "MCS": 371,
+    "UP": 0
+  },
+  "num_frames": 1190,
+  "biou": 90.88,
+  "biou_nonempty": 90.88,
+  "n_frames_nonempty": 1190,
+  "ciou_cls_gt": 86.45,
+  "ciou_cls_union": 85.96,
+  "cum_miou": 62.24
+}

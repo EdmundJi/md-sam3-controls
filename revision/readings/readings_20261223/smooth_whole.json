@@ -1,0 +1,59 @@
+{
+ "CT20tr_WHOLE-P1": {
+  "ba": 0.6373,
+  "fwr": 0.0032,
+  "hours": 5.691,
+  "false_events": 923,
+  "false_events_per_hour": 162.2,
+  "false_seconds": {
+   "median": 5.0,
+   "p90": 49.8
+  },
+  "returns": 464,
+  "unrecovered_share": 0.586,
+  "recovery_seconds": {
+   "median": 0.0,
+   "p90": 20.0
+  },
+  "corrections": 1355,
+  "corrections_per_hour": 238.1
+ },
+ "CT20tr_WHOLE-P1_Gate3c8h": {
+  "ba": 0.8107,
+  "fwr": 0.0189,
+  "hours": 5.691,
+  "false_events": 504,
+  "false_events_per_hour": 88.6,
+  "false_seconds": {
+   "median": 5.0,
+   "p90": 15.0
+  },
+  "returns": 464,
+  "unrecovered_share": 0.323,
+  "recovery_seconds": {
+   "median": 0.0,
+   "p90": 15.0
+  },
+  "corrections": 1181,
+  "corrections_per_hour": 207.5
+ },
+ "CT20tr_WHOLE-P1_SmoothGate": {
+  "ba": 0.8227,
+  "fwr": 0.0106,
+  "hours": 5.691,
+  "false_events": 533,
+  "false_events_per_hour": 93.7,
+  "false_seconds": {
+   "median": 5.0,
+   "p90": 15.0
+  },
+  "returns": 464,
+  "unrecovered_share": 0.325,
+  "recovery_seconds": {
+   "median": 0.0,
+   "p90": 15.0
+  },
+  "corrections": 1158,
+  "corrections_per_hour": 203.5
+ }
+}

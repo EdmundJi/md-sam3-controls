@@ -1,0 +1,142 @@
+{
+ "DEVev17tr_P1_Igt": {
+  "challenge_iou": 76.53,
+  "mciou_star": 79.98,
+  "biou": 89.05,
+  "iou": 69.72,
+  "mciou": 66.56,
+  "challenge_gain": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ],
+  "ba": 0.6293,
+  "fwr": 0.0017
+ },
+ "DEVev17tr_REMEDI2-rm7": {
+  "challenge_iou": 81.18,
+  "mciou_star": 83.17,
+  "biou": 89.79,
+  "iou": 74.29,
+  "mciou": 72.73,
+  "challenge_gain": 4.64,
+  "ci95": [
+   -5.02,
+   14.01
+  ],
+  "ba": 0.7254,
+  "fwr": 0.0465
+ },
+ "DEVev17tr_REMEDI2-rm_om7": {
+  "challenge_iou": 78.7,
+  "mciou_star": 81.65,
+  "biou": 90.37,
+  "iou": 73.1,
+  "mciou": 71.25,
+  "challenge_gain": 2.17,
+  "ci95": [
+   -3.79,
+   8.69
+  ],
+  "ba": 0.6996,
+  "fwr": 0.0227
+ },
+ "DEVev17tr_REMEDI2-rm_om15": {
+  "challenge_iou": 78.21,
+  "mciou_star": 80.84,
+  "biou": 90.01,
+  "iou": 72.49,
+  "mciou": 71.03,
+  "challenge_gain": 1.68,
+  "ci95": [
+   -4.3,
+   8.61
+  ],
+  "ba": 0.695,
+  "fwr": 0.0269
+ },
+ "DEVev17tr_REMEDI2-rm7_fused": {
+  "challenge_iou": 79.05,
+  "mciou_star": 82.65,
+  "biou": 89.79,
+  "iou": 73.09,
+  "mciou": 71.37,
+  "challenge_gain": 2.51,
+  "ci95": [
+   -5.45,
+   9.98
+  ],
+  "ba": 0.6967,
+  "fwr": 0.0472
+ },
+ "DEVev17tr_REMEDI2-rm7_reid": {
+  "challenge_iou": 74.76,
+  "mciou_star": 77.07,
+  "biou": 88.34,
+  "iou": 70.46,
+  "mciou": 68.55,
+  "challenge_gain": -1.78,
+  "ci95": [
+   -11.26,
+   6.2
+  ],
+  "ba": 0.7536,
+  "fwr": 0.0814
+ },
+ "DEVev17tr_REMEDI2-rm_om7_fused": {
+  "challenge_iou": 79.39,
+  "mciou_star": 82.31,
+  "biou": 90.37,
+  "iou": 73.57,
+  "mciou": 71.51,
+  "challenge_gain": 2.86,
+  "ci95": [
+   -3.26,
+   9.04
+  ],
+  "ba": 0.7565,
+  "fwr": 0.015
+ },
+ "DEVev17tr_REMEDI2-rm_om7_reid": {
+  "challenge_iou": 72.03,
+  "mciou_star": 75.17,
+  "biou": 88.96,
+  "iou": 67.57,
+  "mciou": 65.12,
+  "challenge_gain": -4.5,
+  "ci95": [
+   -13.19,
+   2.55
+  ],
+  "ba": 0.695,
+  "fwr": 0.0846
+ },
+ "DEVev17tr_REMEDI2-rm_om15_fused": {
+  "challenge_iou": 78.78,
+  "mciou_star": 81.43,
+  "biou": 90.01,
+  "iou": 72.86,
+  "mciou": 71.23,
+  "challenge_gain": 2.24,
+  "ci95": [
+   -3.82,
+   9.0
+  ],
+  "ba": 0.7362,
+  "fwr": 0.0206
+ },
+ "DEVev17tr_REMEDI2-rm_om15_reid": {
+  "challenge_iou": 73.99,
+  "mciou_star": 76.38,
+  "biou": 88.47,
+  "iou": 69.88,
+  "mciou": 68.42,
+  "challenge_gain": -2.54,
+  "ci95": [
+   -11.51,
+   5.31
+  ],
+  "ba": 0.7549,
+  "fwr": 0.0706
+ }
+}

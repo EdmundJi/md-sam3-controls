@@ -1,0 +1,59 @@
+{
+ "weights_checked": 77,
+ "dense_s_all_draw0": {
+  "ba": 0.8946,
+  "fwr": 0.025,
+  "challenge_iou": 67.3,
+  "false_presence": 196,
+  "visible_errors": 374,
+  "agrees": true
+ },
+ "dense_s_k1_draw0": {
+  "ba": 0.7026,
+  "fwr": 0.0475,
+  "challenge_iou": 57.36,
+  "false_presence": 434,
+  "visible_errors": 630,
+  "agrees": true
+ },
+ "dense_s_k1_draw1": {
+  "ba": 0.6472,
+  "fwr": 0.0629,
+  "challenge_iou": 55.39,
+  "false_presence": 379,
+  "visible_errors": 679,
+  "agrees": true
+ },
+ "dense_s_k1_draw2": {
+  "ba": 0.7166,
+  "fwr": 0.0411,
+  "challenge_iou": 57.4,
+  "false_presence": 445,
+  "visible_errors": 639,
+  "agrees": true
+ },
+ "dense_s_k3_draw0": {
+  "ba": 0.8227,
+  "fwr": 0.0282,
+  "challenge_iou": 63.22,
+  "false_presence": 263,
+  "visible_errors": 475,
+  "agrees": true
+ },
+ "dense_s_k3_draw1": {
+  "ba": 0.8057,
+  "fwr": 0.0314,
+  "challenge_iou": 63.35,
+  "false_presence": 261,
+  "visible_errors": 475,
+  "agrees": true
+ },
+ "dense_s_k3_draw2": {
+  "ba": 0.8138,
+  "fwr": 0.0266,
+  "challenge_iou": 63.18,
+  "false_presence": 257,
+  "visible_errors": 475,
+  "agrees": true
+ }
+}

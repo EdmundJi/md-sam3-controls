@@ -28,3 +28,6 @@ venv/
 
 # Predicted masks are not committed
 results/*/preds/
+
+.pytest_cache/
+revision/tables/generated/

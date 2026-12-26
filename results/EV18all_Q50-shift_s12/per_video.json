@@ -1,0 +1,596 @@
+[
+ {
+  "seq_id": 1,
+  "seq_tag": "test1",
+  "challenge_iou": 48.76,
+  "iou": 48.76,
+  "mciou": 44.23,
+  "per_class": {
+   "shaft": 38.78,
+   "clasper": 37.1,
+   "wrist": 56.82
+  },
+  "num_frames": 249,
+  "per_class_instantiable": {
+   "shaft": 38.78,
+   "clasper": 37.1,
+   "wrist": 56.82
+  },
+  "mciou_instantiable": 44.23,
+  "n_frames_per_class": {
+   "shaft": 243,
+   "clasper": 249,
+   "wrist": 246
+  },
+  "n_frames_per_class_instantiable": {
+   "shaft": 243,
+   "clasper": 249,
+   "wrist": 246
+  },
+  "biou": 48.76,
+  "ciou_cls_gt": 44.36,
+  "ciou_cls_union": 44.15,
+  "cum_miou": 38.44
+ },
+ {
+  "seq_id": 2,
+  "seq_tag": "test2",
+  "challenge_iou": 90.31,
+  "iou": 90.31,
+  "mciou": 69.02,
+  "per_class": {
+   "shaft": 72.45,
+   "clasper": 73.11,
+   "wrist": 61.48
+  },
+  "num_frames": 248,
+  "per_class_instantiable": {
+   "shaft": 72.45,
+   "clasper": 73.11,
+   "wrist": 61.48
+  },
+  "mciou_instantiable": 69.02,
+  "n_frames_per_class": {
+   "shaft": 246,
+   "clasper": 247,
+   "wrist": 222
+  },
+  "n_frames_per_class_instantiable": {
+   "shaft": 246,
+   "clasper": 247,
+   "wrist": 222
+  },
+  "biou": 90.31,
+  "ciou_cls_gt": 69.58,
+  "ciou_cls_union": 68.04,
+  "cum_miou": 64.4
+ },
+ {
+  "seq_id": 3,
+  "seq_tag": "test3",
+  "challenge_iou": 85.31,
+  "iou": 85.31,
+  "mciou": 72.78,
+  "per_class": {
+   "shaft": 90.57,
+   "clasper": 57.12,
+   "wrist": 70.65
+  },
+  "num_frames": 248,
+  "per_class_instantiable": {
+   "shaft": 90.57,
+   "clasper": 57.12,
+   "wrist": 70.65
+  },
+  "mciou_instantiable": 72.78,
+  "n_frames_per_class": {
+   "shaft": 242,
+   "clasper": 245,
+   "wrist": 231
+  },
+  "n_frames_per_class_instantiable": {
+   "shaft": 242,
+   "clasper": 245,
+   "wrist": 231
+  },
+  "biou": 85.31,
+  "ciou_cls_gt": 72.65,
+  "ciou_cls_union": 71.86,
+  "cum_miou": 71.47
+ },
+ {
+  "seq_id": 101,
+  "seq_tag": "train1",
+  "challenge_iou": 86.12,
+  "iou": 86.12,
+  "mciou": 37.4,
+  "per_class": {
+   "shaft": 66.13,
+   "clasper": 46.08,
+   "wrist": 0.0
+  },
+  "num_frames": 148,
+  "per_class_instantiable": {
+   "shaft": 66.13,
+   "clasper": 46.08,
+   "wrist": 0.0
+  },
+  "mciou_instantiable": 56.11,
+  "n_frames_per_class": {
+   "shaft": 143,
+   "clasper": 148,
+   "wrist": 97
+  },
+  "n_frames_per_class_instantiable": {
+   "shaft": 143,
+   "clasper": 148,
+   "wrist": 0
+  },
+  "biou": 86.12,
+  "ciou_cls_gt": 45.94,
+  "ciou_cls_union": 45.46,
+  "cum_miou": 38.76
+ },
+ {
+  "seq_id": 102,
+  "seq_tag": "train2",
+  "challenge_iou": 73.25,
+  "iou": 73.25,
+  "mciou": 42.01,
+  "per_class": {
+   "shaft": 52.01,
+   "clasper": 37.1,
+   "wrist": 36.91
+  },
+  "num_frames": 148,
+  "per_class_instantiable": {
+   "shaft": 52.01,
+   "clasper": 37.1,
+   "wrist": 36.91
+  },
+  "mciou_instantiable": 42.01,
+  "n_frames_per_class": {
+   "shaft": 136,
+   "clasper": 134,
+   "wrist": 134
+  },
+  "n_frames_per_class_instantiable": {
+   "shaft": 136,
+   "clasper": 134,
+   "wrist": 134
+  },
+  "biou": 73.25,
+  "ciou_cls_gt": 41.64,
+  "ciou_cls_union": 41.64,
+  "cum_miou": 44.41
+ },
+ {
+  "seq_id": 103,
+  "seq_tag": "train3",
+  "challenge_iou": 47.4,
+  "iou": 47.4,
+  "mciou": 25.1,
+  "per_class": {
+   "shaft": 50.58,
+   "clasper": 24.73,
+   "wrist": 0.0
+  },
+  "num_frames": 148,
+  "per_class_instantiable": {
+   "shaft": 50.58,
+   "clasper": 24.73,
+   "wrist": 0.0
+  },
+  "mciou_instantiable": 37.66,
+  "n_frames_per_class": {
+   "shaft": 146,
+   "clasper": 141,
+   "wrist": 92
+  },
+  "n_frames_per_class_instantiable": {
+   "shaft": 146,
+   "clasper": 141,
+   "wrist": 0
+  },
+  "biou": 47.4,
+  "ciou_cls_gt": 30.8,
+  "ciou_cls_union": 30.8,
+  "cum_miou": 25.95
+ },
+ {
+  "seq_id": 104,
+  "seq_tag": "train4",
+  "challenge_iou": 82.66,
+  "iou": 82.66,
+  "mciou": 54.86,
+  "per_class": {
+   "shaft": 61.82,
+   "clasper": 66.57,
+   "wrist": 36.19
+  },
+  "num_frames": 148,
+  "per_class_instantiable": {
+   "shaft": 61.82,
+   "clasper": 66.57,
+   "wrist": 36.19
+  },
+  "mciou_instantiable": 54.86,
+  "n_frames_per_class": {
+   "shaft": 147,
+   "clasper": 148,
+   "wrist": 140
+  },
+  "n_frames_per_class_instantiable": {
+   "shaft": 147,
+   "clasper": 148,
+   "wrist": 140
+  },
+  "biou": 82.66,
+  "ciou_cls_gt": 55.39,
+  "ciou_cls_union": 54.98,
+  "cum_miou": 54.17
+ },
+ {
+  "seq_id": 105,
+  "seq_tag": "train5",
+  "challenge_iou": 85.59,
+  "iou": 85.59,
+  "mciou": 38.45,
+  "per_class": {
+   "shaft": 76.34,
+   "clasper": 39.01,
+   "wrist": 0.0
+  },
+  "num_frames": 148,
+  "per_class_instantiable": {
+   "shaft": 76.34,
+   "clasper": 39.01,
+   "wrist": 0.0
+  },
+  "mciou_instantiable": 57.67,
+  "n_frames_per_class": {
+   "shaft": 136,
+   "clasper": 148,
+   "wrist": 136
+  },
+  "n_frames_per_class_instantiable": {
+   "shaft": 136,
+   "clasper": 148,
+   "wrist": 0
+  },
+  "biou": 85.59,
+  "ciou_cls_gt": 39.83,
+  "ciou_cls_union": 39.39,
+  "cum_miou": 36.36
+ },
+ {
+  "seq_id": 106,
+  "seq_tag": "train6",
+  "challenge_iou": 88.15,
+  "iou": 88.15,
+  "mciou": 74.83,
+  "per_class": {
+   "shaft": 89.09,
+   "clasper": 63.69,
+   "wrist": 71.7
+  },
+  "num_frames": 148,
+  "per_class_instantiable": {
+   "shaft": 89.09,
+   "clasper": 63.69,
+   "wrist": 71.7
+  },
+  "mciou_instantiable": 74.83,
+  "n_frames_per_class": {
+   "shaft": 145,
+   "clasper": 148,
+   "wrist": 120
+  },
+  "n_frames_per_class_instantiable": {
+   "shaft": 145,
+   "clasper": 148,
+   "wrist": 120
+  },
+  "biou": 88.15,
+  "ciou_cls_gt": 74.64,
+  "ciou_cls_union": 71.96,
+  "cum_miou": 72.35
+ },
+ {
+  "seq_id": 107,
+  "seq_tag": "train7",
+  "challenge_iou": 38.71,
+  "iou": 38.71,
+  "mciou": 47.33,
+  "per_class": {
+   "shaft": 70.61,
+   "clasper": 16.03,
+   "wrist": 55.34
+  },
+  "num_frames": 148,
+  "per_class_instantiable": {
+   "shaft": 70.61,
+   "clasper": 16.03,
+   "wrist": 55.34
+  },
+  "mciou_instantiable": 47.33,
+  "n_frames_per_class": {
+   "shaft": 94,
+   "clasper": 148,
+   "wrist": 119
+  },
+  "n_frames_per_class_instantiable": {
+   "shaft": 94,
+   "clasper": 148,
+   "wrist": 119
+  },
+  "biou": 38.71,
+  "ciou_cls_gt": 37.56,
+  "ciou_cls_union": 35.27,
+  "cum_miou": 45.42
+ },
+ {
+  "seq_id": 109,
+  "seq_tag": "train9",
+  "challenge_iou": 88.24,
+  "iou": 88.24,
+  "mciou": 62.1,
+  "per_class": {
+   "shaft": 77.83,
+   "clasper": 69.52,
+   "wrist": 38.95
+  },
+  "num_frames": 148,
+  "per_class_instantiable": {
+   "shaft": 77.83,
+   "clasper": 69.52,
+   "wrist": 38.95
+  },
+  "mciou_instantiable": 62.1,
+  "n_frames_per_class": {
+   "shaft": 129,
+   "clasper": 138,
+   "wrist": 100
+  },
+  "n_frames_per_class_instantiable": {
+   "shaft": 129,
+   "clasper": 138,
+   "wrist": 100
+  },
+  "biou": 88.24,
+  "ciou_cls_gt": 66.57,
+  "ciou_cls_union": 66.05,
+  "cum_miou": 68.18
+ },
+ {
+  "seq_id": 110,
+  "seq_tag": "train10",
+  "challenge_iou": 87.57,
+  "iou": 87.57,
+  "mciou": 77.19,
+  "per_class": {
+   "shaft": 92.3,
+   "clasper": 69.54,
+   "wrist": 69.74
+  },
+  "num_frames": 148,
+  "per_class_instantiable": {
+   "shaft": 92.3,
+   "clasper": 69.54,
+   "wrist": 69.74
+  },
+  "mciou_instantiable": 77.19,
+  "n_frames_per_class": {
+   "shaft": 139,
+   "clasper": 148,
+   "wrist": 117
+  },
+  "n_frames_per_class_instantiable": {
+   "shaft": 139,
+   "clasper": 148,
+   "wrist": 117
+  },
+  "biou": 87.57,
+  "ciou_cls_gt": 77.04,
+  "ciou_cls_union": 73.44,
+  "cum_miou": 77.09
+ },
+ {
+  "seq_id": 111,
+  "seq_tag": "train11",
+  "challenge_iou": 89.15,
+  "iou": 89.15,
+  "mciou": 64.6,
+  "per_class": {
+   "shaft": 76.18,
+   "clasper": 70.55,
+   "wrist": 47.06
+  },
+  "num_frames": 148,
+  "per_class_instantiable": {
+   "shaft": 76.18,
+   "clasper": 70.55,
+   "wrist": 47.06
+  },
+  "mciou_instantiable": 64.6,
+  "n_frames_per_class": {
+   "shaft": 132,
+   "clasper": 140,
+   "wrist": 83
+  },
+  "n_frames_per_class_instantiable": {
+   "shaft": 132,
+   "clasper": 140,
+   "wrist": 83
+  },
+  "biou": 89.15,
+  "ciou_cls_gt": 68.13,
+  "ciou_cls_union": 67.62,
+  "cum_miou": 56.12
+ },
+ {
+  "seq_id": 112,
+  "seq_tag": "train12",
+  "challenge_iou": 54.58,
+  "iou": 54.58,
+  "mciou": 19.93,
+  "per_class": {
+   "shaft": 0.0,
+   "clasper": 59.79,
+   "wrist": 0.0
+  },
+  "num_frames": 148,
+  "per_class_instantiable": {
+   "shaft": 0.0,
+   "clasper": 59.79,
+   "wrist": 0.0
+  },
+  "mciou_instantiable": 59.79,
+  "n_frames_per_class": {
+   "shaft": 135,
+   "clasper": 147,
+   "wrist": 94
+  },
+  "n_frames_per_class_instantiable": {
+   "shaft": 0,
+   "clasper": 147,
+   "wrist": 0
+  },
+  "biou": 54.58,
+  "ciou_cls_gt": 26.17,
+  "ciou_cls_union": 26.17,
+  "cum_miou": 16.81
+ },
+ {
+  "seq_id": 113,
+  "seq_tag": "train13",
+  "challenge_iou": 76.76,
+  "iou": 76.76,
+  "mciou": 62.61,
+  "per_class": {
+   "shaft": 91.78,
+   "clasper": 65.48,
+   "wrist": 30.56
+  },
+  "num_frames": 148,
+  "per_class_instantiable": {
+   "shaft": 91.78,
+   "clasper": 65.48,
+   "wrist": 30.56
+  },
+  "mciou_instantiable": 62.61,
+  "n_frames_per_class": {
+   "shaft": 148,
+   "clasper": 148,
+   "wrist": 148
+  },
+  "n_frames_per_class_instantiable": {
+   "shaft": 148,
+   "clasper": 148,
+   "wrist": 148
+  },
+  "biou": 76.76,
+  "ciou_cls_gt": 62.61,
+  "ciou_cls_union": 62.61,
+  "cum_miou": 61.73
+ },
+ {
+  "seq_id": 114,
+  "seq_tag": "train14",
+  "challenge_iou": 60.0,
+  "iou": 60.0,
+  "mciou": 39.08,
+  "per_class": {
+   "shaft": 44.81,
+   "clasper": 35.91,
+   "wrist": 36.53
+  },
+  "num_frames": 148,
+  "per_class_instantiable": {
+   "shaft": 44.81,
+   "clasper": 35.91,
+   "wrist": 36.53
+  },
+  "mciou_instantiable": 39.08,
+  "n_frames_per_class": {
+   "shaft": 145,
+   "clasper": 148,
+   "wrist": 147
+  },
+  "n_frames_per_class_instantiable": {
+   "shaft": 145,
+   "clasper": 148,
+   "wrist": 147
+  },
+  "biou": 60.0,
+  "ciou_cls_gt": 39.07,
+  "ciou_cls_union": 39.01,
+  "cum_miou": 37.97
+ },
+ {
+  "seq_id": 115,
+  "seq_tag": "train15",
+  "challenge_iou": 87.91,
+  "iou": 87.91,
+  "mciou": 55.51,
+  "per_class": {
+   "shaft": 92.37,
+   "clasper": 39.02,
+   "wrist": 35.14
+  },
+  "num_frames": 148,
+  "per_class_instantiable": {
+   "shaft": 92.37,
+   "clasper": 39.02,
+   "wrist": 35.14
+  },
+  "mciou_instantiable": 55.51,
+  "n_frames_per_class": {
+   "shaft": 147,
+   "clasper": 148,
+   "wrist": 67
+  },
+  "n_frames_per_class_instantiable": {
+   "shaft": 147,
+   "clasper": 148,
+   "wrist": 67
+  },
+  "biou": 87.91,
+  "ciou_cls_gt": 59.7,
+  "ciou_cls_union": 50.95,
+  "cum_miou": 49.85
+ },
+ {
+  "seq_id": 116,
+  "seq_tag": "train16",
+  "challenge_iou": 52.12,
+  "iou": 52.12,
+  "mciou": 55.65,
+  "per_class": {
+   "shaft": 31.57,
+   "clasper": 60.98,
+   "wrist": 74.39
+  },
+  "num_frames": 148,
+  "per_class_instantiable": {
+   "shaft": 31.57,
+   "clasper": 60.98,
+   "wrist": 74.39
+  },
+  "mciou_instantiable": 55.65,
+  "n_frames_per_class": {
+   "shaft": 141,
+   "clasper": 147,
+   "wrist": 40
+  },
+  "n_frames_per_class_instantiable": {
+   "shaft": 141,
+   "clasper": 147,
+   "wrist": 40
+  },
+  "biou": 52.12,
+  "ciou_cls_gt": 48.26,
+  "ciou_cls_union": 41.37,
+  "cum_miou": 48.96
+ }
+]

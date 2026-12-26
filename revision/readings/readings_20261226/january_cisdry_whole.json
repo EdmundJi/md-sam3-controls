@@ -1,0 +1,17 @@
+{
+ "empty_frames": 27,
+ "CISdry_WHOLE_Fused": {
+  "ba": 0.7382824702874974,
+  "fwr": 0.0,
+  "challenge_iou": 56.899498702740246,
+  "longest_false_presence_s": 95.0,
+  "empty_frames_with_a_mask": 6
+ },
+ "CISdry_WHOLE_Gate_Fused": {
+  "ba": 0.819987674870915,
+  "fwr": 0.16727272727272727,
+  "challenge_iou": 62.920528852180304,
+  "longest_false_presence_s": 80.0,
+  "empty_frames_with_a_mask": 3
+ }
+}

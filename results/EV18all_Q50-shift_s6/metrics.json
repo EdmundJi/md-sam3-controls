@@ -1,0 +1,31 @@
+{
+  "challenge_iou": 72.99,
+  "iou": 72.99,
+  "mciou": 50.99,
+  "per_class": {
+    "shaft": 66.47,
+    "clasper": 47.92,
+    "wrist": 38.57
+  },
+  "num_frames": 2965,
+  "per_class_instantiable": {
+    "shaft": 69.85,
+    "clasper": 47.92,
+    "wrist": 47.02
+  },
+  "mciou_instantiable": 54.93,
+  "n_frames_per_class": {
+    "shaft": 2794,
+    "clasper": 2920,
+    "wrist": 2333
+  },
+  "n_frames_per_class_instantiable": {
+    "shaft": 2659,
+    "clasper": 2920,
+    "wrist": 1914
+  },
+  "biou": 72.99,
+  "ciou_cls_gt": 52.14,
+  "ciou_cls_union": 50.86,
+  "cum_miou": 47.59
+}

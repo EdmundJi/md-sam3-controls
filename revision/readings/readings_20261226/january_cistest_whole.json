@@ -1,0 +1,17 @@
+{
+ "empty_frames": 162,
+ "CISte_WHOLE_Fused": {
+  "ba": 0.72173853172125,
+  "fwr": 0.0008319467554076539,
+  "challenge_iou": 52.389652489178886,
+  "longest_false_presence_s": 130.0,
+  "empty_frames_with_a_mask": 38
+ },
+ "CISte_WHOLE_Gate_Fused": {
+  "ba": 0.8668093532685263,
+  "fwr": 0.02745424292845258,
+  "challenge_iou": 63.48166632750281,
+  "longest_false_presence_s": 30.0,
+  "empty_frames_with_a_mask": 24
+ }
+}

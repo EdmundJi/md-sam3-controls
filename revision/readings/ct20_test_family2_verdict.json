@@ -1,0 +1,59 @@
+{
+ "videos": [
+  "VID06",
+  "VID07",
+  "VID111",
+  "VID39",
+  "VID92"
+ ],
+ "ba": {
+  "CT20te_AGYsam3": 0.6209820532404563,
+  "CT20te_AGYabs0": 0.684058985696791,
+  "CT20te_P1Q50cm": 0.6507265454625328
+ },
+ "test": {
+  "gain": 0.06307693245633472,
+  "ci95": [
+   0.0283150987582812,
+   0.0872900926106166
+  ],
+  "per_case": [
+   0.1019,
+   0.1003,
+   0.0318,
+   0.0026,
+   0.0858
+  ],
+  "positive": 5,
+  "sign_flip_p": 0.03125
+ },
+ "fwr": 0.06097560975609756,
+ "challenge_iou": {
+  "CT20te_AGYsam3": 44.199634783100336,
+  "CT20te_AGYabs0": 47.06045425463575
+ },
+ "conditions": {
+  "gain": true,
+  "interval": true,
+  "direction": true,
+  "false_withdrawal": false,
+  "challenge_iou": true
+ },
+ "passed": false,
+ "descriptive_minus_q50": {
+  "gain": 0.03333244023425819,
+  "ci95": [
+   0.0017498259875188271,
+   0.06706157680890443
+  ],
+  "per_case": [
+   0.0905,
+   0.0396,
+   0.0286,
+   -0.0184,
+   0.0217
+  ],
+  "positive": 4,
+  "sign_flip_p": 0.0625
+ }
+}

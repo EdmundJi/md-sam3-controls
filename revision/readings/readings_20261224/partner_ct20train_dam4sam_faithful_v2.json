@@ -1,0 +1,30 @@
+{
+ "CT20tr_PARTNER-dam4sam_faithful_v2": {
+  "ba": 0.7053,
+  "fwr_vs_ungated": 0.0041,
+  "challenge_iou": 54.29,
+  "false_presence": 659,
+  "visible_errors": 875
+ },
+ "CT20tr_PARTNER-dam4sam_faithful_v2_Gate3c8h": {
+  "ba": 0.8352,
+  "fwr_vs_ungated": 0.0106,
+  "challenge_iou": 64.11,
+  "false_presence": 123,
+  "visible_errors": 654
+ },
+ "CT20tr_P1_Igt": {
+  "ba": 0.722,
+  "fwr_vs_ungated": 0.0041,
+  "challenge_iou": 54.74,
+  "false_presence": 654,
+  "visible_errors": 878
+ },
+ "CT20tr_P1_Igt_Gate3c8h": {
+  "ba": 0.8369,
+  "fwr_vs_ungated": 0.0147,
+  "challenge_iou": 63.92,
+  "false_presence": 151,
+  "visible_errors": 659
+ }
+}

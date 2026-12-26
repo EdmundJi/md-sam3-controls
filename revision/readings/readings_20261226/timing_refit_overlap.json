@@ -1,0 +1,208 @@
+{
+ "gpu": "NVIDIA GeForce RTX 5090",
+ "cpu_threads": 3,
+ "load_at_start": 8.93115234375,
+ "programs_on_gpus_at_start": 4,
+ "cholecdev": {
+  "segments": 10,
+  "training_examples": {
+   "n": 10,
+   "mean": 1283.8,
+   "median": 1385.0,
+   "p95": 1582.0,
+   "max": 1582.0
+  },
+  "refits_per_segment": 1.2,
+  "refit_s_cpu": {
+   "n": 12,
+   "mean": 0.0894,
+   "median": 0.091,
+   "p95": 0.1109,
+   "max": 0.1183
+  },
+  "refit_s_gpu": {
+   "n": 12,
+   "mean": 1.9912,
+   "median": 1.8272,
+   "p95": 2.9307,
+   "max": 3.034
+  },
+  "classes_per_frame": 1.58,
+  "overlap_ms_numpy": {
+   "n": 1510,
+   "mean": 0.5813,
+   "median": 0.6718,
+   "p95": 0.7968,
+   "max": 1.8653
+  },
+  "overlap_ms_gpu": {
+   "n": 1510,
+   "mean": 0.9298,
+   "median": 0.3324,
+   "p95": 2.0346,
+   "max": 4.1779
+  }
+ },
+ "ct20train": {
+  "segments": 10,
+  "training_examples": {
+   "n": 10,
+   "mean": 3361.0,
+   "median": 3364.5,
+   "p95": 3522.25,
+   "max": 3556.0
+  },
+  "refits_per_segment": 2.7,
+  "refit_s_cpu": {
+   "n": 27,
+   "mean": 0.3843,
+   "median": 0.4039,
+   "p95": 0.4611,
+   "max": 0.4715
+  },
+  "refit_s_gpu": {
+   "n": 27,
+   "mean": 9.1195,
+   "median": 9.6559,
+   "p95": 11.1736,
+   "max": 11.4986
+  },
+  "classes_per_frame": 2.7,
+  "overlap_ms_numpy": {
+   "n": 1043,
+   "mean": 0.8925,
+   "median": 0.763,
+   "p95": 1.5043,
+   "max": 3.079
+  },
+  "overlap_ms_gpu": {
+   "n": 1043,
+   "mean": 0.9772,
+   "median": 0.794,
+   "p95": 2.2906,
+   "max": 3.9993
+  }
+ },
+ "grasptrain": {
+  "segments": 10,
+  "training_examples": {
+   "n": 10,
+   "mean": 2692.8,
+   "median": 2672.0,
+   "p95": 2816.0,
+   "max": 2816.0
+  },
+  "refits_per_segment": 3.0,
+  "refit_s_cpu": {
+   "n": 30,
+   "mean": 0.5622,
+   "median": 0.5815,
+   "p95": 0.6061,
+   "max": 0.6138
+  },
+  "refit_s_gpu": {
+   "n": 30,
+   "mean": 14.0799,
+   "median": 14.967,
+   "p95": 17.2914,
+   "max": 18.4402
+  },
+  "classes_per_frame": 3.98,
+  "overlap_ms_numpy": {
+   "n": 179,
+   "mean": 3.3519,
+   "median": 3.3169,
+   "p95": 4.8761,
+   "max": 5.5322
+  },
+  "overlap_ms_gpu": {
+   "n": 179,
+   "mean": 1.0224,
+   "median": 0.7999,
+   "p95": 2.3207,
+   "max": 4.1666
+  }
+ },
+ "cistrain": {
+  "segments": 10,
+  "training_examples": {
+   "n": 10,
+   "mean": 3403.2,
+   "median": 3382.5,
+   "p95": 3520.75,
+   "max": 3541.0
+  },
+  "refits_per_segment": 3.1,
+  "refit_s_cpu": {
+   "n": 31,
+   "mean": 0.5759,
+   "median": 0.5994,
+   "p95": 0.7092,
+   "max": 0.7834
+  },
+  "refit_s_gpu": {
+   "n": 31,
+   "mean": 3.525,
+   "median": 1.1311,
+   "p95": 15.322,
+   "max": 19.5984
+  },
+  "classes_per_frame": 2.97,
+  "overlap_ms_numpy": {
+   "n": 972,
+   "mean": 0.9701,
+   "median": 0.8533,
+   "p95": 1.8217,
+   "max": 2.8111
+  },
+  "overlap_ms_gpu": {
+   "n": 972,
+   "mean": 0.2797,
+   "median": 0.1413,
+   "p95": 1.3922,
+   "max": 3.9072
+  }
+ },
+ "cattrain": {
+  "segments": 10,
+  "training_examples": {
+   "n": 10,
+   "mean": 2457.9,
+   "median": 2469.5,
+   "p95": 2623.8,
+   "max": 2631.0
+  },
+  "refits_per_segment": 6.5,
+  "refit_s_cpu": {
+   "n": 65,
+   "mean": 0.3778,
+   "median": 0.3647,
+   "p95": 0.5333,
+   "max": 0.5846
+  },
+  "refit_s_gpu": {
+   "n": 65,
+   "mean": 13.8651,
+   "median": 14.0123,
+   "p95": 19.5778,
+   "max": 25.5437
+  },
+  "classes_per_frame": 5.64,
+  "overlap_ms_numpy": {
+   "n": 675,
+   "mean": 3.1761,
+   "median": 3.2493,
+   "p95": 4.7123,
+   "max": 7.1165
+  },
+  "overlap_ms_gpu": {
+   "n": 675,
+   "mean": 1.1921,
+   "median": 0.8136,
+   "p95": 3.4981,
+   "max": 4.6043
+  }
+ },
+ "load_at_end": 8.80029296875,
+ "programs_on_gpus_at_end": 5
+}

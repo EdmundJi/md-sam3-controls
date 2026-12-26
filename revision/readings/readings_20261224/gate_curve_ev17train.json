@@ -1,0 +1,52 @@
+{
+ "segments": 8,
+ "classes": [
+  1,
+  2,
+  4,
+  5,
+  6
+ ],
+ "runs": {
+  "DEVev17tr_GateCurve_P1": {
+   "ba": 0.6293,
+   "fwr": 0.0017,
+   "challenge_iou": 76.53
+  },
+  "DEVev17tr_GateCurve_k1d0": {
+   "ba": 0.7675,
+   "fwr": 0.0772,
+   "challenge_iou": 71.5
+  },
+  "DEVev17tr_GateCurve_k1d1": {
+   "ba": 0.707,
+   "fwr": 0.116,
+   "challenge_iou": 70.34
+  },
+  "DEVev17tr_GateCurve_k1d2": {
+   "ba": 0.7692,
+   "fwr": 0.0881,
+   "challenge_iou": 71.75
+  },
+  "DEVev17tr_GateCurve_k3d0": {
+   "ba": 0.7596,
+   "fwr": 0.0975,
+   "challenge_iou": 72.21
+  },
+  "DEVev17tr_GateCurve_k3d1": {
+   "ba": 0.7778,
+   "fwr": 0.0486,
+   "challenge_iou": 75.37
+  },
+  "DEVev17tr_GateCurve_k3d2": {
+   "ba": 0.7042,
+   "fwr": 0.0737,
+   "challenge_iou": 73.71
+  },
+  "DEVev17tr_GateCurve_k7d0": {
+   "ba": 0.7237,
+   "fwr": 0.0517,
+   "challenge_iou": 74.87
+  }
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "SARdev_PARTNER-dam4sam_faithful": {
+  "ba": 0.624,
+  "fwr_vs_ungated": 0.0,
+  "challenge_iou": 56.63,
+  "false_presence": 3022,
+  "visible_errors": 1203
+ },
+ "SARdev_PARTNER-dam4sam_faithful_Gate3c8h": {
+  "ba": 0.8106,
+  "fwr_vs_ungated": 0.0229,
+  "challenge_iou": 80.14,
+  "false_presence": 432,
+  "visible_errors": 313
+ },
+ "SARdev_PARTNER-sam2long_p3": {
+  "ba": 0.6735,
+  "fwr_vs_ungated": 0.0,
+  "challenge_iou": 60.69,
+  "false_presence": 2783,
+  "visible_errors": 1049
+ },
+ "SARdev_PARTNER-sam2long_p3_Gate3c8h": {
+  "ba": 0.8417,
+  "fwr_vs_ungated": 0.0231,
+  "challenge_iou": 80.0,
+  "false_presence": 398,
+  "visible_errors": 335
+ },
+ "SARdev_P1_Igt": {
+  "ba": 0.651,
+  "fwr_vs_ungated": 0.0,
+  "challenge_iou": 55.28,
+  "false_presence": 2809,
+  "visible_errors": 1271
+ },
+ "SARdev_P1_Igt_Gate3c8h": {
+  "ba": 0.8147,
+  "fwr_vs_ungated": 0.0308,
+  "challenge_iou": 75.64,
+  "false_presence": 543,
+  "visible_errors": 505
+ }
+}

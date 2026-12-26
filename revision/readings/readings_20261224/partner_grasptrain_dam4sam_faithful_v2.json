@@ -1,0 +1,30 @@
+{
+ "GRASPtr_PARTNER-dam4sam_faithful_v2": {
+  "ba": 0.676,
+  "fwr_vs_ungated": 0.0,
+  "challenge_iou": 59.77,
+  "false_presence": 341,
+  "visible_errors": 402
+ },
+ "GRASPtr_PARTNER-dam4sam_faithful_v2_Gate3c8h": {
+  "ba": 0.8286,
+  "fwr_vs_ungated": 0.0176,
+  "challenge_iou": 72.46,
+  "false_presence": 92,
+  "visible_errors": 249
+ },
+ "GRASPtr_P1_Igt": {
+  "ba": 0.7163,
+  "fwr_vs_ungated": 0.0013,
+  "challenge_iou": 64.0,
+  "false_presence": 287,
+  "visible_errors": 330
+ },
+ "GRASPtr_P1_Igt_Gate3c8h": {
+  "ba": 0.8317,
+  "fwr_vs_ungated": 0.0146,
+  "challenge_iou": 74.14,
+  "false_presence": 77,
+  "visible_errors": 215
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "challenge_iou": 79.37,
+ "biou": 79.37,
+ "num_frames": 16241,
+ "picks": [
+  13,
+  41
+ ],
+ "runs": [
+  "/workspace/results/ipcai/SAR_delall",
+  "/workspace/results/ipcai/SAR_Q50-shift_s16"
+ ],
+ "rule": "seq"
+}
