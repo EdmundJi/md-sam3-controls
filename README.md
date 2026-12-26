@@ -47,7 +47,8 @@ python -m pytest output_gate                     # the reference implementation 
 
 `revision/src` and `revision/scripts` are the complete code that produced the CholecInstanceSeg and Cataract-1K results, byte
 for byte, including exploratory scripts. It was locked before the test surgeries were opened; one script that prepares the
-cataract images was changed after that ([details](revision/protocols/README.md)). The scripts behind the paper:
+cataract images was changed after that ([details](revision/protocols/README.md)). Scripts written later are
+listed by `check_locked_files.py`. The scripts behind the paper:
 
 | Paper | Code in `revision/` | Readings in `revision/readings/` |
 |---|---|---|
@@ -55,6 +56,7 @@ cataract images was changed after that ([details](revision/protocols/README.md))
 | Table 2b: first two tests, fair overlaps | `confirm_fair_baseline.py` | `readings_20261224/fair_baseline_*.json` |
 | Table 2c, S11: first two tests | `run_confirm_grasp.sh`, `run_confirm_ct20.sh`, `confirm_grasp.py`, `confirm_family2.py` | `*_verdict.*` |
 | Table 3, S12: other trackers and label budgets | `gate_then_fuse.py`, `final_table.py`, `comparators/` | `readings_20261224/` |
+| Section 5.5, S12: no labels, or labels from other procedures (added after the confirmation) | `cross_gate.py` | `readings_20261226/cross_gate_*.json` |
 | S13, S14: memory rules A–C, ReMeDI-SAM3 | `comparators/run_batch_a_mem_baselines.py`, `remedi_track.py`, `remedi_identity.py` | `readings_20261224/` |
 | Section 5.4, S15: whole surgeries, prompts | `whole_surgery_fair.py`, `init_prompts.py`, `init_eval.py` | `readings_20261225/`, `readings_20261223/prompt*` |
 | Section 5.6, S15: time | `stream_timing.py`, `refit_overlap_timing.py` | `readings_20261224/timing_exclusive.json`, `readings_20261226/timing_refit_overlap.json` |

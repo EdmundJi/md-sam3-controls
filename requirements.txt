@@ -24,3 +24,8 @@ huggingface-hub>=0.25
 einops>=0.8
 decord==0.6.0
 pycocotools>=2.0.7
+
+# Tests of output_gate, and exploratory scripts in revision/scripts/sprint3
+pytest
+scikit-learn
+pandas

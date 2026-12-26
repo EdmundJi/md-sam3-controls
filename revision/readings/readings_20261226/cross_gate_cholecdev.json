@@ -1,0 +1,65 @@
+{
+ "classes": [
+  1,
+  2
+ ],
+ "matched": [],
+ "training_examples": [],
+ "P1": {
+  "ba": 0.6573,
+  "fwr": 0.0,
+  "challenge_iou": 80.91,
+  "class_ba": {
+   "1": 0.499,
+   "2": 0.816
+  }
+ },
+ "ungated": {
+  "ba": 0.7395,
+  "fwr": 0.006,
+  "challenge_iou": 81.02,
+  "class_ba": {
+   "1": 0.5,
+   "2": 0.979
+  }
+ },
+ "own": {
+  "ba": 0.7471,
+  "fwr": 0.0277,
+  "challenge_iou": 79.02,
+  "class_ba": {
+   "1": 0.518,
+   "2": 0.976
+  },
+  "over_ungated": {
+   "interval": [
+    -0.0009,
+    0.0148
+   ],
+   "surgeries_improved": "1/5"
+  },
+  "over_prompts": {
+   "interval": [
+    0.0,
+    0.0417
+   ],
+   "surgeries_improved": "1/5"
+  }
+ },
+ "prompts": {
+  "ba": 0.7194,
+  "fwr": 0.0433,
+  "challenge_iou": 78.69,
+  "class_ba": {
+   "1": 0.5,
+   "2": 0.939
+  },
+  "over_ungated": {
+   "interval": [
+    -0.0333,
+    0.0
+   ],
+   "surgeries_improved": "0/5"
+  }
+ }
+}

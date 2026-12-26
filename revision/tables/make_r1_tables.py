@@ -95,6 +95,18 @@ def label_budget():
     table("labels", "Development data per set, by number of labelled surgeries: BA / Challenge IoU / FWR in \\%.", "l" + "c" * 6, "Method & " + " & ".join(SETS.values()) + " & mean", body, "scriptsize", "2.5pt")
 
 
+def transfer():
+    readings = {s: json.loads((C / "readings_20261226" / f"cross_gate_{s}.json").read_text()) for s in SETS}
+    body = []
+    for name, arm in (("SAM3", "ungated"), ("+ gate, prompts of the video alone", "prompts"), ("+ gate, labels from other procedures", "cross"), ("+ gate, all others of the same set", "own")):
+        if arm == "cross":
+            row = [f"{r['ba']:.3f}/{r['challenge_iou']:.1f}/{100 * r['fwr']:.1f}" if r else "--" for r in (readings[s].get(arm) for s in SETS)] + ["--"]
+            body.append(f"{name} & " + " & ".join(row) + " \\\\")
+        else:
+            body.append(f"{name} & " + cells(lambda s, m: readings[s][arm][m]) + " \\\\")
+    table("transfer", "What the linear layer is fitted to, development data per set: BA / Challenge IoU / FWR in \\%.", "l" + "c" * 6, "Method & " + " & ".join(SETS.values()) + " & mean", body, "scriptsize", "2.5pt")
+
+
 def whole():
     runs = json.loads((C / "readings_20261225/whole_surgery_fair.json").read_text())["runs"]
     body = []
@@ -160,6 +172,6 @@ def confirmation_instruments():
 
 
 if __name__ == "__main__":
-    for make in (instruments_test, instruments_dev, trackers, label_budget, whole, confirmation_arms, confirmation_operations, confirmation_instruments):
+    for make in (instruments_test, instruments_dev, trackers, label_budget, transfer, whole, confirmation_arms, confirmation_operations, confirmation_instruments):
         make()
     print(*sorted(p.name for p in OUT.glob("r1_*.tex")))
