@@ -59,7 +59,7 @@ listed by `check_locked_files.py`. The scripts behind the paper:
 | Section 5.5, S12: no labels, or labels from other procedures (added after the confirmation) | `cross_gate.py` | `readings_20261226/cross_gate_*.json` |
 | S13, S14: memory rules A–C, ReMeDI-SAM3 | `comparators/run_batch_a_mem_baselines.py`, `remedi_track.py`, `remedi_identity.py` | `readings_20261224/` |
 | Section 5.4, S15: whole surgeries, prompts | `whole_surgery_fair.py`, `init_prompts.py`, `init_eval.py` | `readings_20261225/`, `readings_20261223/prompt*` |
-| Section 5.6, S15: time | `stream_timing.py`, `refit_overlap_timing.py` | `readings_20261224/timing_exclusive.json`, `readings_20261226/timing_refit_overlap.json` |
+| Section 5.6, S15: time | `stream_timing.py`, `january_timing.py`, `refit_overlap_timing.py` | `readings_20261224/timing_exclusive.json`, `readings_20261226/timing_january.json`, `readings_20261226/timing_refit_overlap.json` |
 
 Protocols, with an English version of the last one: [`revision/protocols`](revision/protocols/README.md).
 
